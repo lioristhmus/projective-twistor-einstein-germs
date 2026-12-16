@@ -1,0 +1,128 @@
+{
+  "result": "PASS",
+  "artifacts": {
+    "manuscript.tex": "f5dd1b13fd33c62430a6befe7b888d8aa05b89094440913e6fbd9ec9b8dade04",
+    "manuscript.pdf": "d84316090eef257cc88afa0d970495f409c86251741a0757b670e1725ab2a7ab"
+  },
+  "sources": {
+    "manuscript.md": "cc957c4dbc2c9e0a5cfa43e6fe806a407ee53f93a18e981eb3a68e0988074daa",
+    "references.bib": "b44e97b3c14c932aeb3d8ed53f2666fba1e6d190574aba060e54a240fcd30d4b"
+  },
+  "v1_1_originals_unchanged": true,
+  "pdf_subject": "Manuscript v1.2, 16 December 2026",
+  "page_count": 226,
+  "paper": "Letter",
+  "embedded_fonts": 34,
+  "labels": 875,
+  "equation_numbers": 499,
+  "toc_targets": 121,
+  "annotations": {
+    "/URI": 39,
+    "/GoTo": 173
+  },
+  "destinations": 1525,
+  "live_urls": {
+    "repository": "https://github.com/lioristhmus/projective-twistor-einstein-germs-lean",
+    "blueprint": "https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/6b07101841a7be03f8d97590f1628f92933a73bf/BLUEPRINT-9.12.md",
+    "index": "https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/6b07101841a7be03f8d97590f1628f92933a73bf/blueprint/manuscript.md",
+    "source": "https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/tree/8d92c8a38f2db5cd6141265752e864a0c3c93051"
+  },
+  "link_labels": {
+    "1": [
+      [
+        "repository",
+        "Lean repository"
+      ],
+      [
+        "blueprint",
+        "Proof blueprint"
+      ]
+    ],
+    "6": [
+      [
+        "repository",
+        "Lean repository"
+      ],
+      [
+        "blueprint",
+        "proof blueprint for Theorem 9.12"
+      ],
+      [
+        "blueprint",
+        "(BLUEPRINT-9.12.md)"
+      ],
+      [
+        "index",
+        "index by theorem"
+      ],
+      [
+        "index",
+        "number"
+      ],
+      [
+        "source",
+        "8d92c8a38f2d"
+      ]
+    ],
+    "225": [
+      [
+        "blueprint",
+        "proof blueprint"
+      ],
+      [
+        "index",
+        "index by theorem"
+      ],
+      [
+        "index",
+        "number."
+      ],
+      [
+        "source",
+        "https://github.com/lioristhmus/projective-twistor-einstein-germs-"
+      ],
+      [
+        "source",
+        "lean/tree/8d92c8a38f2db5cd6141265752e864a0c3c93051."
+      ]
+    ]
+  },
+  "missing_chars": 0,
+  "unresolved_references": 0,
+  "overfull": 0,
+  "remaining_warnings": [],
+  "underfull": 0,
+  "checked_geometry": 226,
+  "tools": [
+    "pandoc 3.9.0.2",
+    "pandoc-crossref v0.3.23 git commit UNKNOWN (UNKNOWN) built with Pandoc v3.9.0.2, pandoc-types v1.23.1.1 and GHC 9.14.1",
+    "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026/Homebrew)"
+  ],
+  "class_name": "amsart",
+  "point_size": 11,
+  "final_pdflatex_passes": 3,
+  "comparison_methods": [
+    "Markdown export",
+    "Standalone TeX",
+    "TeX extracted from submission ZIP"
+  ],
+  "drawing_commands_and_links_equal": true,
+  "extracted_layout_equal": true,
+  "page_streams_and_annotations_sha256": "d326e4458cb52a7a041ac42da06ad22cacf662faa3a4090ad624753fc07eedeb",
+  "printed_contents_links": 24,
+  "section_headings": 119,
+  "statement_labels": 113,
+  "unnumbered_topics": 23,
+  "unnumbered_topics_sharing_a_line_with_body": 0,
+  "equation_links": 149,
+  "external_target_count": 29,
+  "checked_pdf_sha256": "d84316090eef257cc88afa0d970495f409c86251741a0757b670e1725ab2a7ab",
+  "bibliography_entries": 26,
+  "equations_position_checked": 499,
+  "scope": "Local PDF and source reproduction. Final-pass metrics refer to the adjusted TeX.",
+  "bibliography_environment": "thebibliography",
+  "citation_occurrences": 60,
+  "bibliography_links": 27,
+  "submission_tex_sha256": "f5dd1b13fd33c62430a6befe7b888d8aa05b89094440913e6fbd9ec9b8dade04",
+  "reference_order_and_content_checked": true
+}

@@ -1,11 +1,12 @@
 {
   "schema": "paper-publication-package-v2",
-  "version": "1.1",
-  "prepared_date": "2026-11-13",
-  "state": "github-zenodo-hexagon-published-orcid-registered",
-  "baseline": "paper-v1.0",
-  "baseline_commit": "6880bc1085d7faf4dd67c3dd4ef2331126878fb7",
+  "version": "1.2",
+  "prepared_date": "2026-12-17",
+  "state": "prepared",
+  "baseline": "paper-v1.1",
+  "baseline_commit": "a263eb1a61119465a932b333b7efd6197d31485e",
   "computational_supplement": "0.2.0-r3",
+  "release_tag": "paper-v1.2",
   "files": [
     {
       "path": ".gitignore",
@@ -14,13 +15,13 @@
     },
     {
       "path": "BUILDING.md",
-      "bytes": 1802,
-      "sha256": "c40f99ed4b0926b54797de9f2a7e34eed4d530ce9ebed4cb9921f051e6979f31"
+      "bytes": 3152,
+      "sha256": "90242354b8e178a378c8f93087d15d6d96accd0e4246dfc3540d23db96123459"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1020,
-      "sha256": "90b0005542ca1feaf3016a091f9d7715cec4511a9101b0694cc7217b2e54d717"
+      "bytes": 995,
+      "sha256": "209053c3edb79c56789bab8a358fcf765f1670324dea6d7af59896cd4d049a47"
     },
     {
       "path": "LICENSE",
@@ -39,18 +40,18 @@
     },
     {
       "path": "PUBLICATION-STATUS.json",
-      "bytes": 1209,
-      "sha256": "5a7f815439b645d8d0d6c1a7a241ce6c048fc4bf8930fbf1bc0e7fb4d3026e52"
+      "bytes": 2202,
+      "sha256": "d7cb62c21134a34ea92f5f31e5cceae3febb46610496b9f2c0dba71e505ab378"
     },
     {
       "path": "PUBLICATION.md",
-      "bytes": 2395,
-      "sha256": "f7331f7f150d28ee1a1af2a455420e7f9e3e657a104b0177514fe2af17ed5777"
+      "bytes": 2244,
+      "sha256": "501f0c90af3a5792215f442006ab193927cf499d49fd5d00b02a4d75ca7c2b63"
     },
     {
       "path": "README.md",
-      "bytes": 4275,
-      "sha256": "7a7f62d758f9816068869c20e5e0fe6fc8e89a4f0f841bbd585af3f659531286"
+      "bytes": 3792,
+      "sha256": "0f21c0a568dc512af2bec8624a6b135ae1db7476c3a3225ee7f8282949eee324"
     },
     {
       "path": "common/styles/ams-abstract-heading.tex",
@@ -653,9 +654,99 @@
       "sha256": "d78d3aee73dd68cc41a3770bf0041bf60aadf6f774f482ae697dc2300d170dc7"
     },
     {
+      "path": "release/paper-v1.2/BASELINE.json",
+      "bytes": 1364,
+      "sha256": "ef284d125916b6458b832fc8855297fbdc0c47c6fc954e26fa497852a96428d7"
+    },
+    {
+      "path": "release/paper-v1.2/BUILD-REPORT.json",
+      "bytes": 3726,
+      "sha256": "49785a8c87864b0c6e1edeff8575fed1904572b466c082d28f07fdeb21be04c1"
+    },
+    {
+      "path": "release/paper-v1.2/CHANGES.json",
+      "bytes": 134629,
+      "sha256": "636f990447b7920d6036337bcb283d989f997026ffa966ab5d0e0ce05b25cfc0"
+    },
+    {
+      "path": "release/paper-v1.2/EXPORT-ADJUSTMENTS.json",
+      "bytes": 1314,
+      "sha256": "96f3059efb377b68094118f515837f0f76fbb06eba6cd2ba1ce1d349091650f3"
+    },
+    {
+      "path": "release/paper-v1.2/LEAN-LINKS.json",
+      "bytes": 529,
+      "sha256": "2421f2a122502d7c15b5fc7a59d8bea29007613e2462dd653b2926cf22580dde"
+    },
+    {
+      "path": "release/paper-v1.2/RELEASE-NOTES.md",
+      "bytes": 2099,
+      "sha256": "b62816697b8d6ed1a9d26c89c0ca2085ab74dde280e7144a51f4eb092273a296"
+    },
+    {
+      "path": "release/paper-v1.2/SOURCE-CHECK.json",
+      "bytes": 1825,
+      "sha256": "cfd1f63528beb42b26268a88b4fed25d454dc0cd50d93fa8559211ceb0ed3ce0"
+    },
+    {
+      "path": "release/paper-v1.2/V12-ADJUSTMENTS.json",
+      "bytes": 3393,
+      "sha256": "476c6757dd5facbb164a1f78113d8e3a378a1d6a68e612dce4bd1dc38cfec436"
+    },
+    {
+      "path": "release/paper-v1.2/lean/BLUEPRINT-9.12.md",
+      "bytes": 35924,
+      "sha256": "f91b841589f31f54a3479dc09a47e2125a7fc0f2b208d5cf0a99e5b2126b6f8c"
+    },
+    {
+      "path": "release/paper-v1.2/lean/LICENSE-CC-BY-4.0.md",
+      "bytes": 18932,
+      "sha256": "226358b2bc535763663bce04b28f592d7c43b4237eb884c967327ba1163956b7"
+    },
+    {
+      "path": "release/paper-v1.2/lean/README.md",
+      "bytes": 1574,
+      "sha256": "52463c094e04abc7f1270fbed6528194a3b28b2a45ddae08e5124e5df5f37c48"
+    },
+    {
+      "path": "release/paper-v1.2/lean/blueprint/arguments.md",
+      "bytes": 43610,
+      "sha256": "6e947a50cd21c8e99bb4b975e4bff64b87a8097a67b3adea2263435b6d89dbe3"
+    },
+    {
+      "path": "release/paper-v1.2/lean/blueprint/dependencies.md",
+      "bytes": 51914,
+      "sha256": "f302f8ac286c12fa748e74f70f2605f9f29bbc80e55ae705b533b7c915903b1a"
+    },
+    {
+      "path": "release/paper-v1.2/lean/blueprint/manuscript.md",
+      "bytes": 137430,
+      "sha256": "fc848917d1cf74fb16cba9814164e62fb288fae5ac0b0ff8b316427a50774c1b"
+    },
+    {
+      "path": "release/paper-v1.2/manuscript.md",
+      "bytes": 681529,
+      "sha256": "cc957c4dbc2c9e0a5cfa43e6fe806a407ee53f93a18e981eb3a68e0988074daa"
+    },
+    {
+      "path": "release/paper-v1.2/manuscript.pdf",
+      "bytes": 1473029,
+      "sha256": "d84316090eef257cc88afa0d970495f409c86251741a0757b670e1725ab2a7ab"
+    },
+    {
+      "path": "release/paper-v1.2/manuscript.tex",
+      "bytes": 757278,
+      "sha256": "f5dd1b13fd33c62430a6befe7b888d8aa05b89094440913e6fbd9ec9b8dade04"
+    },
+    {
+      "path": "release/paper-v1.2/references.bib",
+      "bytes": 10220,
+      "sha256": "b44e97b3c14c932aeb3d8ed53f2666fba1e6d190574aba060e54a240fcd30d4b"
+    },
+    {
       "path": "scripts/build_paper.py",
-      "bytes": 2175,
-      "sha256": "757b8b7d20f4b5b012bfdc8e386167e70fa6c146483763ac1fc24ad896c1b7c3"
+      "bytes": 3765,
+      "sha256": "b2af451ba21e6269fb7eae82eea27be616443eed900de646a8f33c457f0d7730"
     },
     {
       "path": "scripts/export_markdown.sh",
@@ -678,17 +769,24 @@
       "sha256": "0259c05c71b5d07f83540e4a2f8e2da53fe8c41c06b088b7f685c7f182c50826"
     },
     {
+      "path": "scripts/prepare_release_v1_2.py",
+      "bytes": 15292,
+      "sha256": "34521bde0bb26042eb472350541bfa46586d90ad5f719664a9fd8d1fbb79ca94"
+    },
+    {
       "path": "scripts/verify_release.py",
-      "bytes": 5812,
-      "sha256": "afef61e8867f36755d848a7fc1570e11b1f841e1aa0aaa0abbe379f69f37371a"
+      "bytes": 6333,
+      "sha256": "824439db45478939d0b22a25ca38f946c0040d0f5005256a547e5d13c974af6e"
     },
     {
       "path": "scripts/verify_v1_1.py",
       "bytes": 2811,
       "sha256": "07738e17f062b79c821a3d8659f573f911dc492254772729072a6c5c12be51e7"
+    },
+    {
+      "path": "scripts/verify_v1_2.py",
+      "bytes": 6026,
+      "sha256": "e63397d2b67e65c69ddff57711ae208047e3ef2138e13419329e122c7e218485"
     }
-  ],
-  "release_tag": "paper-v1.1",
-  "release_url": "https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.1",
-  "metadata_updated_date": "2026-11-14"
+  ]
 }

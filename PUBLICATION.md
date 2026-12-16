@@ -1,51 +1,33 @@
-# Paper v1.1 publication record
+# Publication record
 
-Date: 2026-11-13. GitHub tag: `paper-v1.1`.
+## Paper v1.2
 
-Repository: `lioristhmus/projective-twistor-einstein-germs`.
-Release: https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.1
-Title: A projective twistor correspondence for local analytic Einstein germs.
-Author: Lior Isthmus. ORCID: https://orcid.org/0009-0004-7908-9876.
-Contact: lioristhmus@proton.me. Version: 1.1. Manuscript date: 2026-11-13.
+Lior Isthmus, *A Projective Twistor Correspondence for Local Analytic Einstein Germs*.
+The manuscript is dated 16 December 2026. The package identifier is `paper-v1.2`.
 
-## Release assets
+[Paper](release/paper-v1.2/manuscript.pdf) · [Revision notes](release/paper-v1.2/RELEASE-NOTES.md) · [Citation](CITATION.cff) · [Build and verification](BUILDING.md)
 
-- `projective-twistor-einstein-germs-v1.1.pdf`
-- `projective-twistor-einstein-germs-v1.1-source.zip`
-- `projective-twistor-einstein-germs-v1.1-hexagon.zip`
-- `local-einstein-computations-0.2.0-r3.zip`
-- `SHA256SUMS`
+| File | Contents |
+|---|---|
+| `projective-twistor-einstein-germs-v1.2.pdf` | The 226-page paper with links to the formal proofs |
+| `projective-twistor-einstein-germs-v1.2-source.zip` | Paper sources, earlier editions, proof guide, computations, build scripts and licenses |
+| `projective-twistor-einstein-germs-v1.2-hexagon.zip` | Standalone TeX and bibliography |
+| `local-einstein-computations-0.2.0-r3.zip` | Original computational supplement distributed with v1.1 |
+| `paper1-lean-9.12-v6.zip` | Checked Lean source, original verification records and updated proof guide in separate directories |
+| `SHA256SUMS` | Checksums of the five downloads above |
 
-The full source archive includes both fixed paper versions and the unchanged
-r3 supplement. Git metadata, builds, temporary exports and private review notes
-are excluded. The Hexagon ZIP contains only manuscript.tex and references.bib.
-The supplement reference resolves to the fixed `paper-v1.1/computations` tree.
+The Lean [source](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/tree/8d92c8a38f2db5cd6141265752e864a0c3c93051)
+and [guide](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/6b07101841a7be03f8d97590f1628f92933a73bf/BLUEPRINT-9.12.md)
+use distinct revisions. The suffix `v6` marks the sixth internal revision of the
+Lean statement of Theorem 9.12. The guide points to the checked sources and to the v1.1 text
+used in the formalization.
 
-## Current publication links
+## Archived editions
 
-Status checked on 2026-11-14. Paper v1.1 is available on all four services:
+- [v1.1](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.1) · [Zenodo](https://doi.org/10.5281/zenodo.24197319) · [Hexagon](https://hexagonmath.org/2611.00123v2)
+- [v1.0](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.0) · [Zenodo](https://doi.org/10.5281/zenodo.23975732) · [Hexagon](https://hexagonmath.org/2611.00123v1)
 
-- GitHub: the `paper-v1.1` release linked above.
-- Zenodo: https://zenodo.org/records/24197319; version DOI
-  https://doi.org/10.5281/zenodo.24197319.
-- Hexagon: https://hexagonmath.org/2611.00123v2. Its service version v2
-  corresponds to paper v1.1.
-- ORCID: https://orcid.org/0009-0004-7908-9876; the existing work entry
-  links to the current Hexagon version.
-
-Zenodo's related works include the Hexagon version URL as an alternate
-manifestation of the manuscript. The DOI, version and archived files are
-unchanged. The all-version DOI remains https://doi.org/10.5281/zenodo.23975731.
-
-The default branch maintains these publication links and its own file hashes.
-Frozen tags, paper files, computational files and release attachments, including
-their original checksum lists, are preserved. This metadata update reruns file
-and recorded-result validation only; it does not rerun mathematical jobs.
-
-## Retained v1.0
-
-The `paper-v1.0` tag, release assets and `release/paper-v1.0/` files are retained.
-Its version DOI is https://doi.org/10.5281/zenodo.23975732 and its Hexagon record
-is https://hexagonmath.org/2611.00123v1. These identify v1.0, not v1.1.
-The current service links above identify v1.1. The original v1.0 records and
-artifacts remain available independently.
+The [concept DOI](https://doi.org/10.5281/zenodo.23975731) groups the Zenodo
+editions. The [publication status](PUBLICATION-STATUS.json) records the identifiers
+available at packaging time. The default branch can carry later catalog updates
+while tagged sources and release files stay fixed.

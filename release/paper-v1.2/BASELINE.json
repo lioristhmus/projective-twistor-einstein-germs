@@ -1,0 +1,18 @@
+{
+  "baseline_tag": "paper-v1.1",
+  "baseline_commit": "a263eb1a61119465a932b333b7efd6197d31485e",
+  "frozen_release_files": {
+    "release/paper-v1.1/BASELINE.json": "888e94d6bfef5d4402e06484d170368c58e127e77269625f206f6b0fdf95f852",
+    "release/paper-v1.1/BUILD-REPORT.json": "795d3310f0c973f27cf7cfdcb1651b40dbaf82866694c1cf134b20b9808a81b7",
+    "release/paper-v1.1/CHANGES.json": "86a4c9a420145fdffc5a68e327a03156fae891ce6d2e114808f488a889479680",
+    "release/paper-v1.1/EXPORT-ADJUSTMENTS.json": "e396fc06062180d855840b705e92c0c949f34fad8861620f69f183845a5b86d8",
+    "release/paper-v1.1/RELEASE-NOTES.md": "cf702ab34a906eb6817af4e1c6b1d8bdabb48d3ed3a277c9cb14a2c8d7d2e4fc",
+    "release/paper-v1.1/SOURCE-CHECK.json": "6aea63ebf8de500f59ada5ebe8578062c4b86952d66437fd15fb6cdf0d22f651",
+    "release/paper-v1.1/manuscript.md": "4656ea43e242db566847247a8a189417760055f0a0dd7f3efa2f71e8f3e4f379",
+    "release/paper-v1.1/manuscript.pdf": "9c05180dea784348747c5b2d8593901366f10fcade085e244ec61ae99d0fb4f7",
+    "release/paper-v1.1/manuscript.tex": "1e6246a8f73b140ed22305f51f5183bcb5b05c427d3daba6bc5dc6c65a183999",
+    "release/paper-v1.1/references.bib": "d78d3aee73dd68cc41a3770bf0041bf60aadf6f774f482ae697dc2300d170dc7"
+  },
+  "lean_commit": "8d92c8a38f2db5cd6141265752e864a0c3c93051",
+  "blueprint_revision": "6b07101841a7be03f8d97590f1628f92933a73bf"
+}

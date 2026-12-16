@@ -1,0 +1,744 @@
+{
+  "baseline_version": "1.1",
+  "version": "1.2",
+  "draft_date": "2026-12-16",
+  "baseline_tag": "paper-v1.1",
+  "baseline_commit": "a263eb1a61119465a932b333b7efd6197d31485e",
+  "lean_commit": "8d92c8a38f2db5cd6141265752e864a0c3c93051",
+  "baseline_markdown_sha256": "4656ea43e242db566847247a8a189417760055f0a0dd7f3efa2f71e8f3e4f379",
+  "markdown_sha256": "cc957c4dbc2c9e0a5cfa43e6fe806a407ee53f93a18e981eb3a68e0988074daa",
+  "baseline_bibliography_sha256": "d78d3aee73dd68cc41a3770bf0041bf60aadf6f774f482ae697dc2300d170dc7",
+  "bibliography_sha256": "b44e97b3c14c932aeb3d8ed53f2666fba1e6d190574aba060e54a240fcd30d4b",
+  "line_convention": "One-based, half-open intervals. Apply in descending order of source lines. Each block includes the original line endings.",
+  "changes": [
+    {
+      "v11_start_line": 5,
+      "v11_stop_line_exclusive": 7,
+      "v12_start_line": 5,
+      "v12_stop_line_exclusive": 7,
+      "before": "date: \"2026-11-13\"\nversion: \"1.1\"\n",
+      "after": "date: \"2026-12-16\"\nversion: \"1.2\"\n"
+    },
+    {
+      "v11_start_line": 22,
+      "v11_stop_line_exclusive": 23,
+      "v12_start_line": 22,
+      "v12_stop_line_exclusive": 23,
+      "before": "For each prescribed numerical cosmological constant, including zero, we establish a convergent projective twistor correspondence recovering every marked four-dimensional local analytic Einstein germ of any algebraic Weyl type. The inputs are two independent analytic Čech classes of weights $2$ and $-6$ on a fixed flat twistor germ $T_0$ along its whole marked zero line, encoding both complete chiral curvature records. The fixed source correction and calibration select a unit optical section, an intrinsic projective extension condition recognizes Einstein geometry, and the prescribed normalized contact, optical and affine maps and their inverses converge on common neighborhoods of the whole physical sky for bounded holomorphic input families. On independently admitted ordinary and operator domains we prove both inverse comparisons, with the two source operations acting in one projective analytic Heisenberg model. The same comparisons preserve the nonlinear source, compact point objects, optical evaluation and calibrated infinity forms, together with physical point and full spin-frame changes and coupled Lorentz reality. For fixed positive Schwarzschild mass, we obtain finite horizon-crossing presentations, a calibrated local primitive comparison and optical approximation bounds for the entire specified compact nonradial crossing family using finite local readouts and the exact benchmark cuts, coordinate comparisons and Sachs reference frames.\n",
+      "after": "We solve the gravitational googly problem for local analytic Einstein germs by constructing a convergent projective twistor correspondence. For each prescribed numerical cosmological constant, including zero, the correspondence recovers every marked four-dimensional analytic Einstein germ of any algebraic Weyl type. The inputs are two independent analytic Čech classes of weights $2$ and $-6$ on a fixed flat twistor germ $T_0$ along its whole marked zero line, encoding both complete chiral curvature records. A fixed correction couples the two classes and selects a calibrated unit optical section. An intrinsic projective extension condition recognizes Einstein geometry. For bounded holomorphic input families the prescribed contact, optical and affine representatives and their inverses converge on common neighborhoods of the whole physical sky. On independently admitted ordinary and operator domains we prove both inverse comparisons, with the two source operations acting in one projective analytic Heisenberg model. The same comparisons preserve the nonlinear source, compact point objects, optical evaluation and calibrated infinity forms, together with physical point and full spin-frame changes and coupled Lorentz reality. The solution has been formalized and machine-verified in Lean 4. As an application to the Schwarzschild metric of fixed positive mass, we obtain finite horizon-crossing presentations, a calibrated local primitive comparison and optical approximation bounds for the entire specified compact nonradial crossing family using finite local readouts and the exact benchmark cuts, coordinate comparisons and Sachs reference frames.\n"
+    },
+    {
+      "v11_start_line": 30,
+      "v11_stop_line_exclusive": 31,
+      "v12_start_line": 30,
+      "v12_stop_line_exclusive": 33,
+      "before": "Penrose described the googly obstruction as the problem of incorporating the interacting helicity opposite to the one described by the ordinary nonlinear-graviton construction, while retaining the same basic twistor conventions [@Penrose2015, abstract]. The classical correspondence produces half-flat conformal geometry from holomorphic threefolds with suitable rational curves [@Penrose1976]. The problem concerns the full nonlinear interaction of the two gravitational chiralities in local analytic geometry.\n",
+      "after": "Penrose described the googly obstruction as the problem of incorporating the interacting helicity opposite to the one described by the ordinary nonlinear-graviton construction, while retaining the same basic twistor conventions [@Penrose2015, abstract]. The classical correspondence produces half-flat conformal geometry from holomorphic threefolds with suitable rational curves [@Penrose1976].\n\nWe ask for a local analytic solution of the gravitational googly problem with three properties. Two independent classes on one marked twistor germ must enter a coupled nonlinear construction. Its prescribed representatives and their inverses must converge. The correspondence must reach every marked analytic Einstein germ and recover both complete chiral curvature records. Theorem 2.4 establishes this correspondence. Theorems 9.10–9.12 realize the same construction and inverse comparisons in a projective operator model.\n"
+    },
+    {
+      "v11_start_line": 36,
+      "v11_stop_line_exclusive": 37,
+      "v12_start_line": 38,
+      "v12_stop_line_exclusive": 39,
+      "before": "Theorem 2.4 recovers every marked local analytic Einstein germ, with both complete chiral curvature records, every algebraic Weyl type and numerical cosmological constant including zero, and proves both inverse comparisons on the independently defined ordinary domain. To prove convergence, the same prescribed normalizer is applied to finite source execution and to an analytic Cartan witness: Theorem 6.3 identifies each finite stored tuple with the amplitude Taylor restriction of one jointly holomorphic tuple. Its prescribed contact, optical and affine representatives, including their inverses, consequently converge on common neighborhoods of the whole physical sky for bounded holomorphic families and fixed finite conditioned diagrams.\n",
+      "after": "Theorem 2.4 imposes no restriction on algebraic Weyl type and includes the zero cosmological constant. It gives both inverse comparisons on the independently defined ordinary domain. To establish convergence we apply the same prescribed normalizer to the finite source execution and to an analytic Cartan realization. Theorem 6.3 identifies each finite stored tuple with the amplitude Taylor restriction of one jointly holomorphic tuple. Its prescribed contact, optical and affine representatives, including their inverses, consequently converge on common neighborhoods of the whole physical sky for bounded holomorphic families and fixed finite conditioned diagrams.\n"
+    },
+    {
+      "v11_start_line": 72,
+      "v11_stop_line_exclusive": 72,
+      "v12_start_line": 74,
+      "v12_stop_line_exclusive": 78,
+      "before": "",
+      "after": "**Lean formalization.** The resolution of the gravitational googly problem in the local analytic setting presented here has been formalized and machine-verified in Lean 4. The formalization includes the geometric correspondence of Theorem 2.4, the coefficient comparison and convergence of Theorem 6.3, and the operator correspondence and its compatibility properties in Theorems 9.10–9.12. The Schwarzschild application in §10 and Appendix K lies outside its scope.\n\nFor the formal proofs see the [Lean repository](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean) [@Isthmus2026Lean]. The accompanying [proof blueprint for Theorem 9.12](lean/BLUEPRINT-9.12.md) (`BLUEPRINT-9.12.md`) follows the two classes through the construction and back. Its [index by theorem number](lean/blueprint/manuscript.md) links the definitions, statements and proofs and identifies the parts of auxiliary results used in the formalization. The checked Lean source at revision `8d92c8a38f2d` and the theorem index refer to manuscript v1.1. Version 1.2 clarifies the hypotheses on families and the inverse comparisons while retaining the theorem and equation numbering. The suffix `v6` refers to the Lean formulation of Theorem 9.12.\n\n"
+    },
+    {
+      "v11_start_line": 168,
+      "v11_stop_line_exclusive": 169,
+      "v12_start_line": 174,
+      "v12_stop_line_exclusive": 175,
+      "before": "A bounded holomorphic family has representatives bounded on one common annular fiber neighborhood, bounded $|\\Lambda|$, and fixed positive parent-chart and bounded spin/inverse-spin margins. The parameter base is a finite-dimensional complex manifold germ; the representatives, numerical function $\\Lambda$ and markings depend holomorphically on it. The finite-jet assertions are restrictions of these holomorphic families to finite Taylor neighborhoods. The nilpotent amplitude stages used in §5 are the separate flat-residue source filtration specified there. Uniform output assertions always mean a common shrink for each such bounded family and each fixed finite diagram of permitted point/frame operations. A conditioned finite diagram has positive coordinate and conic Cauchy buffers; bounded maps and inverses; a positive lower bound for each determinant, contact multiplier, root coefficient and frame coefficient that must be a unit; and images of all its specified finite composites contained in their assigned parents with positive buffer. These conditions are imposed on the supplied representatives. A common restriction reserves the minima of these finitely many buffers and unit margins, while retaining the entire compact parameter set under consideration, including the amplitude path through one when it is used.\n",
+      "after": "A bounded holomorphic family has representatives bounded on one common annular fiber neighborhood, bounded $|\\Lambda|$, and fixed positive parent-chart and bounded spin/inverse-spin margins. The parameter base is a finite-dimensional complex manifold germ; the representatives, numerical function $\\Lambda$ and markings depend holomorphically on it. A finite jet in the passive parameters means the Taylor restriction of such a family. In §5 we use a separate amplitude variable $\\varepsilon$ and the algebras $A_N=\\mathbb C[\\varepsilon]/(\\varepsilon^{N+1})$, with flat residue at $\\varepsilon=0$. The small extensions used to compare lifts in §D.6 need no choice of grading. Uniform output assertions always mean a common shrink for each such bounded family and each fixed finite diagram of permitted point/frame operations. A conditioned finite diagram has positive coordinate and conic Cauchy buffers; bounded maps and inverses; a positive lower bound for each determinant, contact multiplier, root coefficient and frame coefficient that must be a unit; and images of all its specified finite composites contained in their assigned parents with positive buffer. These conditions are imposed on the supplied representatives. A common restriction reserves the minima of these finitely many buffers and unit margins, while retaining the entire compact parameter set under consideration, including the amplitude path through one when it is used.\n"
+    },
+    {
+      "v11_start_line": 192,
+      "v11_stop_line_exclusive": 193,
+      "v12_start_line": 198,
+      "v12_stop_line_exclusive": 199,
+      "before": "The connection in this definition is reconstructed, not an additional arbitrary input. These recognition conditions are proved for every generated output. There is also a presentation without a supplied rank-six bundle or normality condition: take a regular contact seed and a unit whole-neighborhood section of its intrinsic projective optical bundle, with the same central calibration and derived numerical scalar. Proposition 5.3 and Appendix D construct that bundle independently; Proposition 5.4 and the canonical reconstruction of §4 give this ray presentation and its inverse.\n",
+      "after": "Thus one first reconstructs $D$ and $X$ from the incidence and the supplied bundle and then tests the solder and the ambient curvature. Every generated output passes these tests. There is also a presentation without a supplied rank-six bundle or normality condition: take a regular contact seed and a unit whole-neighborhood section of its intrinsic projective optical bundle, with the same central calibration and derived numerical scalar. Proposition 5.3 and Appendix D construct that bundle independently; Proposition 5.4 and the canonical reconstruction of §4 give this ray presentation and its inverse.\n"
+    },
+    {
+      "v11_start_line": 233,
+      "v11_stop_line_exclusive": 233,
+      "v12_start_line": 239,
+      "v12_stop_line_exclusive": 241,
+      "before": "",
+      "after": "\nThe first identity is equality of both Čech classes on $T_0$. The second gives a marked comparison with the independently supplied ray object on a common restriction. Its two coordinate presentations need not coincide.\n"
+    },
+    {
+      "v11_start_line": 617,
+      "v11_stop_line_exclusive": 618,
+      "v12_start_line": 625,
+      "v12_stop_line_exclusive": 626,
+      "before": "Each is a unique linear function of the tangent direction. It consequently defines one connection $D$ on $\\mathcal T$, with the usual Leibniz rule. Its $q$-parallel transport is the supplied one. The descended $H,I$ satisfy $DH=DI=0$ since their derivatives vanish in every null direction.\n",
+      "after": "Each is a unique linear function of the tangent direction. It consequently defines one connection $D$ on $\\mathcal T$, with the usual Leibniz rule. Its $q$-parallel transport is the supplied one. The descended $H,I$ satisfy $DH=DI=0$ since their derivatives vanish in every null direction. This determines the connection intrinsically. Once the initial marked frame is fixed, parallel transport along the prescribed radial curves fixes its matrix presentation as well. We can now apply the regularity and curvature tests of Definition 2.2.\n"
+    },
+    {
+      "v11_start_line": 673,
+      "v11_stop_line_exclusive": 674,
+      "v12_start_line": 681,
+      "v12_stop_line_exclusive": 682,
+      "before": "The original negative class determines, rather than accompanies, a dual positive class. If its coefficients in Theorem 3.1 are $c^-_{r,a,j}$, set\n",
+      "after": "For the negative class write $c^-_{r,a,j}=U^-_{r;a,j}/((r-a)!a!)$ as in [@eq:gg-original-encoders]. Write $\\eta^0,\\eta^1$ for $\\eta^{0'},\\eta^{1'}$ in the series below. The original coefficients determine the dual positive representative\n"
+    },
+    {
+      "v11_start_line": 729,
+      "v11_stop_line_exclusive": 730,
+      "v12_start_line": 737,
+      "v12_stop_line_exclusive": 738,
+      "before": "At finite order work over $A_N=\\mathbb C[\\varepsilon]/(\\varepsilon^{N+1})$; finite parameter algebras with the same flat residue can be used for the same induction. Products, logarithms and exponentials relative to the reference atlas are finite nilpotent operations. No logarithm of an arbitrary analytic contact map is asserted to converge.\n",
+      "after": "The prescribed sequence uses $A_N=\\mathbb C[\\varepsilon]/(\\varepsilon^{N+1})$. The induction also works along small extensions of finite local complex algebras with the same flat residue. Products, logarithms and exponentials relative to the reference atlas are finite nilpotent operations. The convergence theorem in §6 concerns the prescribed amplitude sequence. No convergence of the logarithm of a general analytic contact map is assumed.\n"
+    },
+    {
+      "v11_start_line": 768,
+      "v11_stop_line_exclusive": 769,
+      "v12_start_line": 776,
+      "v12_stop_line_exclusive": 777,
+      "before": "The compatible optical correction is a further condition; it does not follow from this contact lemma alone. To state it we first construct its incidence and bundle from the maps.\n",
+      "after": "The repair first gives a contact cocycle in the cubic gauge. We next recover its incidence by fixing four evaluations of each graph. The optical extension problem is a further step, since the graph equations alone impose no condition on the selected scale.\n"
+    },
+    {
+      "v11_start_line": 942,
+      "v11_stop_line_exclusive": 943,
+      "v12_start_line": 950,
+      "v12_stop_line_exclusive": 951,
+      "before": "because both routes continue the same solution to the same final Cauchy state. Their determinant is $c_{ij}$, not a globally imposed unit. Thus the Wronskian identifies\n",
+      "after": "because both routes continue the same solution to the same final Cauchy state. Section D.3 separates the frame change at a fixed incidence point from the transport between transverse slices. Their determinant is $c_{ij}$, not a globally imposed unit. Thus the Wronskian identifies\n"
+    },
+    {
+      "v11_start_line": 990,
+      "v11_stop_line_exclusive": 991,
+      "v12_start_line": 998,
+      "v12_stop_line_exclusive": 999,
+      "before": "These are exactly the normal tractor parallel equations. Their norm is constant. The Schouten transformation is\n",
+      "after": "These equations express parallelism of the normal tractor $I=(\\sigma,\\mu,\\rho)$, so its norm is constant. If $\\sigma$ is a unit at the mark, we may restrict to a neighborhood on which $\\sigma$ is nonvanishing. The Schouten transformation there is\n"
+    },
+    {
+      "v11_start_line": 1078,
+      "v11_stop_line_exclusive": 1081,
+      "v12_start_line": 1086,
+      "v12_stop_line_exclusive": 1093,
+      "before": "A closed difference $v$ of trial lifts changes $(a,Z)$ into\n$(a+o_mv,Z-\\Pi v)$. Since\n$L_mo_m=1-\\iota\\Pi$, the new correction is the old one minus $v$. The resulting marked geometric comparison preserves the selected density: its remaining difference is a scalar coboundary plus the six global modes just uniquely fixed. This proves trial independence at the needed geometric level, without asserting equality of arbitrary raw corner gauges.\n",
+      "after": "Compare two trials above the same corrected lower stage. In contact degree $m+1$ let $v$ be the class of the second trial minus the first, with coefficients in the highest ideal $J$. The change in the obstruction is $o_m v$, while the deficit in the free record changes by $-\\Pi_{m+1}v$. Since $L_m o_m=1-\\iota_{m+1}\\Pi_{m+1}$, the change in [@eq:gg-simultaneous-correction] is\n\n$$\n -L_m o_m v-\\iota_{m+1}\\Pi_{m+1}v=-v .\n$$\n\nThus the corrected contact difference is a coboundary. The corner maps of §D.6 identify the two incidences and induce a comparison of their optical bundles. After pullback, the difference of the sections solves the homogeneous flat equation with coefficients in $J$. The common marked value, gradient and numerical scalar remove the six modes above. This proves independence up to the marked comparison.\n"
+    },
+    {
+      "v11_start_line": 1086,
+      "v11_stop_line_exclusive": 1087,
+      "v12_start_line": 1098,
+      "v12_stop_line_exclusive": 1099,
+      "before": "Its lift to $A_{N+1}$ is this same coefficient polynomial, with zero new coefficient. Exponentiate it and use the fixed two-cocycle repair of Lemma 5.1; store opposite orientations by exact inversion. Lift the already selected local scalar/Cauchy representatives by the same coefficient rule, and recompute all unit inverses, scale changes, incidence and optical data from those representatives before applying Theorem 5.5. This fixes a raw sequence without additional free coefficients. Other trial lifts remain allowed for the geometric independence assertion of that theorem; the prescribed normalized output is the same. For a finite algebra without a chosen coefficient grading, any fixed linear lift can be used, with normalized comparison and restriction supplied by §6.\n",
+      "after": "Its lift to $A_{N+1}$ is this same coefficient polynomial, with zero new coefficient. Exponentiate it, apply the fixed two-cocycle repair of Lemma 5.1 and store opposite orientations by exact inversion. Lift the already selected local scalar/Cauchy representatives by the same coefficient rule, and recompute all unit inverses, scale changes, incidence and optical data from those representatives before applying Theorem 5.5. This fixes a raw sequence without additional free coefficients. For an ungraded small extension one can use a fixed linear lift and compare choices by §D.6. Once the marked geometries have been identified, the normalizer of §6.2 gives the same stored data on a common restriction.\n"
+    },
+    {
+      "v11_start_line": 1107,
+      "v11_stop_line_exclusive": 1108,
+      "v12_start_line": 1119,
+      "v12_stop_line_exclusive": 1120,
+      "before": "$b=(\\mathrm d_qj_A)^{-1}$ descended to $\\mathcal B$, its marked value must satisfy $b(o)=\\beta(e_o^2)$; the selected root has $\\sigma(o)=e_o$. The finite-jet invariant of Proposition 5.4 at the mark is the requested numerical $\\Lambda$. The complete family, its lift $j_A$, and $\\sigma$ are derived; no metric or scale is an independent input.\n",
+      "after": "$b=(\\mathrm d_qj_A)^{-1}$ descended to $\\mathcal B$, its marked value must satisfy $b(o)=\\beta(e_o^2)$; the selected root has $\\sigma(o)=e_o$. Read $\\lambda_\\sigma$ from the marked jet of this scale by [@eq:gg-selected-scale-prolongation] and require $\\lambda_\\sigma=\\Lambda$. This last test fixes the label. The existence of the scale and of its Einstein germ follows from the projective extension and root construction in Proposition 5.7 followed by Proposition 5.4. The complete family, its lift $j_A$ and the scale are all derived.\n"
+    },
+    {
+      "v11_start_line": 1187,
+      "v11_stop_line_exclusive": 1188,
+      "v12_start_line": 1199,
+      "v12_stop_line_exclusive": 1200,
+      "before": "The finite source procedure is the cochain construction of §5 and Proposition 5.9. For its convergence proof, Theorem 3.3 and Proposition 4.1 construct a bounded geometric comparison from the same original records. Section 6.2 defines one prescribed normalizer for both constructions, and Theorem 6.3 identifies every finite stored tuple with the corresponding Taylor coefficients of the comparison. The Cartan geometry is a proof witness, not an additional input to the finite source procedure.\n",
+      "after": "Fix the trial rule of §5 and the presentation $P$ of §6.2. Proposition 5.9 then determines each stored finite jet from the original input, before any amplitude radii or Cartan witness are chosen. For its convergence proof, Theorem 3.3 and Proposition 4.1 construct a bounded geometric comparison from the same original records. Section 6.2 defines one prescribed normalizer for both constructions, and Theorem 6.3 identifies every finite stored tuple with the corresponding Taylor coefficients of the comparison. The Cartan geometry is a proof witness, not an additional input to the finite source procedure.\n"
+    },
+    {
+      "v11_start_line": 1212,
+      "v11_stop_line_exclusive": 1213,
+      "v12_start_line": 1224,
+      "v12_stop_line_exclusive": 1225,
+      "before": "The metric, inverse and any specified finite derivatives have common bounds.\n",
+      "after": "Use the same Cartan family on an open neighborhood of the retained disk $|\\varepsilon|\\le T_b$. Cover the compact sky by finitely many smaller direction charts inside their parents. On these charts choose the spatial radius so that the required denominators stay away from zero and the images of the maps and their inverses stay inside their respective parents. Interior Cauchy estimates on a further common restriction bound the metric, its inverse and any prescribed finite list of derivatives.\n"
+    },
+    {
+      "v11_start_line": 1247,
+      "v11_stop_line_exclusive": 1248,
+      "v12_start_line": 1259,
+      "v12_stop_line_exclusive": 1260,
+      "before": "The augmented stored tuple consists of these contact maps and inverses, contact multipliers and inverses, scalar graph and evaluation inverses, actual density and Cauchy states, moving hit maps, optical matrices and inverses, and the derived affine transitions and inverse transitions. This definition fixes the representative, not just its geometric isomorphism class. It also defines its finite-algebra version by the same ODEs and unit inverses.\n",
+      "after": "The augmented stored tuple consists of these contact maps and inverses, contact multipliers and inverses, scalar graph and evaluation inverses, actual density and Cauchy states, moving hit maps, optical matrices and inverses, and the derived affine transitions and inverse transitions. For fixed $P$ these operations determine the representative on common restrictions. Auxiliary radii can vary because the initialized solutions restrict to the same germs. The same ODEs and unit inverses define the finite-algebra version.\n"
+    },
+    {
+      "v11_start_line": 1304,
+      "v11_stop_line_exclusive": 1308,
+      "v12_start_line": 1316,
+      "v12_stop_line_exclusive": 1320,
+      "before": "Their canonical bundles, $I$ and $X$ then agree, not just their scalar norm. Apply the same $P$ on both sides. Normal development, prescribed Moser path, initialized flow, graph projection and the same four-evaluation inverse have unique identical solutions. Their fresh tangent-sky graphs, potentials, hit maps, selected Cauchy states and optical fundamental matrices agree by the same finite ODE uniqueness. The affine matrices are the same finite functions of these states. This proves equality of every augmented component and inverse. It also proves compatibility under truncation.\n\nPut $a_n=[\\varepsilon^n]Y_C$, so $Y_C(\\varepsilon)=\\sum_{n\\ge0}a_n\\varepsilon^n$ and $X_N=\\sum_{n=0}^Na_n\\varepsilon^n$. Coefficient Cauchy estimates on $|\\varepsilon|=T_c$ give\n$\\|a_n\\|\\le M_CT_c^{-n}\\le M_CT_*^{-n}$. Hence $\\|Y_C(1)-X_N(1)\\|\\le\\sum_{n>N}\\|a_n\\|$, and summing the geometric series proves the displayed tail. A finite-stage coefficient initially defined on a smaller spatial neighborhood has a common representative because, as a germ, it equals the corresponding coefficient of the single holomorphic tuple $Y_C$. The exact cocycles and inverse identities hold for all truncations and hence for the common analytic sum.\n",
+      "after": "The marked normal identification of the metric jets induces the identification of their canonical bundles. In the physical splitting it carries $I_\\varepsilon$ and the position section $X$ to their counterparts by [@eq:gg-common-canonical-sections]. With the same $P$, radial spin transport, the prescribed Moser flow, graph projection and four-evaluation inversion have the same initial data and equations. The resulting tangent-sky graphs, potentials, hit maps, selected Cauchy states and optical fundamental matrices agree by uniqueness. The affine matrices are the same finite functions of these states. Thus all stored components and their inverses agree modulo $\\varepsilon^{N+1}$, compatibly with truncation.\n\nAt this point the comparison neighborhood for a given parameter and order $N$ may depend on both. Put $a_n=[\\varepsilon^n]Y_C$. Each $a_n$ is defined on the common spatial domain of the single holomorphic tuple of Proposition 6.2 and represents the corresponding finite coefficient germ for every $N\\ge n$. On this domain take $X_N=\\sum_{n=0}^Na_n\\varepsilon^n$. Cauchy estimates on $|\\varepsilon|=T_c$ give\n$\\|a_n\\|\\le M_CT_c^{-n}\\le M_CT_*^{-n}$. Hence $\\|Y_C(1)-X_N(1)\\|\\le\\sum_{n>N}\\|a_n\\|$, and summing the geometric series proves the displayed tail. The exact cocycles and inverse identities hold for all truncations and hence for the common analytic sum.\n"
+    },
+    {
+      "v11_start_line": 1404,
+      "v11_stop_line_exclusive": 1405,
+      "v12_start_line": 1416,
+      "v12_stop_line_exclusive": 1417,
+      "before": "All moduli inverses, normal coordinates, unit roots, transversal hits and prolongations used here are finite holomorphic operations with retained unit margins. Their restrictions to parameter jets are therefore the same operations. ∎\n",
+      "after": "For a conditioned bounded family use the given complete lines and their holomorphic incidence charts over a neighborhood of the retained parameters. On a finite cover choose the invertible minors for the Kodaira maps in the marked frames. On smaller compact charts these minors and the calibrated line factors stay away from zero, and the initialized transversal hits stay inside their parents. The central value $\\sigma(o)=1$ then gives a common smaller neighborhood on which $\\sigma^{-1}$ is holomorphic. The normal coordinates and prolongations on these domains are jointly holomorphic and restrict to the same operations on finite parameter jets. ∎\n"
+    },
+    {
+      "v11_start_line": 1435,
+      "v11_stop_line_exclusive": 1435,
+      "v12_start_line": 1447,
+      "v12_stop_line_exclusive": 1449,
+      "before": "",
+      "after": "More precisely, fix the background and let $\\mathcal I_\\ell$ be the ideal of the marked line. Two analytic solutions with the same field jet through order $N$ have difference of order at least $N+1$ at the mark. By §E.5 their images under $K_Z$ agree modulo $\\mathcal I_\\ell^{N+1}$. This specifies the registered class for a compatible jet. The next proof supplies a single analytic solution realizing the prescribed jets at every order.\n\n"
+    },
+    {
+      "v11_start_line": 1450,
+      "v11_stop_line_exclusive": 1450,
+      "v12_start_line": 1464,
+      "v12_stop_line_exclusive": 1466,
+      "before": "",
+      "after": "Here $\\varepsilon$ scales the entire input, including $\\Lambda$, while $t$ varies only the negative record. The background for the field equation is $g(\\varepsilon,0)$ at that same amplitude.\n\n"
+    },
+    {
+      "v11_start_line": 1453,
+      "v11_stop_line_exclusive": 1454,
+      "v12_start_line": 1469,
+      "v12_stop_line_exclusive": 1470,
+      "before": "The ordered jets of this witness obey exactly the finite linear recurrence just specified. At each order, equality of the inhomogeneous equations and free component, with the highest-kernel description, gives equality of the whole jet. This proves consistency of the finite rule without putting the witness into that rule as an input. Lemma E.2 and Theorem E.1 then make its registered coefficients literally the coefficients of the one representative $K_Z\\psi_\\varepsilon$.\n",
+      "after": "The ordered jets of this witness obey exactly the finite linear recurrence just specified. At each order, equality of the inhomogeneous equations and free component, with the highest-kernel description, gives equality of the whole jet. This proves consistency of the finite rule without putting the witness into that rule as an input. Lemma E.2 in §E.6 supplies the separated short-leaf quotient of the background. On this quotient Theorem E.1 and the filtration in §E.5 identify the registered coefficients with those of the single representative $K_Z\\psi_\\varepsilon$.\n"
+    },
+    {
+      "v11_start_line": 1515,
+      "v11_stop_line_exclusive": 1515,
+      "v12_start_line": 1531,
+      "v12_stop_line_exclusive": 1533,
+      "before": "",
+      "after": "For a holomorphic family of independently supplied presentations we take the contact forms in the incidence charts meeting the marked sky to be jointly holomorphic in the parameters and the chart variables. This condition concerns the forms evaluated in those charts. In the generated family it follows from the Hilbert forms, hit maps and prescribed Moser identifications of §§6.1–6.2.\n\n"
+    },
+    {
+      "v11_start_line": 1519,
+      "v11_stop_line_exclusive": 1520,
+      "v12_start_line": 1537,
+      "v12_stop_line_exclusive": 1538,
+      "before": "Two admitted analytic presentations with the same whole original records, numerical scalar and mark have actual holomorphic contact-affine comparisons. They intertwine the full transition maps, compact sky lifts, projective extensions and selected root. They are coherent under composition and holomorphic on conditioned common parents.\n",
+      "after": "Two admitted analytic presentations with the same whole original records, numerical scalar and mark have actual holomorphic contact-affine comparisons. They intertwine the full transition maps, compact sky lifts, projective extensions and selected root. They are coherent under composition. For the holomorphic families just specified, the comparisons are jointly holomorphic on conditioned common parents.\n"
+    },
+    {
+      "v11_start_line": 1567,
+      "v11_stop_line_exclusive": 1568,
+      "v12_start_line": 1585,
+      "v12_stop_line_exclusive": 1586,
+      "before": "These are the direct composition formulas for the displayed affine maps. The normal isometries compose, and the two composite affine lifts agree on the canonical incidence and therefore agree everywhere in their chart germs. Identity and inverse comparisons follow in the same way. Every map here is a finite exponential, parallel transport, transversal hit, unit ratio or initialized linear ODE. The bounds of §§6 and D give the asserted common domains. ∎\n",
+      "after": "These are the direct composition formulas for the displayed affine maps. The normal isometries compose, and the two composite affine lifts agree on the canonical incidence and therefore agree everywhere in their chart germs. Identity and inverse comparisons follow in the same way. For the family assertion, the marked exponential maps, parallel transports and transverse hits depend holomorphically on the joint variables. On each chart evaluate the contact identity defining $d_i$ on a local vector field on which $\\alpha_i^1$ is a unit. The resulting ratio is jointly holomorphic, as is $u_i$ by the hit formula. On a finite cover the given buffers and unit margins allow a common restriction for these operations and their inverses. The comparison of the two optical columns in these frames is written out in Proposition J.4. ∎\n"
+    },
+    {
+      "v11_start_line": 1623,
+      "v11_stop_line_exclusive": 1624,
+      "v12_start_line": 1641,
+      "v12_stop_line_exclusive": 1644,
+      "before": "If $U^+=0$, interchange the spin factors and the two rulings. The same curvature contraction, compact-line and annihilator arguments give the opposite ordinary quotient and its cotangent comparison. In the original convention its apparent positive dual Hamiltonian is obtained from $F_{-6}$ by the fixed residue dictionary, not by adding another input. The finite flow and inverse estimates used above are the ones of §§6 and E.2, so the diagrams have common representatives in bounded families at every numerical scalar. ∎\n",
+      "after": "If $U^+=0$, interchange the spin factors and the two rulings. The same curvature contraction, compact-line and annihilator arguments give the opposite ordinary quotient and its cotangent comparison. In the original convention the fixed residue dictionary obtains its dual Hamiltonian from $F_{-6}$.\n\nFor a bounded family use §6 and Lemma E.2 in §E.6 to choose common short-leaf charts, with the whole-fiber overlap domains of §E.2. On a finite cover of the retained skies choose full-rank minors of $\\mathrm dC$ and take smaller closed chart domains on which those minors stay away from zero. The local inverses then have common margins. The compactness argument for injectivity above applies over the retained parameters as well, by taking a subsequence converging to one parameter and using the local inverse there in the total space. This gives common representatives on either axis, including at $\\Lambda=0$. ∎\n"
+    },
+    {
+      "v11_start_line": 1694,
+      "v11_stop_line_exclusive": 1695,
+      "v12_start_line": 1714,
+      "v12_stop_line_exclusive": 1715,
+      "before": "Actual null transport, contact forms, optical solutions and compact affine lifts are natural under this conjugation. Unit roots have the fixed central branch. The contact-affine comparisons of Proposition 8.1 provide the same induced reality on all admitted representative charts. Real point changes and full real spin lifts are the restrictions of Theorem 8.3.\n",
+      "after": "Actual null transport, contact forms, optical solutions and compact affine lifts are natural under this conjugation. Unit roots have the fixed central branch. The contact-affine comparisons of Proposition 8.1 provide the same induced reality on all admitted representative charts. Real point changes and full real spin lifts are the restrictions of Theorem 8.3. For a family paired by conjugation, the comparison sends the fiber at a parameter to the conjugate partner over the conjugate parameter. On the fixed real slice the exchange of the two complete chiral records and the compatible markings give the real structure just constructed.\n"
+    },
+    {
+      "v11_start_line": 1704,
+      "v11_stop_line_exclusive": 1705,
+      "v12_start_line": 1724,
+      "v12_stop_line_exclusive": 1725,
+      "before": "The source Hamiltonians and their interaction are the original ones of §5 and Proposition 9.1. The explicitly fixed cochain splittings and zero-record symbol inverse are proved in Appendix C; they correct the optical defect while retaining the complete free record. Proposition 5.8 fixes the operator/point orientation. Theorem 5.5 is the finite generating law. Proposition 5.9 fixes its trial execution and proves finite-prefix source dependence, including the normalization of its own derived geometry. The prescribed normalization and coefficient comparison of Theorem 6.3 prove common convergence of its maps, inverse maps, section, incidence and canonical connection.\n",
+      "after": "We use the two Hamiltonians of [@eq:gg-two-contact-lifts] with the contact bracket of §5. The fixed cochain splittings and zero-record symbol inverse of Appendix C correct the optical defect while retaining the complete free record. Proposition 5.8 fixes the operator/point orientation. Apply Theorem 5.5 at each step of the zero-new-coefficient trial rule. Proposition 5.9 proves finite-prefix dependence for this execution, including the normalization of its own derived geometry. This one sequence suffices for the correspondence. The prescribed normalization and coefficient comparison of Theorem 6.3 prove common convergence of its maps, inverse maps, section, incidence and canonical connection.\n"
+    },
+    {
+      "v11_start_line": 1816,
+      "v11_stop_line_exclusive": 1817,
+      "v12_start_line": 1836,
+      "v12_stop_line_exclusive": 1837,
+      "before": "This is an admitted contact trial, rather than an assumed Einstein output. The short null-geodesic and transverse-hit construction applied to the displayed nondegenerate analytic metric gives actual contact cocycles and compact skies, without an Einstein hypothesis. Its first variations have classes\n",
+      "after": "To see why this metric gives an admissible contact trial, apply the short null-geodesic and transverse-hit construction of §4 to its nondegenerate analytic representative and then restrict to $A$. The construction uses only the conformal geometry at this step. It gives actual contact cocycles and compact skies. Their first variations have classes\n"
+    },
+    {
+      "v11_start_line": 1820,
+      "v11_stop_line_exclusive": 1821,
+      "v12_start_line": 1840,
+      "v12_stop_line_exclusive": 1841,
+      "before": "The linear vacuum-record isomorphism and analytic corner splittings of Appendix C identify these with the original two encoded lift classes and make their representatives agree. Pulling the lower selected states through the same comparison retains the highest nonzero optical class. This establishes an allowed contact-cocycle trial; it does not assert that a particular fixed two-cocycle repair selects this exact intermediate coefficient.\n",
+      "after": "The linear vacuum-record isomorphism in Appendix C identifies these classes with the two encoded first-order lifts. Split the resulting coboundaries on the analytic corners as in Appendix C and use the corresponding chart changes to match the representatives. Pull the lower selected states through the same comparison as in §D.6. The highest optical class is unchanged. This puts the displayed trial among the admissible choices in Theorem 5.5. The prescribed repair in Proposition 5.9 can choose a different intermediate coefficient.\n"
+    },
+    {
+      "v11_start_line": 1831,
+      "v11_stop_line_exclusive": 1832,
+      "v12_start_line": 1851,
+      "v12_stop_line_exclusive": 1852,
+      "before": "Thus $g+tsH\\,\\mathrm dx^2$ is exactly Ricci-flat over $A$. Any highest free-record change can subsequently be removed by the flat vacuum inclusion of Appendix C. This last operation uses that proved inclusion; it is not part of the displayed finite Ricci calculation. ∎\n",
+      "after": "Thus $g+tsH\\,\\mathrm dx^2$ is exactly Ricci-flat over $A$. This completes the mixed Ricci calculation. If the resulting coefficient carries a free record, subtract its flat vacuum lift from Appendix C at order $ts$. Since $(t,s)ts=0$ in $A$, this last change contributes only its linearized Ricci tensor at $\\eta$, which vanishes. ∎\n"
+    },
+    {
+      "v11_start_line": 1879,
+      "v11_stop_line_exclusive": 1880,
+      "v12_start_line": 1899,
+      "v12_stop_line_exclusive": 1900,
+      "before": "The hypotheses specify the finite-contact-jet setting and the conformal comparisons covered by Proposition 9.3. The present optical construction uses the complete compact family and falls outside them. This proposition says nothing against constructions using that family, a Legendrian seed, infinite-order operations or noncommutative algebras.\n",
+      "after": "The conclusion uses both hypotheses of Proposition 9.3, finite-order dependence on the bare contact jets and naturality for the stated conformal comparisons. The optical construction of §5 uses the complete family of compact skies. Constructions using a Legendrian seed, infinite-order operations or noncommutative algebras are also outside the argument.\n"
+    },
+    {
+      "v11_start_line": 1929,
+      "v11_stop_line_exclusive": 1932,
+      "v12_start_line": 1949,
+      "v12_stop_line_exclusive": 1952,
+      "before": "Both original contact source operations have order-one microdifferential representatives in the same original twistor coordinates. At every finite amplitude order, the corrected active overlaps have compatible filtered, adjoint-preserving operator comparisons and exact coherent inner triple comparisons. Their first negative-order unit sheaf transports precisely the calibrated affine torsor. Each fixed admitted analytic contact-affine object also has its canonical structured quantization and framed simple point objects on its complete skies.\n\n*Proof.* Appendix F.1 constructs the source operators and proves their analytic symbol bounds. Theorem F.1 proves the finite comparisons and all triple and quadruple identities. Proposition F.2 identifies the derived-sheaf torsor transport with the original affine law, retaining the moving arguments. Section F.4 applies the fixed-manifold quantization and structured uniqueness theorems with the filtration, full symbols and adjoint coherences retained. Proposition F.3 proves the framed point assertion using the symplectization of each sky. ∎\n",
+      "after": "Both original contact source operations have skew microdifferential representatives of order at most one in the same original twistor coordinates. Their degree-one symbols are $p_0h_+$ and $p_0h_-$. At every finite amplitude order, the corrected active overlaps have compatible filtered, adjoint-preserving operator comparisons and exact coherent inner triple comparisons. Their first negative-order unit sheaf transports precisely the calibrated affine torsor. Each fixed admitted analytic contact-affine object also has its canonical structured quantization and framed simple point objects on its complete skies.\n\n*Proof.* Section F.1 constructs the source operators. For the negative class it first differentiates the convergent dual representative and then lifts the resulting homogeneous symbol. Theorem F.1 proves the finite comparisons and all triple and quadruple identities. Proposition F.2 identifies the derived-sheaf torsor transport with the original affine law, retaining the moving arguments. Section F.4 applies the fixed-manifold quantization and structured uniqueness theorems with the filtration, full symbols and adjoint coherences retained. Proposition F.3 proves the framed point assertion using the symplectization of each sky. ∎\n"
+    },
+    {
+      "v11_start_line": 1941,
+      "v11_stop_line_exclusive": 1942,
+      "v12_start_line": 1961,
+      "v12_stop_line_exclusive": 1962,
+      "before": "*Proof.* Theorem F.4 proves analytic transport on the classical tubes already furnished by Theorem 6.3, with coefficientwise locality and factorial symbol bounds. Lemma F.5 constructs the analytic negative-order units needed for coherence. Theorem F.6 applies these results to the actual overlap family, retaining exact inverse orientation and the same classical symbols. Proposition F.7 gives the finite comparison and the literal preservation of the affine cochains. ∎\n",
+      "after": "*Proof.* Theorem F.4 proves analytic transport on the classical tubes already furnished by Theorem 6.3, with coefficientwise locality and factorial symbol bounds. Lemma F.5 constructs the analytic negative-order units needed for coherence. Theorem F.6 applies these results to the actual overlap family, retaining exact inverse orientation and the same classical symbols. Fix the analytic family. By Theorem 6.3 any two executions of the prescribed rule have the same stored jets on a common restriction. Thus one can use these jets in Proposition F.7 with either execution. Its edge unit is fixed before testing the operator action and acts trivially on the first negative-order unit sheaf. This proves the comparison and literal preservation of the affine cochains without identifying the intermediate trial presentations. ∎\n"
+    },
+    {
+      "v11_start_line": 1951,
+      "v11_stop_line_exclusive": 1952,
+      "v12_start_line": 1971,
+      "v12_stop_line_exclusive": 1972,
+      "before": "*Proof.* The sky embeddings are the actual complete families of Theorem 6.3. Their fixed ruled parameterization and marking supply the relative root $\\mathcal O(-1,-1)$ and its calibrated frames, including any retained base factor. Lemma G.1 constructs the analytic local module and proves division by its finite defining ideal. Lemma G.2 constructs tangent transport with uniform factorial bounds. Theorem G.3 constructs joint Hom generators and proves the exact equation $\\tau_{ij}\\tau_{jk}=C_{ijk}\\tau_{ik}$, keeping the full operator associator. Proposition G.4 proves the framed relative uniqueness. ∎\n",
+      "after": "*Proof.* On the source side Theorem 6.3 already supplies the complete family of sky embeddings. The construction for an independently given central characteristic is in Proposition H.3. Their fixed ruled parameterization and marking supply the relative root $\\mathcal O(-1,-1)$ and its calibrated frames, including any retained base factor. Lemma G.1 constructs the analytic local module and proves division by its finite defining ideal. Lemma G.2 constructs tangent transport with uniform factorial bounds. Theorem G.3 constructs joint Hom generators and proves the exact equation $\\tau_{ij}\\tau_{jk}=C_{ijk}\\tau_{ik}$, keeping the full operator associator. Proposition G.4 proves the framed relative uniqueness. ∎\n"
+    },
+    {
+      "v11_start_line": 1961,
+      "v11_stop_line_exclusive": 1962,
+      "v12_start_line": 1981,
+      "v12_stop_line_exclusive": 1982,
+      "before": "*Proof.* Lemma F.8 gives actual relative normalized inner comparisons for maps with the same full symbols. Theorem G.5 applies it to the actual source physical maps, with the nonlinear physical amplitude and independent internal construction amplitude distinguished. It retains both associators in descent, constructs the module comparisons using the actual flattened generators, and gives the antilinear square and its framed-module coherence with the compatible Lorentz root calibration. The physical Hom assertion is over exactly the enriched admission of Theorem 8.3; full spin labels are retained separately from their possible scalar kernels. ∎\n",
+      "after": "*Proof.* Lemma F.8 gives actual relative normalized inner comparisons for maps with the same full symbols. Theorem G.5 applies it to the actual source physical maps, with the nonlinear physical amplitude and independent internal construction amplitude distinguished. It retains both associators in descent, constructs the module comparisons using the actual flattened generators, and gives the antilinear square and its framed-module coherence with the compatible Lorentz root calibration. The physical Hom assertion uses the full spin labels and the composition law [@eq:gg-source-physical-composition] of Theorem 8.3, even when the action on scalars has a kernel. ∎\n"
+    },
+    {
+      "v11_start_line": 1972,
+      "v11_stop_line_exclusive": 1977,
+      "v12_start_line": 1992,
+      "v12_stop_line_exclusive": 2009,
+      "before": "*Proof.* Theorem H.4 gives the two actual inverses between the independently specified operator domain and Definition 5.6's calibrated affine domain. Definition 5.6 and Proposition 5.7, D.7–D.8 and Theorem 2.4 give the latter's inverse comparisons with all marked Einstein germs and their original analytic records. Composing these actual comparisons supplies the decoder on every independently admitted operator object.\n\nFor the other direction use the actual source operators of F.1, their corrected analytic overlaps of Theorem F.6 and the calibrated module family of Appendix G. Their full symbols and first-unit torsor are literally the original actual contact-affine tuple. The counit of H.4 compares this supplied source operator object with the constructed quantization of that tuple. Thus composing the classical counit and H.4's counit compares the decoded-and-regenerated source object to the supplied independent object, with both associators and all module maps. The opposite source composite is the initialized comparison with the same whole records. Theorem H.4's uniqueness proves the unit/counit and finite naturality diagrams.\n\nProposition H.5 identifies the actual source operation and the full holomorphic preservation obstruction, with the same $o_m$, $L_m$ and fresh correction. Einsteinity follows from the independent admission by Proposition 5.4. The physical/full-spin and coupled Lorentz assertions are those of H.4 and §8, with the labels retained. The source estimates of §§3–6 and the conditioned operator/module estimates of F–H give the common families and their actual finite jets. No Weyl-type determinant or $\\Lambda$ is inverted. ∎\n",
+      "after": "*Proof.* Write $F$ for passage to the classical data and $Q$ for quantization as in Theorem H.4. For each independent object $O$, that theorem supplies a framed comparison $\\rho_O:O\\to QF(O)$ on a common refinement. This first comparison requantizes the classical data of $O$. To decode $O$, apply Proposition 5.7 and §§D.7–D.8 to the calibrated affine object $F(O)$ of Definition 5.6. Proposition 5.4 gives its marked Einstein metric and numerical label. Theorem 2.4 recovers both complete chiral records of this metric and hence the original input classes.\n\nApply the prescribed source construction to the recovered classes and label, and denote the regenerated operator object at amplitude one by $O_{\\mathrm{gen}}$. The operators of §F.1, the corrected overlaps of Theorem F.6 and the calibrated modules of Appendix G give $F(O_{\\mathrm{gen}})$ with exactly the corrected contact symbols and first-unit torsor. The classical inverse comparison gives $\\theta:F(O)\\to F(O_{\\mathrm{gen}})$. On the common restriction the return to the regenerated object is\n\n$$\n O\\xrightarrow{\\ \\rho_O\\ }QF(O)\n   \\xrightarrow{\\ Q(\\theta)\\ }QF(O_{\\mathrm{gen}})\n   \\xrightarrow{\\ \\rho_{O_{\\mathrm{gen}}}^{-1}\\ }O_{\\mathrm{gen}} .\n$$\n\nIts inverse is the comparison from the regenerated object to $O$. The equations of Theorem H.4 keep both associators and the actual module actions at each step. Their normalized uniqueness gives the triangle and finite naturality diagrams.\n\nIn the opposite direction start with a bounded holomorphic input family. Choose a closed amplitude disk of radius greater than one inside the common disk of Theorem 6.3. Retain its product with the full compact parameter set. The separated ray construction of Proposition 6.1 and the prescribed representatives of Proposition 6.2 give the classical incidence on a neighborhood of this product. Choose the finite charts and common restrictions of Theorem H.4 for the stipulated diagram, including all required inverse maps and double, triple and quadruple overlaps. Theorem F.6 supplies the relative symbol bounds and the normalized units. Theorem G.3 and Proposition G.4 supply the relative roots, locally standard modules and whole-family framing. This places the generated family in the domain of Definition H.1 throughout the retained set.\n\nThe recovered label and records are $\\varepsilon\\Lambda,\\varepsilon U^+,\\varepsilon U^-$ by the marked comparison of Theorem 6.3 and the record identities in §§3–4. Restricting to $\\varepsilon=1$ gives the two original classes and the numerical label. The finite parameter jets in both directions are restrictions of these same holomorphic representatives.\n\nProposition H.5 identifies the source operation and the full holomorphic preservation obstruction, with the same $o_m$, $L_m$ and fresh correction. Theorem H.4 and §8 give the physical comparisons, their full spin labels and the coupled Lorentz operation. No Weyl-type determinant or $\\Lambda$ is inverted. ∎\n"
+    },
+    {
+      "v11_start_line": 1991,
+      "v11_stop_line_exclusive": 1992,
+      "v12_start_line": 2023,
+      "v12_stop_line_exclusive": 2024,
+      "before": "1. The two unrestricted original classes in $\\mathcal A_\\Lambda$ act by skew order-one analytic operators in the same half-density model of F.1. Their coupled gluing retains the nonzero mixed principal brackets and lower-order microdifferential commutator terms; no independent dual-twistor input is added.\n",
+      "after": "1. The two unrestricted original classes in $\\mathcal A_\\Lambda$ act in the same analytic half-density model of §F.1 by skew operators of order at most one, with the prescribed degree-one symbols. For the pair of lifts in Proposition 9.1, the mixed principal bracket is not identically zero. It vanishes if either source is zero. The coupled gluing uses the full microdifferential commutator, including its lower-order terms. No independent dual-twistor input is added.\n"
+    },
+    {
+      "v11_start_line": 1993,
+      "v11_stop_line_exclusive": 1994,
+      "v12_start_line": 2025,
+      "v12_stop_line_exclusive": 2026,
+      "before": "3. A physical point is recognized from a compact supported simple object. Proposition H.3 constructs its complete four-dimensional family and full null Segre quadric, with actual associator-compatible module comparisons.\n",
+      "after": "3. A physical point is recognized from a supported simple object with compact characteristic and the data of Definition H.1. Proposition H.3 derives the complete four-dimensional family of supports and the full null Segre quadric. On that family the calibrated root and framing give the supported modules with their associator-compatible comparisons.\n"
+    },
+    {
+      "v11_start_line": 2007,
+      "v11_stop_line_exclusive": 2008,
+      "v12_start_line": 2039,
+      "v12_stop_line_exclusive": 2040,
+      "before": "*Proof.* Theorem I.4 proves the operator, infinity-structure and point-recognition assertions, using the actual source formulas and comparisons of F–H and Proposition I.3. Lemma I.1 and Proposition H.5 identify the pre-admission reduction defect with the same optical cochain and fixed inverse, followed by fresh recomputation. Theorem 9.10 supplies both inverse comparisons on the whole independent domains, with the stated physical Hom sets. Theorem 6.3 and the relative estimates of F–H supply the analytic family and jet assertions. All hypotheses are the original input and independent admission conditions already stated. ∎\n",
+      "after": "*Proof.* Theorem I.4 proves the operator, infinity-structure and point-recognition assertions, using the actual source formulas and comparisons of F–H and Proposition I.3. For item 1, Proposition 9.1 gives an explicit pair on which the mixed principal bracket is nonzero. On either pure axis the mixed bracket vanishes by bilinearity. Lemma I.1 and Proposition H.5 identify the pre-admission reduction defect with the same optical cochain and fixed inverse, followed by fresh recomputation. Theorem 9.10 supplies both inverse comparisons on the whole independent domains, with the stated physical Hom sets. Theorem 6.3 and the relative estimates of F–H supply the analytic family and jet assertions. All hypotheses are the original input and independent admission conditions already stated. ∎\n"
+    },
+    {
+      "v11_start_line": 2021,
+      "v11_stop_line_exclusive": 2026,
+      "v12_start_line": 2053,
+      "v12_stop_line_exclusive": 2058,
+      "before": "Einstein admission is the holomorphic projective-extension predicate; under the comparison it is equivalent to descent of that same selected infinity form. Every marked local analytic Einstein germ, with arbitrary Weyl type and numerical $\\Lambda\\in\\mathbb C$ including zero, is recovered. On the Lorentz restriction the rank-four comparison is the antilinear duality $(\\mathcal T_{\\mathrm{LT,ray}})_y\\to (\\mathcal T_{\\mathrm{LT,ray}}^*)_{\\iota(y)}$ of Proposition J.7, with the coupled square of G.5. These assertions hold for the bounded holomorphic families, actual finite jets and conditioned finite diagrams of Definition 2.1.\n\n*Proof.* Theorems 2.4 and 9.10 provide the source, geometric and independent operator correspondences. Proposition J.1, Theorem J.2 and Proposition J.3 construct the pre-admission normal spin transport and raywise local-twistor descent, with the same selected density and actual comparison data. Proposition J.4 identifies its optical evaluation with the point-plane pencil and supplied affine slice. Proposition J.5 identifies the pre-admission source defect and its correction. The natural comparisons of Theorem J.6 combine these identifications with the actual counits of H.4 and 9.10 on every independent object. Proposition J.7 proves the typed Lorentz compatibility. The common domains and restrictions are those of Theorem 6.3 and Appendices F–H after the finite buffered restrictions in J.5. ∎\n\nTheorem 9.12 gives a local analytic gravitational realization of Penrose's active-patching proposal in the projective operator model of Definition I.2 [@Penrose2015, §§5–6]. Its two independent classes lie on one $T_0$; their coupled source generates the contact fivefold and acts in one operator primitive, with the negative class represented by derivative variables. The holomorphic admission retains the affine torsor, root and calibration, and its selected optical section yields the Einstein scale and preserved infinity form by Propositions 5.4 and I.3. The fixed optical correction of Theorem 5.5 and Proposition H.5 constructs that admission from the source; compact point modules and raywise local-twistor descent supply the compared nonlocal incidence. A literal identification with every unreduced Palatial presentation remains a separate presentation question. The assertion is the stated local correspondence and preservation diagram, with no historical-priority claim.\n",
+      "after": "Einstein admission is the holomorphic projective-extension predicate. Under the comparison it is equivalent to descent of the same selected infinity form. Every marked local analytic Einstein germ, with arbitrary Weyl type and numerical $\\Lambda\\in\\mathbb C$ including zero, is recovered. On the Lorentz restriction the rank-four comparison is the antilinear duality $(\\mathcal T_{\\mathrm{LT,ray}})_y\\to(\\mathcal T_{\\mathrm{LT,ray}}^*)_{\\iota(y)}$ of Proposition J.7. For a paired family it covers conjugation of the parameter. On the fixed real slice it restricts to the coupled real structure with the prescribed root and frame. The geometric square uses the companion map on the dual. The normalized unit of Theorem G.5 implements the square on the algebra and modules. These assertions hold for the bounded holomorphic families, actual finite jets and conditioned finite diagrams of Definition 2.1.\n\n*Proof.* Fix the admissible source presentation and the prescribed execution of Proposition 5.9. Theorems 2.4 and 9.10 provide the geometric and operator correspondences for these choices. In applying Theorem J.6, choose the canonical model and the comparison for each marked object with its specified root data before taking the arrows. Use the same choice at every occurrence of that vertex. Proposition J.1, Theorem J.2 and Proposition J.3 construct the pre-admission normal spin transport and raywise local-twistor descent, with the same selected density and actual comparison data. Proposition J.4 identifies its optical evaluation with the point-plane pencil and supplied affine slice. Proposition J.5 identifies the pre-admission source defect and its correction. The natural comparisons of Theorem J.6 combine these identifications with the actual counits of H.4 and 9.10 on every independent object. Proposition J.7 proves the typed Lorentz compatibility. The common domains and restrictions are those of Theorem 6.3 and Appendices F–H after the finite buffered restrictions in §J.5. ∎\n\nThis resolves the local analytic gravitational googly problem posed in §1. Theorem 9.12 realizes Penrose's active-patching proposal in the projective operator model of Definition I.2 [@Penrose2015, §§5–6]. Two independent classes on one $T_0$ generate the contact fivefold through a coupled source law. They act in one operator primitive, with the negative class represented by derivative variables. The holomorphic admission retains the affine torsor, root and calibration, and its selected optical section yields the Einstein scale and preserved infinity form by Propositions 5.4 and I.3. The fixed optical correction of Theorem 5.5 and Proposition H.5 constructs that admission from the source. The prescribed representatives and their inverses converge by Theorem 6.3. Compact point modules and raywise local-twistor descent supply the compared nonlocal incidence. The inverse recovers both complete chiral records of the same marked germ. A literal identification with every unreduced Palatial presentation remains a separate presentation question. The assertion is the stated local correspondence and preservation diagram, with no historical-priority claim.\n"
+    },
+    {
+      "v11_start_line": 2232,
+      "v11_stop_line_exclusive": 2233,
+      "v12_start_line": 2264,
+      "v12_stop_line_exclusive": 2265,
+      "before": "Only this appendix uses the analytic constraint and evolution equations to establish finite algebraic consistency. The generator of §5 does not take their solutions as input. No common domain as the prefix length increases is asserted here.\n",
+      "after": "Only this appendix uses the analytic constraint and evolution equations to establish finite algebraic consistency. The generator of §5 does not take their solutions as input. The witness and its domain can depend on the finite list. The single germ realizing an entire factorially bounded record is constructed separately in Theorem 3.3 and Proposition 4.1.\n"
+    },
+    {
+      "v11_start_line": 2776,
+      "v11_stop_line_exclusive": 2777,
+      "v12_start_line": 2808,
+      "v12_stop_line_exclusive": 2809,
+      "before": "We also specify the closed-cochain lift $\\ell_n$ rather than choose uncontrolled degreewise representatives. Give the constant tensor spaces their full Hilbert norms and the two fixed line bundles their product Fubini–Study metrics. Identify\n",
+      "after": "For each degree $n$ we fix a single closed-cochain lift $\\ell_n$ before applying the correction. We give the construction because the same lift must work for every input and satisfy an estimate summable in $n$. Give the constant tensor spaces their full Hilbert norms and the two fixed line bundles their product Fubini–Study metrics. Identify\n"
+    },
+    {
+      "v11_start_line": 3018,
+      "v11_stop_line_exclusive": 3018,
+      "v12_start_line": 3050,
+      "v12_stop_line_exclusive": 3052,
+      "before": "",
+      "after": "In §C.5 the two properties that enter the estimate for $L_m$ are the degree shift and the bound on one smaller polydisc. The fixed cochain lift there is the map $\\ell_n$ of §C.1.\n\n"
+    },
+    {
+      "v11_start_line": 3164,
+      "v11_stop_line_exclusive": 3165,
+      "v12_start_line": 3198,
+      "v12_stop_line_exclusive": 3210,
+      "before": "These are comparisons in an existing root line, not new independent roots of $\\mathcal L$. The preceding projective covariance gives\n",
+      "after": "The given root pair fixes the branch in the existing line. At the same incidence point put $a=\\sqrt{f'/h}$. Differentiating the change of frame gives\n\n$$\n \\binom{y_v}{\\partial_v y_v}\n =J_{vu}\\binom{y_u}{\\partial_u y_u},\\qquad\n J_{vu}=\\begin{pmatrix}\n a&0\\\\ (\\partial_u a)/f'&a/f'\n \\end{pmatrix},\\qquad\n \\det J_{vu}=h^{-1}.\n$$\n\nFor two different slices, first transport the state in the old frame to the new incidence point and then apply $J_{vu}$ there. The projective covariance of §D.2 gives\n"
+    },
+    {
+      "v11_start_line": 3323,
+      "v11_stop_line_exclusive": 3324,
+      "v12_start_line": 3368,
+      "v12_stop_line_exclusive": 3369,
+      "before": "The identities $Lo=1-\\iota\\Pi$ and $\\Pi\\iota=1$ make the selected correction change by $-v$. This proves the trial independence claimed in §5 as a correction of the intrinsic contact-plus-section problem.\n",
+      "after": "The identities $Lo=1-\\iota\\Pi$ and $\\Pi\\iota=1$ make the selected correction change by $-v$. This cancels the difference of contact classes. We now construct the comparison that identifies the selected sections.\n"
+    },
+    {
+      "v11_start_line": 3344,
+      "v11_stop_line_exclusive": 3345,
+      "v12_start_line": 3389,
+      "v12_stop_line_exclusive": 3403,
+      "before": "Compare two corrected lifts with the same lower object, original record and numerical scalar, after fixing the same normal central gauge and actual spin lift. Translation, linear frame/dilation and quadratic special-conformal freedom have already been fixed. The remaining highest Hamiltonian corners have $n\\ge3$. Their contact difference $v$ is closed, with $o[v]=0$ because both sections glue and $\\Pi[v]=0$ because their full records agree. Exactness gives $[v]=0$, so $\\delta b=v$; the preceding vanishing makes this highest corner unique. Transport the section by the natural optical comparison. The remaining difference lies in $H^0(\\mathcal S_m)$ and vanishes by its kernel calculation and the same value, gradient and scalar normalizations.\n",
+      "after": "Compare two corrected lifts of the same lower object across a small extension with kernel $J$, $\\mathfrak mJ=0$. Use the same original record, numerical scalar, normal central gauge and actual spin lift. Translation, linear frame, dilation and special-conformal freedom have already been fixed. In degree $n=m+1\\ge3$ the remaining contact difference $v_n$ is closed. We have $o_m[v_n]=0$ because both sections glue, and $\\Pi_{m+1}[v_n]=0$ because the two records agree. Exactness gives $\\delta b_n=v_n$ and the preceding vanishing gives uniqueness of $b_n$.\n\nAt a fixed parameter stage these corners are holomorphic after spatial restriction. Use the sheaves $A_n,B_n$ of [@eq:gg-contact-tautological-resolution]. Split $v_n=\\delta u_n$ in $A_n$ by the Laurent contraction of §C.1. Then $d_nu_n$ is global in $B_n$ and, since $[v_n]=0$, is the image of a global $k\\cdot\\xi_n$ in $A_n$. Thus $b_n=u_n-k\\cdot\\xi_n$. To bound this subtraction write $d_nu_n=h_{ab}k^ak^b/(2n)$ with $h$ trace-free. By §C.2, $\\mathsf K\\xi_n=h$. In [@eq:gg-contact-killing-finite-type] the right side now acquires the term\n$\\tfrac12(\\partial_a h_{bc}+\\partial_b h_{ac}-\\partial_c h_{ab})$.\nThe same divergence and trace give $\\partial^2\\vartheta$ as a fixed linear combination of second derivatives of $h$. Hence $\\partial^3\\xi_n$ is also such a combination. Contracting with $x^ax^bx^c$ recovers $n(n-1)(n-2)\\xi_n$ by homogeneity. These operations cost at most a polynomial in $n$ in fixed coefficient norms, apart from fixed exponential changes of norm on the buffered charts. The analytic bounds on $v_n$ therefore sum for $b_n$ on a smaller tube.\n\nWrite $b_i$ for the resulting primitive on chart $i$ and $v_{ij}=b_j-b_i$ in the common reference frame. By Proposition 5.8 the second point map differs from the first by $-X_{v_{ij}}$ in that frame. Since $J^2=0$, the corner maps $K_i=1+X_{b_i}$ from the first atlas to the second satisfy $K_i\\Phi^{(1)}_{ij}=\\Phi^{(2)}_{ij}K_j$. They take a sky graph to a sky graph. Reading its four evaluations in the second presentation fixes the induced change of point coordinates, by Proposition 5.2. Thus the maps identify the incidences, in agreement with the embedded description of §D.7. Let $A_i(z)$ be the optical comparison in chart $i$, obtained by the slice transport and frame change of §D.3. Both routes continue the same solution to the same final state, so\n\n$$\n A_i(\\Phi^{(1)}_{ij}z)B^{(1)}_{ij}(z)\n =B^{(2)}_{ij}(K_j z)A_j(z).\n$$\n\nConsequently the differences $A_i(z)^{-1}s_i^{(2)}(K_i z)-s_i^{(1)}(z)$ glue with the first transitions. They vanish on reduction to the lower object. Since $\\mathfrak mJ=0$, only the flat transition acts on their coefficients in $J$. Under the density identification of §D.4, the global difference summed over all weights has the form $a+b\\cdot x+\\gamma q$ of §D.5. Read the value and gradient after pullback in the common marked density frame. The corner Hamiltonians start in degree three, so their normal displacements start in degree three and their multiplier corrections in degree two. They leave these initial data unchanged. Hence $a=b=0$. The common numerical scalar then gives $12\\gamma=0$ by §D.5. This identifies the two selected sections.\n"
+    },
+    {
+      "v11_start_line": 3406,
+      "v11_stop_line_exclusive": 3407,
+      "v12_start_line": 3464,
+      "v12_stop_line_exclusive": 3465,
+      "before": "$H^0(\\Omega_Q^1\\otimes\\mathcal L)=0$.\n",
+      "after": "$H^0(\\Omega_Q^1\\otimes\\mathcal L)=0$. In §H.3 the same normal sequence is applied at the marked central characteristic in each fiber. The relative construction there keeps track of that center as the external parameter varies.\n"
+    },
+    {
+      "v11_start_line": 3735,
+      "v11_stop_line_exclusive": 3736,
+      "v12_start_line": 3793,
+      "v12_stop_line_exclusive": 3794,
+      "before": "The use of $q_+$ in §§E.1–E.5 is legitimate for an independently supplied ordinary background. For a source-generated pure chiral metric, its initial quotient must first be constructed from the distribution itself. We give that step separately.\n",
+      "after": "The use of $q_+$ in §§E.1–E.5 is legitimate for an independently supplied ordinary background. For a source-generated pure chiral metric, its initial quotient must first be constructed from the distribution itself. Once that quotient is constructed, the same transversals and complete fibers enter the representative inverse of Theorem E.1 and its filtration in §E.5.\n"
+    },
+    {
+      "v11_start_line": 3743,
+      "v11_stop_line_exclusive": 3744,
+      "v12_start_line": 3801,
+      "v12_stop_line_exclusive": 3802,
+      "before": "*Proof.* Take finitely many projective-spin cores covering the compact central fiber, with successively larger angular buffers. In a geodesic-normal spin frame the connection is $O(|x|)$. The alpha distribution has its fixed injective spacetime projection. On each angular parent choose two free spacetime coordinates $y$; their minor is the model unit and remains invertible after shrinking. Normalize the fields to\n",
+      "after": "*Proof.* Work in marked geodesic normal coordinates with the radial spin frame. For a bounded holomorphic metric family the bounds for the metric and its inverse on common parents give derivative bounds on smaller domains. The initialized geodesic and spin-transport equations then provide such coordinates and frames on a common ball, with connection $O(|x|)$ uniformly. Equivalently one may start with these controlled frames. Take finitely many projective-spin cores covering the compact central fiber, with successively larger angular buffers. The alpha distribution has its fixed injective spacetime projection. On each angular parent choose two free spacetime coordinates $y$; their minor is the model unit and remains invertible after shrinking. Normalize the fields to\n"
+    },
+    {
+      "v11_start_line": 3803,
+      "v11_stop_line_exclusive": 3804,
+      "v12_start_line": 3861,
+      "v12_stop_line_exclusive": 3862,
+      "before": "$F_{w^1}\\partial_{w^0}-F_{w^0}\\partial_{w^1}$, with symbol $p_0F_{w^1}-p_1F_{w^0}$. For the negative source, set $K=w^0p_0+w^1p_1+\\zeta p_2$. With $U^-_{r;a,j}$ as in Theorem 3.1, a direct formula is\n",
+      "after": "$(\\partial_{w^1}F_2)\\partial_{w^0}-(\\partial_{w^0}F_2)\\partial_{w^1}$, with symbol $p_0\\partial_{w^1}F_2-p_1\\partial_{w^0}F_2=p_0h_+$. For the negative source, set $K=w^0p_0+w^1p_1+\\zeta p_2$. With $U^-_{r;a,j}$ as in Theorem 3.1, a direct formula is\n"
+    },
+    {
+      "v11_start_line": 3816,
+      "v11_stop_line_exclusive": 3818,
+      "v12_start_line": 3874,
+      "v12_stop_line_exclusive": 3885,
+      "before": "A summand with zero prefactor is omitted before evaluating its power. Differentiate the two monomials of the derived dual class before making the incidence substitution\n$\\eta^0=-K/p_0$, $\\eta^1=p_2/p_0$, $\\varrho=p_1/p_0$, and multiply by $t=p_0$; this gives the displayed formula. Every summand has degree one. Its analytic sum is the already convergent Hamiltonian symbol of §5 on the same smaller sectors. Quantize that analytic symbol as one order-one operator; no convergence of an increasing-order sum of operator representatives is needed.\n",
+      "after": "Let $G_{\\le R}$ be the sum in [@eq:gg-derived-dual-class] through $r=R$. On $p_0p_1\\ne0$, differentiate in the dual variables before substituting the incidence relations. The corresponding partial sum in [@eq:gg-op-general-negative] is\n\n$$\n H_{-,\\le R}\n =p_0\\left[(-\\partial_{\\eta^1}+\\zeta\\partial_{\\eta^0})G_{\\le R}\\right]\n          \\left(-K/p_0,p_2/p_0,p_1/p_0\\right).\n$$\n\nIndeed each derivative leaves total degree $r+3$ in $\\eta$. The factors $p_0$ and $(p_1/p_0)^{-a-1}$ then leave the denominator $p_0^{r+1-a}p_1^{a+1}$ displayed above. At either endpoint of the $j$-sum omit the term with zero prefactor before evaluating its power.\n\nTo pass to the limit normalize $p_0=1$ and keep $\\varrho$ in the annulus of [@eq:gg-dual-convergence]. On a smaller sector take $|\\eta^0|+|\\eta^1|\\le b_0<b_1<\\delta/2$. The majorant in §5 converges at $b_1$. Cauchy's formula in either variable on circles of radius less than $b_1-b_0$ gives locally uniform convergence of the differentiated sums, uniformly for bounded input families. Substitution and homogeneity now give the analytic symbol $H_-=p_0h_-$ of [@eq:gg-two-contact-lifts]. Apply the skew lift once to this symbol. This uses only the original negative class and requires no separate limit of operator representatives.\n"
+    },
+    {
+      "v11_start_line": 3830,
+      "v11_stop_line_exclusive": 3831,
+      "v12_start_line": 3897,
+      "v12_stop_line_exclusive": 3898,
+      "before": "$\\sigma_1[B(h),B(k)]=t\\{h,k\\}$. This includes their mixed operation; lower-order quantum terms remain.\n",
+      "after": "$\\sigma_1[B(th),B(tk)]=t\\{h,k\\}$. The mixed operation has this principal symbol and retains the lower-order terms of the commutator.\n"
+    },
+    {
+      "v11_start_line": 3842,
+      "v11_stop_line_exclusive": 3843,
+      "v12_start_line": 3909,
+      "v12_stop_line_exclusive": 3910,
+      "before": "*Proof.* Work over $A_N=\\mathbb C[\\varepsilon]/(\\varepsilon^{N+1})$. Let $\\varphi^0_{ij}$ be the exact reference half-density substitutions. In one orientation, take the Hamiltonian logarithm of the actual operator $E_{ij}=(\\Phi_{ij}^{-1})^*$ relative to this reference, and lift it by the fixed linear skew section of F.1 to $B_{ij}\\in\\varepsilon F_1\\mathcal E\\otimes A_N$. Use exact inverse comparisons in the other orientation. Set\n",
+      "after": "*Proof.* Work over $A_N=\\mathbb C[\\varepsilon]/(\\varepsilon^{N+1})$. Let $\\varphi^0_{ij}$ be the exact reference half-density substitutions. In one orientation, take the Hamiltonian logarithm of the actual operator $E_{ij}=(\\Phi_{ij}^{-1})^*$ relative to this reference, and lift it by the fixed linear skew section of §F.1 to $B_{ij}\\in\\varepsilon F_1\\mathcal E\\otimes A_N$. Use exact inverse comparisons in the other orientation. Set\n"
+    },
+    {
+      "v11_start_line": 4095,
+      "v11_stop_line_exclusive": 4096,
+      "v12_start_line": 4162,
+      "v12_stop_line_exclusive": 4163,
+      "before": "*Proof.* Theorem 6.3 provides the contact maps, multipliers and inverses on a common complex amplitude disk containing one. Relative to the exact reference atlas, their homogeneous symplectizations supply the classical tubes of Theorem F.4. Fixed finite cover refinements and parent restrictions give uniform coordinate and inverse bounds. Cauchy in a larger amplitude disk reads the holomorphic Hamiltonian of the actual logarithmic time derivative. No logarithm of an infinite diffeomorphism series is used. Section F.1 lifts this Hamiltonian to a skew order-one family $B_{ij}(t)$ with the required uniform symbol bounds.\n",
+      "after": "*Proof.* Theorem 6.3 provides the contact maps, multipliers and inverses on a common complex amplitude disk containing one. Relative to the exact reference atlas, their homogeneous symplectizations supply the classical tubes of Theorem F.4. Fixed finite cover refinements and parent restrictions give uniform coordinate and inverse bounds. Cauchy in a larger amplitude disk reads the holomorphic Hamiltonian of the actual logarithmic time derivative. No logarithm of an infinite diffeomorphism series is used. Section F.1 lifts this Hamiltonian to a skew family $B_{ij}(t)$ of order at most one with the required uniform symbol bounds.\n"
+    },
+    {
+      "v11_start_line": 4141,
+      "v11_stop_line_exclusive": 4142,
+      "v12_start_line": 4208,
+      "v12_stop_line_exclusive": 4218,
+      "before": "These compatible units relate the finite comparisons by conjugation. Their triple units satisfy the exact change law\n",
+      "after": "Fix the edge, order bound and common input domain, and restrict the output to the smaller comparison domain. The comparison for a symbol independent of $\\varepsilon$ uses the unit $W_N$ just constructed. For $Q(\\varepsilon)=\\sum_{r=0}^N\\varepsilon^r Q_r$ with all $Q_r$ analytic symbols on that input domain, apply the same comparison to each $Q_r$. The two actions and conjugation are $A_N$-linear. For $0\\le n\\le N$ the analytic action therefore has coefficient\n\n$$\n [\\varepsilon^n]\\bigl(\\varphi(\\varepsilon)(Q(\\varepsilon))\\bigr)\n   =\\sum_{r=0}^{n}[\\varepsilon^{n-r}]\\bigl(\\varphi(\\varepsilon)(Q_r)\\bigr).\n$$\n\nFor an analytic input family, first take its Taylor coefficients on a common interior domain. Cauchy's integral formula in the amplitude gives the same factorial order bounds, with enlarged constants, for these finitely many coefficients and for the holomorphic remainder after division by $\\varepsilon^{N+1}$. The transport of Theorem F.4 takes this divided remainder to a holomorphic family. By linearity at each amplitude the undivided remainder thus contributes zero in $A_N$. All restrictions precede the comparison, so no extension of a local test symbol to a larger domain is needed.\n\nWith $W_{ij}$ denoting the resulting unit on each oriented edge, the triple units satisfy\n"
+    },
+    {
+      "v11_start_line": 4435,
+      "v11_stop_line_exclusive": 4436,
+      "v12_start_line": 4511,
+      "v12_stop_line_exclusive": 4512,
+      "before": "A finite cover of compact $Q$, its actual graph tubes and fixed parent restrictions give the common estimates. The filtered comparisons and elliptic order-zero intertwiners preserve the chosen $\\mathcal E_i(0)u_i$ lattices with their module descent. The associator has degree-zero action one, so their degree-zero lines glue honestly with transitions $s_{ij}$ to $R$. All coefficient constructions commute with restrictions and finite jets of holomorphic parameter families. ∎\n",
+      "after": "A finite cover of compact $Q$, its actual graph tubes and fixed parent restrictions give the common estimates. The filtered comparisons and elliptic order-zero intertwiners preserve the chosen $\\mathcal E_i(0)u_i$ lattices with their module descent. The associator acts as the identity on the degree-zero line. Thus the transitions $s_{ij}$ glue those lines to the specified relative root $R$ on the moving family. Further restrictions carry its square identification and the base factor in [@eq:gg-module-relative-canonical-base] along with the module. All coefficient constructions commute with restrictions and finite jets of holomorphic parameter families. ∎\n"
+    },
+    {
+      "v11_start_line": 4448,
+      "v11_stop_line_exclusive": 4449,
+      "v12_start_line": 4524,
+      "v12_stop_line_exclusive": 4525,
+      "before": "$\\mathcal O(-1,-1)^\\times$ are simply connected, by Proposition F.3. Thus its global Hom along each complete sky/cone is a rank-one $\\mathcal O_S$ line locally on $S$. Evaluation at the calibrated cone section identifies its scalar with the action on the actual degree-zero line. The prescribed nonzero vector section fixes that scalar holomorphically. An automorphism acts by $f(s)\\in\\mathcal O_S^\\times$; preserving the entire section gives $f=1$. The marked ruled-root calibration supplies this vector section for the source family. This proves existence and uniqueness of comparisons of its auxiliary realizations. ∎\n",
+      "after": "$\\mathcal O(-1,-1)^\\times$ are simply connected, by Proposition F.3. Thus its global Hom along each complete sky and its cone is a rank-one $\\mathcal O_S$ line locally on $S$. Evaluation at the calibrated cone section identifies its scalar with the action on the actual degree-zero line. The ratio of the two prescribed nonzero vectors fixes the comparison scalar holomorphically. An automorphism acts by $f(s)\\in\\mathcal O_S^\\times$. Fixing a vector only at $s_0$ would give $f(s_0)=1$. Carrying the entire prescribed section forces $f=1$ on the parameter neighborhood. The marked ruled-root calibration supplies this vector section for the source family. This proves existence and uniqueness of comparisons of its auxiliary realizations. ∎\n"
+    },
+    {
+      "v11_start_line": 4491,
+      "v11_stop_line_exclusive": 4492,
+      "v12_start_line": 4567,
+      "v12_stop_line_exclusive": 4568,
+      "before": "$k_i\\varphi^V_{ij}\\varphi^V_{jk}$ in the two ways. All implementers are unitary with symbol one, so Lemma F.8 makes them equal. Both original associators occur in the equation. A composite physical lift and a selected lift of the composite have the same actual symbol and full spin label; the same lemma compares them. Its uniqueness proves all finite coherence equations, including identities and inverses.\n",
+      "after": "$k_i\\varphi^V_{ij}\\varphi^V_{jk}$ in the two ways. All implementers are unitary with symbol one, so Lemma F.8 makes them equal. Both original associators occur in the equation. For two successive displacements, restrict the second comparison at the image of the first marked point. On the common refinement compose the algebra maps and multiply their comparison units after transport by the second map. The initialized transports in [@eq:gg-source-physical-composition] give the full label $K_U(a,Ab)AB$ for the covariant source composite. The composite lift and the chosen lift of that composite now have the same physical map and label. Lemma F.8 compares the two lifts, and uniqueness proves the finite coherence equations, including those for identities and inverses.\n"
+    },
+    {
+      "v11_start_line": 4506,
+      "v11_stop_line_exclusive": 4507,
+      "v12_start_line": 4582,
+      "v12_stop_line_exclusive": 4583,
+      "before": "Both sides are semilinear for $k_i\\varphi^V_{ij}$, have the same root symbol and whole frame, and their ratio is a scalar; hence they agree. The full triple equations above and in Theorem G.3 give descent and coherence. The framing is transported with the actual sky, cone lift, full spin mark and any calibrated base factor, rather than fixed in an old coordinate direction.\n",
+      "after": "Both sides are semilinear for $k_i\\varphi^V_{ij}$, have the same root symbol and whole frame, and their ratio is a scalar; hence they agree. The full triple equations above and in Theorem G.3 give descent and coherence. The framing is transported with the actual sky, cone lift, full spin mark and any calibrated base factor, rather than fixed in an old coordinate direction. For successive displacements the vertical maps compose over the same moved sky. Both composites carry the prescribed vector, so the normalized algebra comparison just constructed also compares the module maps by Proposition G.4.\n"
+    },
+    {
+      "v11_start_line": 4522,
+      "v11_stop_line_exclusive": 4523,
+      "v12_start_line": 4598,
+      "v12_stop_line_exclusive": 4599,
+      "before": "With these actual compatible root and whole-parameter frames, Theorems G.3–G.4 give the unique framed module comparison\n",
+      "after": "With these actual compatible root and whole-parameter frames, Theorem G.3 and Proposition G.4 give the unique framed module comparison\n"
+    },
+    {
+      "v11_start_line": 4530,
+      "v11_stop_line_exclusive": 4531,
+      "v12_start_line": 4606,
+      "v12_stop_line_exclusive": 4607,
+      "before": "Both sides have the same semilinearity, actual root symbol and frame, so scalar injectivity proves equality. Higher Real/module diagrams follow in the same way. The antilinear operation is distinct from the complex-linear formal adjoint, and from a one-factor antipodal involution. On real numerical $\\Lambda$ and fixed original data its classical metric and physical arrows are exactly the Lorentz ones of Proposition 8.4.\n",
+      "after": "Both sides have the same semilinearity, actual root symbol and frame, so scalar injectivity proves equality. Higher Real/module diagrams follow in the same way. The antilinear operation is distinct from the complex-linear formal adjoint, and from a one-factor antipodal involution. In a paired family the maps cover conjugation of the parameter. Choose the charts, their conjugate partners and common restrictions over the retained compact set before varying the parameter. The comparison on conjugate charts is holomorphic by the relative construction above. Lemma F.8 gives the square unit on those same parents, and the whole-family calibration fixes the module map there. On the fixed real slice, with real $\\Lambda$, conjugate-exchanged records and compatible roots and frames, the classical metric and physical arrows are those of Proposition 8.4.\n"
+    },
+    {
+      "v11_start_line": 4548,
+      "v11_stop_line_exclusive": 4549,
+      "v12_start_line": 4624,
+      "v12_stop_line_exclusive": 4625,
+      "before": "A calibrated operator presentation consists of local copies of the analytic half-density algebra of F.1, their order filtration, full graded-symbol identifications and complex-linear formal adjoints, with the square and degree-zero duality coherences. Its overlaps are actual filtered adjoint-preserving algebra maps $\\varphi_{ij}$ and normalized units $C_{ijk}$ satisfying\n",
+      "after": "A calibrated operator presentation consists of local copies of the analytic half-density algebra of §F.1, their order filtration, full graded-symbol identifications and complex-linear formal adjoints, with the square and degree-zero duality coherences. Its overlaps are actual filtered adjoint-preserving algebra maps $\\varphi_{ij}$ and normalized units $C_{ijk}$ satisfying\n"
+    },
+    {
+      "v11_start_line": 4559,
+      "v11_stop_line_exclusive": 4566,
+      "v12_start_line": 4635,
+      "v12_stop_line_exclusive": 4644,
+      "before": "The graded-symbol identifications must glue their contact sectors to a separated germ $Y$ along a compact characteristic. Thus $Y$ and its contact line $\\mathcal L=\\operatorname{gr}_1\\mathcal E$ are read from the presentation; the local operator total symbols satisfy the factorial bounds of F.1. Retain a torsor of the intrinsic sheaf $\\mathscr U_1$ of F.3, with its translation identification. The symbol identification $\\mathscr U_1\\simeq\\mathcal L^{-1}$ gives its actual affine bundle $A$.\n\nRetain one compact, locally standard order-zero simple module with reduced multiplicity-one Legendrian characteristic $Q\\simeq\\mathbb P^1\\times\\mathbb P^1$, with $\\mathcal L|_Q=\\mathcal O(1,1)$ and ordered rulings. Its complete point family is derived as in H.3. The resulting contact-affine data must satisfy Definition 5.6, including the lifted normal-bundle and projective-extension conditions, the optical root pair $\\beta:\\mathcal E[1]^2\\to\\mathcal B$, the marked value $e_o$ and the derived numerical label $\\Lambda$.\n\nFor a passive parameter base $B$, let $S\\to B$ be the total derived point family and $p:F\\to S$ its sky projection, as in G.3; for a fixed parameter $S=M$. The module half-canonical root is $R^2=K_{F/S}$, with the canonical-line comparison [@eq:gg-module-relative-canonical-base]. It is distinct from the optical density root. Retain its actual square identification and projective simple-symbol calibration, with any parameter-base factor and its frame. Module framing means a nonzero vector of the rank-one local-system factor on the actual cone for the whole parameter family. Module morphisms are all semilinear module isomorphisms carrying that vector. They are not additionally required to preserve a fixed linear identification $\\operatorname{gr}_0\\mathcal M=R$ with principal scalar one. Normalized algebra comparison units, separately, have symbol one.\n\nA bounded family has the conditioned finite-diagram margins of Definition 2.1 on common analytic coordinate and operator parents, uniform factorial bounds on the actual operator coordinate images and inverse comparisons, actual locally standard presentations, and upper and lower root/frame margins. Parameter bases are the finite-dimensional germs of Definition 2.1. On a relatively compact smaller representative, a required compact parameter set is kept in full and covered by finitely many parameter charts. In the source construction that set includes the retained amplitude disk containing one. Finite refinement changes the presentation over this same set, rather than selecting a subset of its inputs. The intrinsic incidence and projective-extension inverses have the conditioned margins of D.7–D.9. These are geometric and analytic conditions on supplied data, not membership in a source image.\n",
+      "after": "The graded-symbol identifications must glue their contact sectors to a separated germ $Y$ along a compact characteristic. Thus $Y$ and its contact line $\\mathcal L=\\operatorname{gr}_1\\mathcal E$ are read from the presentation; the local operator total symbols satisfy the factorial bounds of §F.1. Retain a torsor of the intrinsic sheaf $\\mathscr U_1$ of §F.3, with its translation identification. The symbol identification $\\mathscr U_1\\simeq\\mathcal L^{-1}$ gives its actual affine bundle $A$.\n\nRetain one compact, locally standard order-zero simple module with reduced multiplicity-one Legendrian characteristic $Q\\simeq\\mathbb P^1\\times\\mathbb P^1$, with $\\mathcal L|_Q=\\mathcal O(1,1)$ and ordered rulings. In a family the marked central characteristic in each fiber varies holomorphically with the parameter. Proposition H.3 constructs the germ of nearby supports from these central data. Impose the following conditions on that derived family. The contact-affine data must satisfy Definition 5.6, including the lifted normal-bundle and projective-extension conditions, the optical root pair $\\beta:\\mathcal E[1]^2\\to\\mathcal B$, the marked value $e_o$ and the derived numerical label $\\Lambda$.\n\nFor a passive parameter base $B$, let $S\\to B$ be the total derived point family and $p:F\\to S$ its sky projection, as in G.3; for a fixed parameter $S=M$. The module half-canonical root is $R^2=K_{F/S}$, with the canonical-line comparison [@eq:gg-module-relative-canonical-base]. It is distinct from the optical density root. Retain its actual square identification and projective simple-symbol calibration, with any parameter-base factor and its frame, restricting them together on every common refinement. Module framing means a nonzero vector of the rank-one local-system factor on the actual cone for the whole parameter family. Module morphisms are all semilinear module isomorphisms carrying that vector. They are not additionally required to preserve a fixed linear identification $\\operatorname{gr}_0\\mathcal M=R$ with principal scalar one. Normalized algebra comparison units, separately, have symbol one.\n\nA bounded family has the conditioned finite-diagram margins of Definition 2.1 on common analytic coordinate and operator parents. These parents include the domains for the required double, triple and quadruple overlaps and inverse maps. We require uniform factorial bounds on the actual operator coordinate images and inverse comparisons, locally standard holomorphic presentations, and upper and lower root and frame margins. Parameter bases are the finite-dimensional germs of Definition 2.1. On a relatively compact smaller representative, keep the entire prescribed compact parameter set and cover it by finitely many parameter charts. In the source construction that set includes the retained amplitude disk containing one. The intrinsic incidence and projective-extension inverses have the conditioned margins of §§D.7–D.9.\n\nThe margins are read on the retained charts. For a single object as well, the finite closed-star restriction in the proof of Theorem H.4 places the closures of the smaller overlaps inside their original parents. Evaluate the nonvanishing transition and frame factors and their inverses on these compact sets. Taking the largest upper bound and smallest positive lower bound gives common margins on the finite cover. This requires no estimate at the outer boundary of an old open overlap.\n"
+    },
+    {
+      "v11_start_line": 4649,
+      "v11_stop_line_exclusive": 4650,
+      "v12_start_line": 4727,
+      "v12_stop_line_exclusive": 4728,
+      "before": "The compact characteristic in Definition H.1 determines a complete smooth four-dimensional support germ and its actual calibrated supported-module family. With proper smooth supports and actual locally standard holomorphic presentations, its framed module comparisons are unique. The construction has the same conditioned analytic bounds and finite jets of holomorphic families as Appendix G. It does not classify arbitrary flat relative regular modules.\n",
+      "after": "The marked compact characteristic in the contact geometry of Definition H.1 determines a complete smooth four-dimensional germ of supports. For a holomorphically varying marked central characteristic the relative construction gives this germ in each fiber and recovers the given characteristic at the marked point. With the calibration, relative root data and framing of Definition H.1 on this derived family one obtains the corresponding family of supported modules. For proper smooth supports and actual locally standard holomorphic presentations, comparisons over the prescribed data carrying the given frame are unique. The construction has the same conditioned analytic bounds and finite jets of holomorphic families as Appendix G. It does not classify arbitrary flat relative regular modules.\n"
+    },
+    {
+      "v11_start_line": 4665,
+      "v11_stop_line_exclusive": 4666,
+      "v12_start_line": 4743,
+      "v12_stop_line_exclusive": 4744,
+      "before": "For a smooth parameter germ $B$ of dimension $d$, the relative contact atlas has an ordinary smooth total ambient $Y_{\\mathrm{tot}}$. The central total normal sequence has quotient $\\mathcal O_Q^d$ and kernel $N_{Q/Y_0}$. Its $H^1$ vanishes and its $H^0$ has dimension $4+d$, so Lemma D.1 gives the total complete family. The same polarization argument of D.7 makes nearby members compact quadrics. Their holomorphic functions are constant; proper base change for $\\mathcal O$ therefore makes the ambient projection descend to a holomorphic map of the complete base to $B$. Its tangent is the surjection $H^0(N_{Q/Y_{\\mathrm{tot}}})\\to\\mathbb C^d$. The finite implicit theorem gives the actual relative four-dimensional family. Denote its total point base by $S$; thus $S\\to B$ has relative dimension four and the sky projection is $p:F\\to S$, consistently with G.3 and H.1. This uses the fixed ordinary total ambient, not a general relative theorem over nilpotent ambients.\n",
+      "after": "For a smooth parameter germ $B$ of dimension $d$, the relative contact atlas has an ordinary smooth total ambient $Y_{\\mathrm{tot}}$. The central total normal sequence has quotient $\\mathcal O_Q^d$ and kernel $N_{Q/Y_0}$. Its $H^1$ vanishes and its $H^0$ has dimension $4+d$, so Lemma D.1 gives the total complete family. The same polarization argument of D.7 makes nearby members compact quadrics. Their holomorphic functions are constant; proper base change for $\\mathcal O$ therefore makes the ambient projection descend to a holomorphic map of the complete base to $B$. Its tangent is the surjection $H^0(N_{Q/Y_{\\mathrm{tot}}})\\to\\mathbb C^d$. The finite implicit theorem gives the relative four-dimensional family. The given central characteristics define a section of its complete base by embedded completeness. Choose relative coordinates $x$ centered on that section. Thus at $(b,0)$ the support is the original marked characteristic in the fiber over $b$. Denote its total point base by $S$; thus $S\\to B$ has relative dimension four and the sky projection is $p:F\\to S$, consistently with G.3 and H.1. This uses the fixed ordinary total ambient, not a general relative theorem over nilpotent ambients.\n"
+    },
+    {
+      "v11_start_line": 4680,
+      "v11_stop_line_exclusive": 4681,
+      "v12_start_line": 4758,
+      "v12_stop_line_exclusive": 4759,
+      "before": "For a fixed actual algebroid, flatten the moving skies by $L_i(x)$. Along $x=ax$, the comparison\n",
+      "after": "We now use the relative root, its square identification and the calibration specified in Definition H.1. For a fixed actual algebroid, flatten the moving skies by $L_i(x)$. Along the path $a\\mapsto ax$, the comparison\n"
+    },
+    {
+      "v11_start_line": 4691,
+      "v11_stop_line_exclusive": 4692,
+      "v12_start_line": 4769,
+      "v12_stop_line_exclusive": 4770,
+      "before": "For a holomorphic family of supports, its classifying map is unique locally. In the complete family choose four nearby grid points of one affine sky chart. Evaluation of $H^0\\mathcal O(1,1)$ there is an isomorphism, so their four contact graph values give coordinates by the finite inverse theorem. Equal embedded supports have the same four values and hence the same point parameter. This uses actual graph evaluations in addition to the tangent dimension.\n",
+      "after": "For a holomorphic family of supports, its classifying map is unique locally. In the complete family choose four nearby grid points of one affine sky chart. Evaluation of $H^0\\mathcal O(1,1)$ there is an isomorphism, so their four contact graph values give coordinates by the finite inverse theorem. Equal embedded supports have the same four values and hence the same point parameter. This uses actual graph evaluations in addition to the tangent dimension. In particular, any second complete presentation that agrees with the specified central support gives the same marked germ after this change of coordinates.\n"
+    },
+    {
+      "v11_start_line": 4726,
+      "v11_stop_line_exclusive": 4726,
+      "v12_start_line": 4804,
+      "v12_stop_line_exclusive": 4806,
+      "before": "",
+      "after": "\nAt a retained moving point restrict the given relative root atlas, its square identification and its frame on the very refinement used for the module. In a locally standard presentation an order-zero operator acts on the degree-zero symbol line by multiplication by its principal symbol restricted to the cone. This follows by passing to the associated graded action in the standard model. Read this action in the calibrated line and transport the chosen frame with the comparison. In another module presentation the induced action is transported through the identification of symbol lines.\n"
+    },
+    {
+      "v11_start_line": 4748,
+      "v11_stop_line_exclusive": 4749,
+      "v12_start_line": 4828,
+      "v12_stop_line_exclusive": 4840,
+      "before": "Construct their Hom line by the actual flattened tangent transport of H.3, normalize its projective root symbols and then its whole local-system vector. The two sides have the same semilinearity and global normalization, so scalar injectivity proves equality. The $\\mathscr U_1$-torsor action is literally the original affine comparison, since normalized inner changes act trivially on this sheaf.\n",
+      "after": "Here is the relative normalization in detail. Near each retained center choose a common open neighborhood in the joint variables $\\mu=(b,x)$ and a finite cover of the cone over the sky before varying $\\mu$. Construct the Hom line by the flattened tangent transports of Proposition H.3 and normalize the projective root symbols. On an overlap let $r_{ij}$ be the ratio of the two transition factors, with the comparison multipliers included and the orientation chosen so that the required scalars satisfy $b_i r_{ij}=b_j$. The ratios are locally constant in the angular variable and holomorphic units in $\\mu$. The prescribed nonzero vector fixes $b_o$ in one reference chart by the ratio of its two frame values. Along a chain of overlaps the remaining $b_i$ are products of $b_o$ with these ratios. The rank-one local system on the simply connected cone has trivial monodromy by Proposition G.4, so these products are independent of the chain. On the common neighborhood the $b_i$ are holomorphic. This proves the joint assertion and fixes the scalar in [@eq:gg-independent-op-module-counit].\n\nTo make the direction explicit, take a second presentation $O'$ as the source and the original $O$ as the target. Put $G_i=F_i^{-1}$ and write $U_{ij}=T_{ij}$ in this direction. This is the orientation used to compare a regenerated object with $O$ in Theorem 9.10. The transported transition and the triple equation are\n\n$$\n \\begin{aligned}\n Q_{ij}(v)&=G_i\\bigl(U_{ij}\\cdot\\tau^O_{ij}(F_jv)\\bigr),\\\\\n U_{ij}\\varphi^O_{ij}(U_{jk})C^O_{ijk}&=k_i(C^{O'}_{ijk})U_{ik}.\n \\end{aligned}\n$$\n\nThe two sides of [@eq:gg-independent-op-module-counit] have the same semilinearity and carry the same calibrated vector. Scalar injectivity identifies $Q_{ij}$ with the actual transition $\\tau^{O'}_{ij}$ as a germ on the indicated restriction. Mixed jets are taken from the displayed jointly holomorphic representative on the common domain. A pointwise choice of representatives alone would supply no such domain. The $\\mathscr U_1$-torsor action is the original affine comparison because normalized inner changes act trivially on this sheaf.\n"
+    },
+    {
+      "v11_start_line": 4758,
+      "v11_stop_line_exclusive": 4759,
+      "v12_start_line": 4849,
+      "v12_stop_line_exclusive": 4850,
+      "before": "The symbols of an admitted physical comparison preserve the entire affine/projective calibration. D.8 and Proposition 5.4 recover the selected metric naturally, so that map is an isometry. Its full spin lift gives the distinct label of Theorem 8.3. Conversely Lemma H.2 and H.3 lift each such physical comparison. Thus the physical Hom classes agree, including spin-center distinctions not detectable by the scalar action.\n",
+      "after": "The symbols of an admitted physical comparison preserve the entire affine/projective calibration. D.8 and Proposition 5.4 recover the selected metric naturally, so that map is an isometry. Its full spin lift gives the distinct label of Theorem 8.3. Conversely Lemma H.2 and Proposition H.3 lift each such physical comparison. Thus the physical Hom classes agree, including spin-center distinctions not detectable by the scalar action.\n"
+    },
+    {
+      "v11_start_line": 4772,
+      "v11_stop_line_exclusive": 4775,
+      "v12_start_line": 4863,
+      "v12_stop_line_exclusive": 4866,
+      "before": "*Proof.* Use F.1's positive differential operator and its complete negative symbol formula, with the fixed skew lift. The latter is a direct formula in the original $U^-_{r;a,j}$ and the original twistor coordinates and derivative momenta. The dual class $G$ used to derive it is not a separate execution primitive.\n\nAt a trial operator stage, the regular compact seed gives the characteristic-family construction of H.3 and F.3 gives the intrinsic first-unit translation sheaf. Retain the calibrated affine reduction of the preceding corrected stage and choose provisional section-state lifts at the next order. Lemma I.1 reads their actual defect on the freshly recomputed incidence; its vanishing supplies the next affine reduction. A particular torsor is not manufactured by the bare algebra. Projective-extension admission is not assumed before this defect vanishes. Its states and matrices are exactly those of D.9. In particular,\n",
+      "after": "*Proof.* Use the positive differential operator and the complete negative symbol formula of §F.1 with the fixed skew lift. The latter is a direct formula in the original $U^-_{r;a,j}$ and the original twistor coordinates and derivative momenta. The dual class $G$ used to derive it is not a separate execution primitive.\n\nAt a trial operator stage use the support construction of Proposition H.3 on the regular compact seed. Section F.3 identifies the intrinsic first-unit translation sheaf, and Proposition F.2 gives its transport. Retain the calibrated affine reduction of the preceding corrected stage and choose provisional section-state lifts at the next order. Lemma I.1 reads their actual defect on the freshly recomputed incidence; its vanishing supplies the next affine reduction. A particular torsor is not manufactured by the bare algebra. Projective-extension admission is not assumed before this defect vanishes. Its states and matrices are exactly those of D.9. In particular,\n"
+    },
+    {
+      "v11_start_line": 4781,
+      "v11_stop_line_exclusive": 4786,
+      "v12_start_line": 4872,
+      "v12_stop_line_exclusive": 4877,
+      "before": "Thus its entries are $1-T_{11}$ and $-T_{21}$, the same actual connecting cochain. Its derivative on the fixed zero-record complement is $o_m$. The same $L_m$ and original record correction remove it, followed by fresh incidence, root, matrices and scalar recomputation. Lemma 5.1's cubic-gauge induction applies to this actual source execution; it is not inferred from a first point jet.\n\nAt finite source stages the incidence graphs are the explicit finite-coefficient construction of Proposition 5.2. Lift each corrected Hamiltonian by F.1. Theorems F.1 and F.6 give finite and analytic structured comparisons, Lemma F.8 supplies their actual normalized comparisons, and Appendix G supplies the full module families. Their full symbols and first-unit torsor are the same corrected tuple. Proposition F.7 compares the finite active recursion with their amplitude jets by compatible normalized filtered inner equivalence. This requires neither equality nor convergence of another auxiliary infinite quantum section.\n\nThe mixed principal commutator is $t\\{h,k\\}$, while the raw order-minus-one Weyl correction of F.3 remains. No strict affine Lie embedding has replaced that correction. These are actual operations in the same fixed projective Heisenberg half-density model, with its intrinsic derived sheaves and point objects.\n",
+      "after": "Thus its entries are $1-T_{11}$ and $-T_{21}$, the same actual connecting cochain. Its derivative on the fixed zero-record complement is $o_m$. Apply the same $L_m$ and the original record correction. Recompute the incidence, root, matrices and scalar on the corrected atlas before evaluating the new cochain, as in §D.9. Lemma 5.1's cubic-gauge induction applies to this actual source execution; it is not inferred from a first point jet.\n\nAt finite source stages the incidence graphs are the explicit finite-coefficient construction of Proposition 5.2. Lift each corrected Hamiltonian by §F.1. Theorems F.1 and F.6 give finite and analytic structured comparisons, Lemma F.8 supplies their actual normalized comparisons, and Appendix G supplies the full module families. Their full symbols and first-unit torsor are the same corrected tuple. Proposition F.7 compares the finite active recursion with their amplitude jets by compatible normalized filtered inner equivalence. This requires neither equality nor convergence of another auxiliary infinite quantum section.\n\nThe mixed principal commutator is $t\\{h,k\\}$, while the raw order-minus-one Weyl correction of §F.3 remains. No strict affine Lie embedding has replaced that correction. These are actual operations in the same fixed projective Heisenberg half-density model, with its intrinsic derived sheaves and point objects.\n"
+    },
+    {
+      "v11_start_line": 4985,
+      "v11_stop_line_exclusive": 4986,
+      "v12_start_line": 5076,
+      "v12_stop_line_exclusive": 5079,
+      "before": "Its parallel transport along short null geodesics defines the local phase-scaled ray space: four real spacetime variables and four real nonzero-spinor variables, modulo one geodesic parameter, give dimension seven. The phase quotient is dimension six and its positive momentum-scaling quotient is dimension five. At a fixed point the fibers are respectively $\\mathbb C^2\\setminus0$ and $S^2$, with the intermediate positive null-momentum cone. The real locus of the coupled sky operation is this same $S^2$ inside the complex quadric. The actual full spin marking retains its phase and central distinctions. Only local short representatives are used; no global hyperbolicity or global topology is assumed. ∎\n",
+      "after": "At a fixed point the nonzero spinors form $\\mathbb C^2\\setminus\\{0\\}$. Spinors giving the same momentum differ by a phase. Their phase quotient is the positive null-momentum cone, and quotienting by positive real momentum scaling gives the celestial sphere $S^2$. This is the real locus of the coupled sky operation on the complex quadric. The full spin marking retains the phase and the action of the center.\n\nFor the total space, parallel transport the spinor along the short null geodesic with this momentum. Choose a local spacetime hypersurface transverse to the rays under consideration. Each sufficiently short orbit in the flow box meets it once. The phase-scaled ray space thus has real dimension $4+4-1=7$. The phase and positive momentum-scaling quotients on the transverse section have dimensions six and five, respectively. This argument uses only local short representatives. ∎\n"
+    },
+    {
+      "v11_start_line": 5001,
+      "v11_stop_line_exclusive": 5004,
+      "v12_start_line": 5094,
+      "v12_stop_line_exclusive": 5097,
+      "before": "3. Compact supported simple modules determine the complete physical point family and null directions by Proposition H.3. The constructor and decoder have both inverse comparisons on the whole independent domains, with the physical point/full-spin Hom, numerical scalar, bounded-family and coupled-real assertions of Theorem 9.10.\n\n*Proof.* For the first assertion, §F.1 gives the positive differential operator and the direct analytic negative symbol in the original twistor variables and their derivative momenta. The negative operation introduces no new dual input and need not project to a vector field on $T_0$. Theorems F.1 and F.6 give actual finite and analytic algebra gluing with normalized triple units. Proposition 9.1 and §F.3 retain the mixed principal bracket and lower quantum terms. Theorem 3.1 identifies both complete source-to-curvature lists with their original factorials. The primitive’s Euler-minus-two ket sector does not replace either gravitational deformation class by a scalar-field state.\n",
+      "after": "3. Under Definition H.1 the marked compact characteristic of the simple module determines the complete physical point family and null directions by Proposition H.3. The constructor and decoder have both inverse comparisons on the whole independent domains, with the physical point/full-spin Hom, numerical scalar, bounded-family and coupled-real assertions of Theorem 9.10.\n\n*Proof.* For the first assertion, §F.1 gives the positive differential operator and the direct analytic negative symbol in the original twistor variables and their derivative momenta. The negative operation introduces no new dual input and need not project to a vector field on $T_0$. Theorems F.1 and F.6 give actual finite and analytic algebra gluing with normalized triple units. Proposition 9.1 exhibits a nonzero value of the mixed principal bracket. Section F.3 computes a lower-order contribution to the commutator. Proposition F.7 compares the amplitude jets up to normalized inner equivalence. Theorem 3.1 identifies both complete source-to-curvature lists with their original factorials. The primitive’s Euler-minus-two ket sector does not replace either gravitational deformation class by a scalar-field state.\n"
+    },
+    {
+      "v11_start_line": 5009,
+      "v11_stop_line_exclusive": 5010,
+      "v12_start_line": 5102,
+      "v12_stop_line_exclusive": 5103,
+      "before": "For the third assertion, Proposition H.3 derives the complete four-dimensional family from one compact characteristic; the first-jet kernel is its full null Segre quadric. Sections G.1–G.4 construct the actual simple modules, Hom generators, root-symbol comparisons, whole-family framing and exact associator descent. Thus points are nonlocal supported objects rather than an input four-manifold. Proposition I.3 supplies their Lorentz sky and geometric phase-scaled fibers. Finally Theorem H.4 compares every independently admitted operator object with its constructed classical quantization, retaining both associators and all module maps. Theorem 9.10 composes those counits with the source/affine correspondence and supplies all stated physical and analytic quantifiers, including every Weyl type and numerical $\\Lambda=0$. ∎\n",
+      "after": "For the third assertion, Proposition H.3 derives the complete four-dimensional family from the marked compact characteristic of Definition H.1. The first-jet kernel lines sweep out its full null Segre quadric. Sections G.1–G.4 construct the actual simple modules, Hom generators, root-symbol comparisons, whole-family framing and exact associator descent. Thus points are nonlocal supported objects rather than an input four-manifold. Proposition I.3 supplies their Lorentz sky and geometric phase-scaled fibers. Finally Theorem H.4 compares every independently admitted operator object with its constructed classical quantization, retaining both associators and all module maps. Theorem 9.10 composes those counits with the source/affine correspondence and supplies all stated physical and analytic quantifiers, including every Weyl type and numerical $\\Lambda=0$. ∎\n"
+    },
+    {
+      "v11_start_line": 5142,
+      "v11_stop_line_exclusive": 5145,
+      "v12_start_line": 5235,
+      "v12_stop_line_exclusive": 5238,
+      "before": "Under $\\mathcal F_{\\mathrm{spin}}$, the same $I$ is an alternating form on $p^*\\mathcal T_{\\mathrm{LT}}$. Descent requires $D_qI=0$ on the whole incidence. Every null direction occurs on its complete compact sky; null vectors span $T_xM$. Consequently this condition is equivalent to $DI=0$. Proposition J.1, D.8 and Proposition 5.4 identify it with the original projective-extension predicate for the same unit density. The tensor being tested is specified by the torsor on the whole incidence; parallel extension of arbitrary initial tensor values is a different operation.\n\nFor an admitted object $\\Lambda=-3H(I,I)$ is constant. In the selected Einstein splitting, with $c=\\Lambda/6$ and the alternating matrix $J_2$, Proposition I.3 gives\n",
+      "after": "The connection transports any initial alternating form along an individual ray. The descent test concerns the particular form $\\mathcal F_{\\mathrm{spin}}(I)$ with $I=L\\sigma$ selected by the torsor and root on the incidence. At each $x$ near the mark and for every sufficiently small null initial velocity $v$, compare that form along the geodesic with the parallel transport of its value at $x$. Equality as a germ at time zero gives $D_vI=0$ by differentiation, since $\\mathcal F_{\\mathrm{spin}}$ intertwines the connections. Every null direction occurs on the complete sky, and the null vectors span $T_xM$. Thus $DI=0$. Conversely, if $DI=0$, uniqueness of the initialized transport gives the equality throughout each retained ray segment, hence descent. Proposition J.1, §D.8 and Proposition 5.4 identify this condition with the projective extension of the same unit density.\n\nFor an admitted object $\\Lambda=-3H(I,I)$ is constant. In the selected Einstein splitting, with $c=\\Lambda/6=-\\lambda_{\\mathrm P}$ in the conventions of §2 and the alternating matrix $J_2$, Proposition I.3 gives\n"
+    },
+    {
+      "v11_start_line": 5153,
+      "v11_stop_line_exclusive": 5154,
+      "v12_start_line": 5246,
+      "v12_stop_line_exclusive": 5247,
+      "before": "The contravariant form is the volume dual. Their ranks are four for $\\Lambda\\ne0$ and two for $\\Lambda=0$; the construction uses their values and not their inverses. The marked root fixes the sign of $I$. ∎\n",
+      "after": "The contravariant form is the volume dual of the covariant form. The construction therefore involves no division by $c$. Both forms have rank four for $\\Lambda\\ne0$ and rank two for $\\Lambda=0$. The local-twistor bundle has rank four in either case. The marked root fixes the sign of $I$. ∎\n"
+    },
+    {
+      "v11_start_line": 5232,
+      "v11_stop_line_exclusive": 5233,
+      "v12_start_line": 5325,
+      "v12_stop_line_exclusive": 5338,
+      "before": "In the calibrated Cauchy trivialization, choose the companion with $W(s,t)=l$. Its affine coordinate is $t/\\sigma$, with $\\partial_u(t/\\sigma)=\\sigma^{-2}$. It is the same $\\Theta=d_qj_A$ used in D.8. On a transverse slice identify the supplied $j_A$ with $\\epsilon/\\sigma$, with identity translation map. The evaluations have the same derivative on each connected short fiber, so they agree throughout that fiber. Uniqueness of the compact lifts glues these identifications over the complete sky. The comparison preserves the origins, moving arguments and affine transitions, and is independent of the chosen slice. ∎\n",
+      "after": "In the calibrated Cauchy trivialization, choose the companion with $W(s,t)=l$. Its affine coordinate is $t/\\sigma$, with $\\partial_u(t/\\sigma)=\\sigma^{-2}$. It is the same $\\Theta=d_qj_A$ used in D.8. On a transverse slice identify the supplied $j_A$ with $\\epsilon/\\sigma$, with identity translation map. The evaluations have the same derivative on each connected short fiber, so they agree throughout that fiber. Uniqueness of the compact lifts glues these identifications over the complete sky. The comparison preserves the origins, moving arguments and affine transitions, and is independent of the chosen slice.\n\nTo see the frame change of §8.1, pull both affine coordinates back to the same ray parameter $u$ and trivialize the Wronskian line. Write $\\tau=t/\\sigma$ and $\\widetilde\\tau=\\tau/d+v$, where $d$ and the translation $v$ are constant along the ray. The initial root fixes a local holomorphic branch $r^2=d$. Since $\\sigma^2\\partial_u\\tau=1$, the normalized columns in the two frames satisfy\n\n$$\n \\begin{pmatrix}\\widetilde\\sigma\\\\ \\widetilde\\sigma\\widetilde\\tau\\end{pmatrix}\n =\\begin{pmatrix}r&0\\\\ rv&r^{-1}\\end{pmatrix}\n  \\begin{pmatrix}\\sigma\\\\ \\sigma\\tau\\end{pmatrix},\n \\qquad\n \\widetilde\\sigma^{\\,2}\\partial_u\\widetilde\\tau=1 .\n$$\n\nThe determinant is one in this common trivialization. Here $\\widetilde\\sigma$ denotes the first optical column in the pulled-back frame. Restoring the line frame gives the line-valued Wronskian of §D.3. For finite parameter jets, take the vertical derivative before restricting the evaluated columns along the parameter curve. ∎\n"
+    },
+    {
+      "v11_start_line": 5265,
+      "v11_stop_line_exclusive": 5266,
+      "v12_start_line": 5370,
+      "v12_stop_line_exclusive": 5371,
+      "before": "The remaining modes $a+b\\cdot x+\\gamma q$ have flat tractor initial values $(a,b,-2\\gamma)$. Marked value, four gradients and the numerical invariant fix them. Since $\\Delta q=8$, the scalar changes by $12\\gamma$ and $\\gamma=(\\lambda_{\\mathrm{target}}-\\lambda_*)/12$. These highest-coefficient formulas are used in this flat-residue filtration. The analytic output at $\\varepsilon=1$ is the unrestricted prescribed representative of Theorem 6.3. ∎\n",
+      "after": "The remaining modes $a+b\\cdot x+\\gamma q$ of Theorem 5.5 have flat tractor initial values $(a,b,-2\\gamma)$. The marked value, the four components of the gradient and the numerical invariant fix them. When comparing two lifts one reads these data after the pullback of §D.6. Since $\\Delta q=8$, the scalar changes by $12\\gamma$ and $\\gamma=(\\lambda_{\\mathrm{target}}-\\lambda_*)/12$. These highest-coefficient formulas are used in this flat-residue filtration. The analytic output at $\\varepsilon=1$ is the unrestricted prescribed representative of Theorem 6.3. ∎\n"
+    },
+    {
+      "v11_start_line": 5288,
+      "v11_stop_line_exclusive": 5289,
+      "v12_start_line": 5393,
+      "v12_stop_line_exclusive": 5394,
+      "before": "*Proof.* H.4 supplies an actual counit $\\rho_O:O\\simeq QF(O)$. D.8 and Proposition 4.3 supply the calibrated classical comparison $\\theta_O$ from $F(O)$ to the canonical ray geometry of $\\mathcal R(O)$. The operator and module component of $\\beta_O$ is $Q(\\theta_O)\\rho_O$. Propositions J.1, J.3 and J.4, together with Theorem J.2, identify all its finite-rank components with the independently defined $\\operatorname{Can}(\\mathcal R(O))$: the same $\\Theta$ selects $\\sigma$ and $I$, the same spin connection gives raywise local-twistor transport, and the same optical evaluation gives the point pencil and affine slice.\n",
+      "after": "*Proof.* For each numerical label and marked object with its specified root, fix the canonical model of its recovered metric and the following comparison. Theorem H.4 supplies an actual counit $\\rho_O:O\\simeq QF(O)$. D.8 and Proposition 4.3 supply the calibrated classical comparison $\\theta_O$ from $F(O)$ to the canonical ray geometry of $\\mathcal R(O)$. The operator and module component of $\\beta_O$ is $Q(\\theta_O)\\rho_O$. Propositions J.1, J.3 and J.4, together with Theorem J.2, identify all its finite-rank components with the independently defined $\\operatorname{Can}(\\mathcal R(O))$: the same $\\Theta$ selects $\\sigma$ and $I$, the same spin connection gives raywise local-twistor transport, and the same optical evaluation gives the point pencil and affine slice.\n"
+    },
+    {
+      "v11_start_line": 5302,
+      "v11_stop_line_exclusive": 5303,
+      "v12_start_line": 5407,
+      "v12_stop_line_exclusive": 5410,
+      "before": "Both associators and their module actions occur here. Proposition J.3 gives the identity finite-rank shadow for normalized 2-isomorphisms over the same physical map and Spin label. For a physical arrow $f:O\\to O'$, complete embedded support classification carries the point parameter and incidence. Unique compact lifts carry $j_A,\\Theta$; the calibrated root carries $\\sigma,I$; jet functoriality carries $H,D$. Its spin lift and initialized transport then carry the flags, point planes and affine slice. Framed Hom uniqueness in H.4 gives\n",
+      "after": "Both associators and their module actions occur here. By Proposition J.3 normalized 2-isomorphisms over the same physical map and Spin label act trivially on the finite-rank data.\n\nNow take a finite diagram of physical arrows. Use the same $\\beta_O$ whenever the vertex $O$ occurs, whether as source or target. For $f:O\\to O'$, embedded completeness carries the point parameter and incidence. The unique compact lifts carry $j_A$ and $\\Theta$, the calibrated root carries $\\sigma$ and $I$, and jet functoriality carries $H$ and $D$. The spin lift and initialized transport then carry the flags, point planes and affine slice. On a common refinement the two composites have the same physical map and the same full Spin label, including the factor $K_U(a,Ab)$ in [@eq:gg-source-physical-composition] for successive displacements. The normalized comparison of Theorem H.4 and framed Hom uniqueness give\n"
+    },
+    {
+      "v11_start_line": 5311,
+      "v11_stop_line_exclusive": 5312,
+      "v12_start_line": 5418,
+      "v12_stop_line_exclusive": 5419,
+      "before": "For an original input $A$, H.5 identifies $F(\\mathcal S_{\\mathrm{op}}A)$ with the full corrected contact-affine tuple of Theorems 5.5–6.3. Proposition J.5 verifies its same source obstruction and six normalizations. The operators in F.1, the mixed principal bracket and lower quantum term of F.3, and Proposition 9.2's shared optical defect remain its source operations. F.6 and Appendix G supply their analytic operator and module comparisons; F.7 identifies the amplitude jets with the normalized finite operator construction. Theorem 6.3 gives the canonical marked comparison\n",
+      "after": "For an original input $A$, Proposition H.5 identifies $F(\\mathcal S_{\\mathrm{op}}A)$ with the corrected contact-affine tuple of §§5–6. Proposition J.5 verifies its source obstruction and six normalizations. The source operators of §F.1 retain the mixed principal bracket of Proposition 9.1 and the lower-order commutator terms of §F.3. Proposition 9.2 exhibits the optical obstruction for a particular mixed trial. Theorem F.6 and Appendix G supply the analytic comparisons. Proposition F.7 compares the amplitude jets with the finite operator construction of Theorem F.1 up to normalized inner equivalence. Theorem 6.3 gives the canonical marked comparison\n"
+    },
+    {
+      "v11_start_line": 5334,
+      "v11_stop_line_exclusive": 5335,
+      "v12_start_line": 5441,
+      "v12_stop_line_exclusive": 5442,
+      "before": "Its companion on the dual and its composite have the retained normalized square. It exchanges $\\ell$ with $\\operatorname{Ann}(h)$, sends a point plane to the annihilator of its paired point plane, and exchanges the covariant and contravariant infinity forms. These operations are natural for Theorem J.6 and the actual operator/module comparison of G.5/H.4.\n",
+      "after": "Composing with the companion on the dual at the paired ray gives the normalized geometric square. It exchanges $\\ell$ with $\\operatorname{Ann}(h)$, sends a point plane to the annihilator of its paired point plane, and exchanges the covariant and contravariant infinity forms. These operations are natural for Theorem J.6 and the actual operator/module comparison of G.5/H.4.\n"
+    },
+    {
+      "v11_start_line": 5344,
+      "v11_stop_line_exclusive": 5345,
+      "v12_start_line": 5451,
+      "v12_stop_line_exclusive": 5452,
+      "before": "The row $Z^\\dagger H_{\\mathrm{LT}}$ is a covector. Since $H_{\\mathrm{LT}}^\\dagger=H_{\\mathrm{LT}}$ and $H_{\\mathrm{LT}}^2=1$, its companion has square one in these normalized frames; globally use the actual root/frame square of G.5. For real tangent $v$, $\\theta_v$ and its adjugate are Hermitian and $c$ is real, so\n",
+      "after": "The row $Z^\\dagger H_{\\mathrm{LT}}$ is a covector. Since $H_{\\mathrm{LT}}^\\dagger=H_{\\mathrm{LT}}$ and $H_{\\mathrm{LT}}^2=1$, the companion $w\\mapsto H_{\\mathrm{LT}}w^\\dagger$ on row covectors takes this row back to $Z$. On the algebra and modules, Theorem G.5 instead gives the normalized implementer $Z_U$ and its action [@eq:gg-op-real-module-square]. For real tangent $v$, $\\theta_v$ and its adjugate are Hermitian and $c$ is real, so\n"
+    },
+    {
+      "v11_start_line": 5350,
+      "v11_stop_line_exclusive": 5351,
+      "v12_start_line": 5457,
+      "v12_stop_line_exclusive": 5458,
+      "before": "Before admission replace $c\\theta_v$ by $\\theta_{P^\\sharp(v)}$; the same identity follows from reality of $P$. Including the Lorentz spin connection proves parallelism. It therefore descends through the initialized ray ODE. On paired complex objects the same identity conjugates the parameter and $c$ to their values in the paired object.\n",
+      "after": "Before admission replace $c\\theta_v$ by $\\theta_{P^\\sharp(v)}$; the same identity follows from reality of $P$. Including the Lorentz spin connection proves parallelism. It therefore descends through the initialized ray ODE. For paired complex families use the conjugate chart at the paired parameter, with the conjugate value of $c$ and the exchanged spin factors. The connection identity intertwines the two initialized transports there. Restriction to the fixed real slice recovers the displayed duality with the prescribed frame.\n"
+    },
+    {
+      "v11_start_line": 5366,
+      "v11_stop_line_exclusive": 5367,
+      "v12_start_line": 5473,
+      "v12_stop_line_exclusive": 5474,
+      "before": "on the real slice, with conjugated $c$ on the paired complex object. This uses the same fixed volume and is valid at $c=0$. The central Spin arrow is $-1$ on both $\\mathcal T_{\\mathrm{LT,ray}}$ and $\\mathcal T_{\\mathrm{LT,ray}}^*$ and commutes with this duality. The operation on the operator ring called formal adjoint is complex linear; its type is distinct from the coupled antiholomorphic comparison just proved. ∎\n",
+      "after": "on the real slice, with conjugated $c$ on the paired complex object. This uses the same fixed volume and is valid at $c=0$. The central Spin arrow is $-1$ on both $\\mathcal T_{\\mathrm{LT,ray}}$ and $\\mathcal T_{\\mathrm{LT,ray}}^*$ and commutes with this duality. The formal adjoint on the operator ring is complex linear. The coupled comparison above is antilinear and covers the paired ray and parameter. ∎\n"
+    },
+    {
+      "v11_start_line": 8383,
+      "v11_stop_line_exclusive": 8384,
+      "v12_start_line": 8490,
+      "v12_stop_line_exclusive": 8491,
+      "before": "**AI-use disclosure.** AI systems were used extensively throughout this research and the preparation of this manuscript. The models used were GPT-6 Pro, gpt-6.1-sol (xhigh), and Claude Opus 5.5 (xhigh). Selected symbolic identities and explicit metric examples were checked using SageMath and SymPy; the code, inputs, computational environment and recorded results are provided in the computational supplement [@Isthmus2026LocalComputations].\n",
+      "after": "**AI-use disclosure.** AI systems were used extensively throughout this research and in preparing the manuscript. The models used through version 1.1 included GPT-6 Pro, gpt-6.1-sol (xhigh), and Claude Opus 5.5 (xhigh). AI assistance was also used to develop and review the Lean formalization, prepare the proof blueprint and revise the exposition for version 1.2. Selected symbolic identities and explicit metric examples were checked using SageMath and SymPy. The computational supplement [@Isthmus2026LocalComputations] provides the code, inputs, computational environment and recorded results.\n"
+    }
+  ],
+  "added_bibliography_entry": "\n@misc{Isthmus2026Lean,\n  author = {Isthmus, Lior},\n  title = {{Einstein} germs and the local analytic gravitational googly problem},\n  year = {2026},\n  version = {6},\n  note = {{Lean} 4 formalization through Theorem 9.12, based on manuscript v1.1. Accompanying proof blueprint and index by theorem number},\n  url = {https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/tree/8d92c8a38f2db5cd6141265752e864a0c3c93051}\n}\n"
+}

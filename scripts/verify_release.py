@@ -24,6 +24,8 @@ def bibliography_core(text):
     return text
 
 def main():
+    if not __debug__:
+        sys.exit('Run the verifier without Python optimization.')
     manifest=json.loads((ROOT/'PUBLICATION-MANIFEST.json').read_text())
     names=set()
     for f in manifest['files']:
@@ -89,11 +91,18 @@ def main():
         if Path(n).suffix in {'.md','.tex','.bib','.json','.cff','.py','.sh','.lua','.yaml'}:
             assert ('/'+'Users'+'/') not in (ROOT/n).read_text(),n
     current=subprocess.run([sys.executable, '-B', str(ROOT/'scripts/verify_v1_1.py')], capture_output=True, text=True, check=True, timeout=60)
-    current_qa=json.loads(current.stdout)
-    print(json.dumps({'status':'PASS','publication_files':len(actual),'version':manifest['version'],'frozen_baseline_version':'1.0','current_release_qa':current_qa,
-                      'frozen_v1_0_editorial_ledger':'verified','displayed_formulas':len(displays),
+    previous_qa=json.loads(current.stdout)
+    result=subprocess.run([sys.executable, '-B', str(ROOT/'scripts/verify_v1_2.py')],
+                          capture_output=True, text=True, timeout=60)
+    if result.returncode:
+        raise ValueError(result.stderr)
+    current_qa=json.loads(result.stdout)
+    assert manifest['version']==current_qa['version']
+    assert previous_qa['status']==current_qa['status']=='PASS'
+    print(json.dumps({'status':'PASS','publication_files':len(actual),'version':manifest['version'],'frozen_baseline_version':'1.0','v1_1_qa':previous_qa,'current_release_qa':current_qa,
+                      'frozen_v1_0_editorial_ledger':'verified','frozen_v1_0_displayed_formulas':len(displays),
                       'source_anchors':len(labels),'TeX_labels':len(texlabels),
-                      'frozen_v1_0_AI_disclosure':'unchanged','main_theorems':'unchanged',
+                      'frozen_v1_0_AI_disclosure':'unchanged','frozen_v1_0_main_theorem_blocks':'unchanged',
                       'frozen_v1_0_bibliography':'unchanged, including its two public-facing note edits'},indent=2))
 
 if __name__=='__main__':

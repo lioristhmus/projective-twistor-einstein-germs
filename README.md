@@ -1,77 +1,53 @@
 # A Projective Twistor Correspondence for Local Analytic Einstein Germs
 
-**Lior Isthmus** · [ORCID 0009-0004-7908-9876](https://orcid.org/0009-0004-7908-9876)
+**Lior Isthmus** · [ORCID](https://orcid.org/0009-0004-7908-9876) · Paper v1.2 · 16 December 2026
 
-**Paper v1.1**, 13 November 2026.
-This revision adds the computational supplement and its manuscript references,
-including the SageMath/SymPy verification sentence in the AI-use disclosure.
-The mathematical statements, assumptions, proofs and formulas are unchanged from v1.0.
+**[Read the paper (PDF)](release/paper-v1.2/manuscript.pdf)** · **[Lean 4 formalization](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean)** · **[Proof blueprint](release/paper-v1.2/lean/BLUEPRINT-9.12.md)** · [Theorem index](release/paper-v1.2/lean/blueprint/manuscript.md)
 
-- [Paper PDF](release/paper-v1.1/manuscript.pdf)
-- [Canonical Markdown](release/paper-v1.1/manuscript.md) · [Standalone TeX](release/paper-v1.1/manuscript.tex)
-- [Computational supplement 0.2.0-r3](computations/README.md)
-- [Check-to-formula index](computations/CHECKS.md) · [Independent evidence](computations/INDEPENDENT-EVIDENCE.md)
-- [Revision notes](release/paper-v1.1/RELEASE-NOTES.md) · [Build instructions](BUILDING.md)
-- [Frozen v1.0](release/paper-v1.0/manuscript.pdf)
-- [Finite-readout proof note](release/paper-v1.0/PROOF.md) · [Notation](release/paper-v1.0/notation.md)
+The paper solves the gravitational googly problem for local analytic Einstein
+germs. Two independent analytic Čech classes on a single flat twistor germ
+encode the two chiral curvature records. A convergent projective twistor
+correspondence recovers every marked four-dimensional local analytic Einstein
+germ for each prescribed numerical cosmological constant, including zero, and
+every algebraic Weyl type.
 
-The paper constructs a convergent projective twistor correspondence for marked
-four-dimensional local analytic Einstein germs, for each prescribed numerical
-cosmological constant, including zero and every algebraic Weyl type. It treats
-independently admitted ordinary and operator presentations and compares the
-source, point, optical and infinity data. The Schwarzschild application uses
-exact benchmark cuts, coordinate comparisons and Sachs reference frames.
-The scope and hypotheses are stated in the manuscript.
+## Paper and formal proofs
 
-## Computations
+The solution has been formalized and machine-verified in Lean 4. Theorem 2.4
+gives the geometric correspondence. Theorem 6.3 establishes the coefficient
+comparison and convergence. Theorems 9.10–9.12 give the operator correspondence
+and its compatibility with the geometric data. The Schwarzschild application
+in §10 and Appendix K lies outside the formalization.
 
-The supplement contains SageMath code, fixed inputs, recorded environments,
-results and formula locators. Its exact symbolic identities, finite exact
-examples and numerical observations have separate evidence roles. The seven
-independent geometric witnesses have a separate implementation and recorded
-negative controls. The supplement does not certify general estimates or
-analytic convergence, and is not a formal verification of the paper.
+The [checked Lean source](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/tree/8d92c8a38f2db5cd6141265752e864a0c3c93051)
+and the [blueprint](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/6b07101841a7be03f8d97590f1628f92933a73bf/BLUEPRINT-9.12.md)
+refer to manuscript v1.1. Version 1.2 retains the theorem and equation numbers.
+It makes the hypotheses on families explicit and clarifies both inverse
+comparisons. The [proof guide](release/paper-v1.2/lean/README.md) traces the
+arguments and identifies which parts of the auxiliary results enter the proofs.
 
-The supplement is byte-identical to the fixed **0.2.0-r3** package. Its locators
-remain tied to the frozen v1.0 source on which the checks were performed. The
-v1.1 change ledger reconstructs v1.0 exactly by reversing the supplement and
-disclosure edits and restoring the date/version. Equation and theorem numbering are preserved.
+- [Manuscript in Markdown](release/paper-v1.2/manuscript.md) · [Standalone TeX](release/paper-v1.2/manuscript.tex) · [Bibliography](release/paper-v1.2/references.bib)
+- [Revision notes](release/paper-v1.2/RELEASE-NOTES.md) · [Build and verification](BUILDING.md) · [Publication record](PUBLICATION.md)
+- [Finite-readout proof note](release/paper-v1.0/PROOF.md) · [Notation](release/paper-v1.0/notation.md) from the original edition
 
-## Versions and publication state
+## Computational supplement
 
-- v1.0: [Hexagon](https://hexagonmath.org/2611.00123v1),
-  [Zenodo version DOI](https://doi.org/10.5281/zenodo.23975732),
-  [GitHub release](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.0).
-- v1.1: [Hexagon 2611.00123v2](https://hexagonmath.org/2611.00123v2),
-  [Zenodo version DOI](https://doi.org/10.5281/zenodo.24197319),
-  [GitHub release](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.1),
-  with PDF, source archives, computational supplement and SHA-256 checksums.
-  Hexagon's v2 is paper v1.1; the version labels belong to different services.
-- [All-version DOI](https://doi.org/10.5281/zenodo.23975731).
-- The work is listed on the author's [ORCID record](https://orcid.org/0009-0004-7908-9876)
-  with the current Hexagon URL. Zenodo also links to that Hexagon version.
+The [SageMath and SymPy supplement](computations/README.md) provides symbolic
+identity checks, finite examples and numerical observations. The
+[formula index](computations/CHECKS.md) distinguishes these checks, and the
+[independent implementation](computations/INDEPENDENT-EVIDENCE.md) records
+seven geometric witnesses and negative controls. Version 0.2.0-r3 is unchanged.
+Its source locations identify the v1.0 manuscript used for those computations.
 
-Publication links were checked on 14 November 2026. See
-[PUBLICATION.md](PUBLICATION.md) and [PUBLICATION-STATUS.json](PUBLICATION-STATUS.json).
-The default branch carries current publication metadata; frozen tags and
-release assets retain their original bytes, including their checksum files.
+## Previous editions and citation
 
-## Build and verify
+| Paper | PDF | GitHub release | Version DOI | Hexagon |
+|---|---|---|---|---|
+| v1.1 | [PDF](release/paper-v1.1/manuscript.pdf) | [paper-v1.1](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.1) | [10.5281/zenodo.24197319](https://doi.org/10.5281/zenodo.24197319) | [2611.00123v2](https://hexagonmath.org/2611.00123v2) |
+| v1.0 | [PDF](release/paper-v1.0/manuscript.pdf) | [paper-v1.0](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.0) | [10.5281/zenodo.23975732](https://doi.org/10.5281/zenodo.23975732) | [2611.00123v1](https://hexagonmath.org/2611.00123v1) |
 
-```sh
-python3 scripts/verify_release.py
-python3 scripts/verify_v1_1.py
-python3 scripts/build_paper.py
-```
+[CITATION.cff](CITATION.cff) describes paper v1.2. The [Zenodo concept DOI](https://doi.org/10.5281/zenodo.23975731)
+groups the archived versions. Hexagon numbers revisions independently.
 
-The current standard export uses pdfLaTeX. It writes to `build/` and retains
-intermediates in `tmp/`, leaving fixed release artifacts untouched. The original
-v1.0 remains available with its XeLaTeX PDF and source. For its original full
-build pipeline, use the `paper-v1.0` Git tag.
-
-## Citation and licenses
-
-[CITATION.cff](CITATION.cff) identifies paper v1.1, its version-specific Zenodo
-DOI and its Hexagon record. [LICENSE](LICENSE) defines the CC BY 4.0 scholarly
-material and Apache-2.0 code scopes. No mathematical job or model call is run by
-the release verifiers. Lean formalization is maintained separately.
+[License terms](LICENSE) cover the paper and documentation under CC BY 4.0
+and the author's code under Apache 2.0.
