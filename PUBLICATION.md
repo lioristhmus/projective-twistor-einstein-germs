@@ -3,7 +3,8 @@
 ## Paper v1.2
 
 Lior Isthmus, *A Projective Twistor Correspondence for Local Analytic Einstein Germs*.
-The manuscript is dated 16 December 2026. The package identifier is `paper-v1.2`.
+The manuscript is dated 16 December 2026. The [GitHub release](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.2)
+contains the six downloads listed below.
 
 [Paper](release/paper-v1.2/manuscript.pdf) · [Revision notes](release/paper-v1.2/RELEASE-NOTES.md) · [Citation](CITATION.cff) · [Build and verification](BUILDING.md)
 
@@ -29,5 +30,5 @@ used in the formalization.
 
 The [concept DOI](https://doi.org/10.5281/zenodo.23975731) groups the Zenodo
 editions. The [publication status](PUBLICATION-STATUS.json) records the identifiers
-available at packaging time. The default branch can carry later catalog updates
-while tagged sources and release files stay fixed.
+for each edition. The default branch records subsequent catalog updates.
+The tagged sources and release files stay fixed.

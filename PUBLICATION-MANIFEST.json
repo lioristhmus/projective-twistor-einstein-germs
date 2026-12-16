@@ -2,7 +2,7 @@
   "schema": "paper-publication-package-v2",
   "version": "1.2",
   "prepared_date": "2026-12-17",
-  "state": "prepared",
+  "state": "github-published",
   "baseline": "paper-v1.1",
   "baseline_commit": "a263eb1a61119465a932b333b7efd6197d31485e",
   "computational_supplement": "0.2.0-r3",
@@ -40,13 +40,13 @@
     },
     {
       "path": "PUBLICATION-STATUS.json",
-      "bytes": 2202,
-      "sha256": "d7cb62c21134a34ea92f5f31e5cceae3febb46610496b9f2c0dba71e505ab378"
+      "bytes": 2555,
+      "sha256": "44be3cf2a4025fbefa2633f039f21df3ec501d486b0e7e9630645f01da8357f1"
     },
     {
       "path": "PUBLICATION.md",
-      "bytes": 2244,
-      "sha256": "501f0c90af3a5792215f442006ab193927cf499d49fd5d00b02a4d75ca7c2b63"
+      "bytes": 2347,
+      "sha256": "4279eba0b735e26554464b5b99410863eb717b0790d970771e8394f012b9701a"
     },
     {
       "path": "README.md",
