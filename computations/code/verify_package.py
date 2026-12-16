@@ -212,7 +212,7 @@ def verify():
         require(path.stat().st_size<=1_048_576,'Package file too large: '+name)
         if path.suffix in {'.py','.md','.json','.jsonl','.txt','.cff'}:
             content=path.read_text()
-            require(not re.search(r'\x2fUsers\x2f|\x2fhome\x2f(?:studio|lior)|codex:\x2f\x2fthreads\x2f|chatgpt\.com\x2fc\x2f|(?:sk\x2dproj\x2d|sk\x2dant\x2d)',content),
+            require(not re.search(r'\x2fUsers\x2f|\x2fhome\x2f|codex:\x2f\x2fthreads\x2f|chatgpt\.com\x2fc\x2f|(?:sk\x2dproj\x2d|sk\x2dant\x2d)',content),
                     'Private path/session/credential pattern in '+name)
     require(count==Counter({'finite-exact':8,'symbolic-exact':14,'numerical-diagnostic':6}),'Classification totals')
     require(Counter(c['evidence_role'] for c in mapped)==Counter({'paper-exact-check':20,'external-exact-comparison':2,'finite-numerical-residual-or-crosscheck':4,'numerical-observation-record':2}),'Evidence-role totals')

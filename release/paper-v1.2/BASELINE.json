@@ -14,5 +14,9 @@
     "release/paper-v1.1/references.bib": "d78d3aee73dd68cc41a3770bf0041bf60aadf6f774f482ae697dc2300d170dc7"
   },
   "lean_commit": "8d92c8a38f2db5cd6141265752e864a0c3c93051",
-  "blueprint_revision": "6b07101841a7be03f8d97590f1628f92933a73bf"
+  "blueprint_revision": "6b07101841a7be03f8d97590f1628f92933a73bf",
+  "bundled_diagnostic_update": {
+    "release/paper-v1.1/SOURCE-CHECK.json": "0d7fde45ee029fb2fb10b65c69f68ae8a70f3008437cb942cf94df7ebaf63e0b",
+    "release/paper-v1.1/manuscript.tex": "a202241e83971f93e629f7c4214cfc1da328ec1f30cfdde8825408b0aaee396b"
+  }
 }

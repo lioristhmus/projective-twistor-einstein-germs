@@ -22,7 +22,7 @@
     "Set widths by content in the two five-column tables of Appendix B and reserve room for the table introductions and rows.",
     "Use the existing inputenc mapping for the unused Unicode right arrow instead of redeclaring it in the preamble."
   ],
-  "input_sha256": "eba3425b8f43deabe12edf66a98f74f7cf5f38c36a2716c9ef06b5898a752d96",
+  "input_sha256": "4d0be91061457861d236cb4dc6c5597f6c7532bcf4563efb6520b76f9cfb997f",
   "math_regions": 5917,
   "labels": 875,
   "math_fingerprint": "626f6e787157536997f0bfb2c2dd406831b18d927b79b81668c1a4aaa2b04ca9",
@@ -55,5 +55,5 @@
     "Wolf2007"
   ],
   "bibliography_sha256": "0a1020446d72a093c169a0b9f43f4ccab4964613b2e1a5b796179706350d2031",
-  "output_sha256": "f5dd1b13fd33c62430a6befe7b888d8aa05b89094440913e6fbd9ec9b8dade04"
+  "output_sha256": "1c137713fc4ff5ae9ff02e1044d0659834f56e11a375732763769a29f2fe5a34"
 }

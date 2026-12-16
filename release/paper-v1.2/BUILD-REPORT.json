@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "artifacts": {
-    "manuscript.tex": "f5dd1b13fd33c62430a6befe7b888d8aa05b89094440913e6fbd9ec9b8dade04",
+    "manuscript.tex": "1c137713fc4ff5ae9ff02e1044d0659834f56e11a375732763769a29f2fe5a34",
     "manuscript.pdf": "d84316090eef257cc88afa0d970495f409c86251741a0757b670e1725ab2a7ab"
   },
   "sources": {
@@ -123,6 +123,7 @@
   "bibliography_environment": "thebibliography",
   "citation_occurrences": 60,
   "bibliography_links": 27,
-  "submission_tex_sha256": "f5dd1b13fd33c62430a6befe7b888d8aa05b89094440913e6fbd9ec9b8dade04",
-  "reference_order_and_content_checked": true
+  "submission_tex_sha256": "1c137713fc4ff5ae9ff02e1044d0659834f56e11a375732763769a29f2fe5a34",
+  "reference_order_and_content_checked": true,
+  "v1_1_bundled_tex_diagnostic_updated": true
 }

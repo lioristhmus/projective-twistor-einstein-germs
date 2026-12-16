@@ -36,8 +36,9 @@ The [SageMath and SymPy supplement](computations/README.md) provides symbolic
 identity checks, finite examples and numerical observations. The
 [formula index](computations/CHECKS.md) distinguishes these checks, and the
 [independent implementation](computations/INDEPENDENT-EVIDENCE.md) records
-seven geometric witnesses and negative controls. Version 0.2.0-r3 is unchanged.
-Its source locations identify the v1.0 manuscript used for those computations.
+seven geometric witnesses and negative controls. The computational code, inputs
+and results of version 0.2.0-r3 are unchanged. Its source locations identify the
+v1.0 manuscript used for those computations.
 
 ## Previous editions and citation
 

@@ -49,5 +49,13 @@
       "zenodo_doi": "10.5281/zenodo.23975732",
       "hexagon_url": "https://hexagonmath.org/2611.00123v1"
     }
+  },
+  "source_package_update": {
+    "date": "2026-12-17",
+    "original_tag_preserved": true,
+    "paper_pdf_unchanged": true,
+    "lean_archive_unchanged": true,
+    "computational_results_unchanged": true,
+    "details": "PUBLICATION.md"
   }
 }

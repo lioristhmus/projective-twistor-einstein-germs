@@ -26,8 +26,14 @@ def main():
     if not __debug__:
         sys.exit('Run the verifier without Python optimization.')
     baseline = read('BASELINE.json')
-    for name, expected in baseline['frozen_release_files'].items():
-        assert digest(ROOT / name) == expected, name
+    # Keep the tagged hashes for provenance. The bundled v1.1 TeX has
+    # a new diagnostic name, so the bundled checksum record also differs.
+    bundled = baseline['bundled_diagnostic_update']
+    assert set(bundled) == {'release/paper-v1.1/manuscript.tex',
+                            'release/paper-v1.1/SOURCE-CHECK.json'}
+    assert bundled.keys() <= baseline['frozen_release_files'].keys()
+    for name, original in baseline['frozen_release_files'].items():
+        assert digest(ROOT / name) == bundled.get(name, original), name
     checks = read('SOURCE-CHECK.json')
     for name, expected in checks['file_sha256'].items():
         assert digest(PAPER / name) == expected, name
@@ -58,6 +64,9 @@ def main():
 
     tex = (PAPER / 'manuscript.tex').read_text(encoding='utf-8')
     previous = (PREVIOUS / 'manuscript.tex').read_text(encoding='utf-8')
+    header = (ROOT / 'common/styles/ams-abstract-heading.tex').read_text()
+    for source in (header, previous, tex):
+        assert re.findall(r'\\PackageError\{([^}]+-ams-abstract)\}', source) == ['paper-ams-abstract']
     labels = re.findall(r'\\label\{([^}]+)\}', tex)
     assert labels == re.findall(r'\\label\{([^}]+)\}', previous)
     assert len(labels) == len(set(labels)) == 875
