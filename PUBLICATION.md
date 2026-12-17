@@ -4,7 +4,11 @@
 
 Lior Isthmus, *A Projective Twistor Correspondence for Local Analytic Einstein Germs*.
 The manuscript is dated 16 December 2026. The [GitHub release](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.2)
-contains the six downloads listed below.
+and [Zenodo record 25309051](https://zenodo.org/records/25309051) provide the same six downloads.
+Cite v1.2 using [DOI 10.5281/zenodo.25309051](https://doi.org/10.5281/zenodo.25309051).
+[Hexagon 2611.00123v3](https://hexagonmath.org/2611.00123v3) is the third public version of this paper on Hexagon.
+Its PDF adds the Hexagon identifier in the left margin of the first page. Its source ZIP
+contains the same two files as the Hexagon upload below, with different compression.
 
 [Paper](release/paper-v1.2/manuscript.pdf) · [Revision notes](release/paper-v1.2/RELEASE-NOTES.md) · [Citation](CITATION.cff) · [Build and verification](BUILDING.md)
 
@@ -30,16 +34,20 @@ used in the formalization.
 
 The [concept DOI](https://doi.org/10.5281/zenodo.23975731) groups the Zenodo
 editions. The [publication status](PUBLICATION-STATUS.json) records the identifiers
-for each edition. The original tags identify the sources at first publication.
+for each edition.
 
 ## Source packaging update · 17 December 2026
 
-Use the [paper source ZIP](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/download/paper-v1.2/projective-twistor-einstein-germs-v1.2-source.zip)
-or the [Hexagon ZIP](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/download/paper-v1.2/projective-twistor-einstein-germs-v1.2-hexagon.zip)
-for the updated TeX. GitHub generates its additional source archives from the
-original tag. The updated TeX uses a neutral name for an abstract formatting
-error. This also applies to the bundled v1.1 copy. The supplement now checks
-for home directory paths independently of the account name.
+The `paper-v1.2` tag moved from `5c42bf1`
+to [a6ced6e](https://github.com/lioristhmus/projective-twistor-einstein-germs/commit/a6ced6e607c8ca23c4c58730461b5b7736d6a2ac).
+The GitHub source ZIP and tar.gz now contain the same 158 files as the
+[paper source ZIP](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/download/paper-v1.2/projective-twistor-einstein-germs-v1.2-source.zip).
+The publication records inside those archives describe the package before
+the tag moved. The records on `main` include the later deposits.
+
+The revised TeX uses a neutral label for an abstract formatting error, including
+in the bundled copy of v1.1. The supplement checks for home directory paths
+independently of the account name.
 
 The paper PDFs, Markdown, bibliographies, Lean archive and computational
 results are unchanged. The [baseline](release/paper-v1.2/BASELINE.json)

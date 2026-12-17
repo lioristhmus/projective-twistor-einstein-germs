@@ -7,8 +7,10 @@ authors:
     family-names: Isthmus
     orcid: "https://orcid.org/0009-0004-7908-9876"
 version: "1.2"
-url: "https://github.com/lioristhmus/projective-twistor-einstein-germs"
+doi: "10.5281/zenodo.25309051"
+url: "https://hexagonmath.org/2611.00123v3"
 repository-code: "https://github.com/lioristhmus/projective-twistor-einstein-germs"
+date-released: "2026-12-16"
 license:
   - CC-BY-4.0
   - Apache-2.0
@@ -28,4 +30,5 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0004-7908-9876"
   year: 2026
   version: "1.2"
-  url: "https://github.com/lioristhmus/projective-twistor-einstein-germs"
+  doi: "10.5281/zenodo.25309051"
+  url: "https://hexagonmath.org/2611.00123v3"

@@ -4,6 +4,8 @@
 
 **[Read the paper (PDF)](release/paper-v1.2/manuscript.pdf)** · **[Lean 4 formalization](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean)** · **[Proof blueprint](release/paper-v1.2/lean/BLUEPRINT-9.12.md)** · [Theorem index](release/paper-v1.2/lean/blueprint/manuscript.md)
 
+[Zenodo DOI 10.5281/zenodo.25309051](https://doi.org/10.5281/zenodo.25309051) · [Hexagon 2611.00123v3](https://hexagonmath.org/2611.00123v3)
+
 The paper solves the gravitational googly problem for local analytic Einstein
 germs. Two independent analytic Čech classes on a single flat twistor germ
 encode the two chiral curvature records. A convergent projective twistor
@@ -40,10 +42,13 @@ seven geometric witnesses and negative controls. The computational code, inputs
 and results of version 0.2.0-r3 are unchanged. Its source locations identify the
 v1.0 manuscript used for those computations.
 
-## Previous editions and citation
+## Editions and citation
+
+For citations, use the DOI for the edition you consulted.
 
 | Paper | PDF | GitHub release | Version DOI | Hexagon |
 |---|---|---|---|---|
+| v1.2 | [PDF](release/paper-v1.2/manuscript.pdf) | [paper-v1.2](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.2) | [10.5281/zenodo.25309051](https://doi.org/10.5281/zenodo.25309051) | [2611.00123v3](https://hexagonmath.org/2611.00123v3) |
 | v1.1 | [PDF](release/paper-v1.1/manuscript.pdf) | [paper-v1.1](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.1) | [10.5281/zenodo.24197319](https://doi.org/10.5281/zenodo.24197319) | [2611.00123v2](https://hexagonmath.org/2611.00123v2) |
 | v1.0 | [PDF](release/paper-v1.0/manuscript.pdf) | [paper-v1.0](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.0) | [10.5281/zenodo.23975732](https://doi.org/10.5281/zenodo.23975732) | [2611.00123v1](https://hexagonmath.org/2611.00123v1) |
 

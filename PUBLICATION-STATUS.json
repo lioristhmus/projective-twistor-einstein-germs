@@ -3,22 +3,42 @@
   "supplement_version": "0.2.0-r3",
   "manuscript_date": "2026-12-16",
   "metadata_updated_date": "2026-12-17",
-  "publication_status": "github-published",
+  "publication_status": "github-zenodo-hexagon-published-orcid-registered",
   "repository_url": "https://github.com/lioristhmus/projective-twistor-einstein-germs",
   "package_tag": "paper-v1.2",
   "tag": "paper-v1.2",
   "release_url": "https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/tag/paper-v1.2",
-  "release_commit": "5c42bf1c74a7e33540f55b2dc1c8d037bfdb78ae",
+  "release_commit": "a6ced6e607c8ca23c4c58730461b5b7736d6a2ac",
   "github_published_at": "2026-12-16T16:08:50Z",
-  "zenodo_published": false,
-  "hexagon_published": false,
+  "zenodo_published": true,
+  "hexagon_published": true,
   "zenodo_concept_doi": "10.5281/zenodo.23975731",
   "orcid_url": "https://orcid.org/0009-0004-7908-9876",
+  "zenodo_record_id": 25309051,
+  "zenodo_record_url": "https://zenodo.org/records/25309051",
+  "zenodo_doi": "10.5281/zenodo.25309051",
+  "zenodo_hexagon_link_added": true,
+  "hexagon_identifier": "2611.00123v3",
+  "hexagon_version": 3,
+  "hexagon_url": "https://hexagonmath.org/2611.00123v3",
+  "hexagon_reference_count": 26,
+  "orcid_registered": true,
+  "orcid_work_url": "https://hexagonmath.org/2611.00123v3",
   "lean": {
     "repository": "https://github.com/lioristhmus/projective-twistor-einstein-germs-lean",
     "blueprint": "https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/6b07101841a7be03f8d97590f1628f92933a73bf/BLUEPRINT-9.12.md",
     "index": "https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/6b07101841a7be03f8d97590f1628f92933a73bf/blueprint/manuscript.md",
     "source": "https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/tree/8d92c8a38f2db5cd6141265752e864a0c3c93051"
+  },
+  "source_package_update": {
+    "date": "2026-12-17",
+    "original_tag_preserved": false,
+    "paper_pdf_unchanged": true,
+    "lean_archive_unchanged": true,
+    "computational_results_unchanged": true,
+    "details": "PUBLICATION.md",
+    "original_release_commit": "5c42bf1c74a7e33540f55b2dc1c8d037bfdb78ae",
+    "updated_tag_commit": "a6ced6e607c8ca23c4c58730461b5b7736d6a2ac"
   },
   "previous_version": {
     "paper_version": "1.1",
@@ -49,13 +69,5 @@
       "zenodo_doi": "10.5281/zenodo.23975732",
       "hexagon_url": "https://hexagonmath.org/2611.00123v1"
     }
-  },
-  "source_package_update": {
-    "date": "2026-12-17",
-    "original_tag_preserved": true,
-    "paper_pdf_unchanged": true,
-    "lean_archive_unchanged": true,
-    "computational_results_unchanged": true,
-    "details": "PUBLICATION.md"
   }
 }

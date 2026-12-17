@@ -2,7 +2,7 @@
   "schema": "paper-publication-package-v2",
   "version": "1.2",
   "prepared_date": "2026-12-17",
-  "state": "github-published",
+  "state": "github-zenodo-hexagon-published-orcid-registered",
   "baseline": "paper-v1.1",
   "baseline_commit": "a263eb1a61119465a932b333b7efd6197d31485e",
   "computational_supplement": "0.2.0-r3",
@@ -20,8 +20,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 995,
-      "sha256": "209053c3edb79c56789bab8a358fcf765f1670324dea6d7af59896cd4d049a47"
+      "bytes": 1031,
+      "sha256": "72e0adc61fa68e4787aa5ac4bd89be0b82a92412798c8094b9064308590e4ef5"
     },
     {
       "path": "LICENSE",
@@ -40,18 +40,18 @@
     },
     {
       "path": "PUBLICATION-STATUS.json",
-      "bytes": 2797,
-      "sha256": "e9332466030f5ea94f4f4efcbd79f359bc4113cdf8dc564335e671d017fe7dd4"
+      "bytes": 3389,
+      "sha256": "1054b2ac522cb98be4b61281495cd7fffd8bc46bf7ff09294d04ea1d45efd01b"
     },
     {
       "path": "PUBLICATION.md",
-      "bytes": 3256,
-      "sha256": "a8dad0b26b208f15dec0a94112a3b4ec51edf4d420c438d901461c4bf7b20b04"
+      "bytes": 3736,
+      "sha256": "bf4b6546ed77d03d30f38171e5c4242ecd3923fbf13cf81c52dfc1e7fcaf4992"
     },
     {
       "path": "README.md",
-      "bytes": 3839,
-      "sha256": "ae6266b6649df488785fe5b102c3d50f3c43890c8ef602fb65a9ccbc696ba5f7"
+      "bytes": 4313,
+      "sha256": "23511435faa0d337d6ab91eb2495e5a04ca99b33e88ce96c773060f462d30291"
     },
     {
       "path": "common/styles/ams-abstract-heading.tex",
