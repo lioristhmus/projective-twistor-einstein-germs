@@ -680,13 +680,13 @@
     },
     {
       "path": "release/paper-v1.2/RELEASE-NOTES.md",
-      "bytes": 2099,
-      "sha256": "b62816697b8d6ed1a9d26c89c0ca2085ab74dde280e7144a51f4eb092273a296"
+      "bytes": 2360,
+      "sha256": "9cd0f0a23991aeed283588a027b369a45d1ad116e9ac6015df6adb4ee8d1a5a5"
     },
     {
       "path": "release/paper-v1.2/SOURCE-CHECK.json",
       "bytes": 1825,
-      "sha256": "140acd7d8da23956fbb5862146995bae1dd6fcaf1797148a6a7b27abcebda092"
+      "sha256": "d5f9193407ba37c1514abac83bd470c8c4801798636d367c47c1394ff99a04c4"
     },
     {
       "path": "release/paper-v1.2/V12-ADJUSTMENTS.json",

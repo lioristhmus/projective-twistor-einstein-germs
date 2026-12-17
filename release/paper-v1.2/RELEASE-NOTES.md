@@ -14,6 +14,9 @@ and [proof blueprint](lean/BLUEPRINT-9.12.md). The verified Lean revision
 - Sections 7–8 and Appendices E and H specify common neighborhoods for
   families, the optical data supplied on the independent domain and the
   comparisons needed to recover the operators.
+- For independently supplied families of presentations, [Proposition 8.1](manuscript.md?plain=1#L1531-L1537)
+  makes explicit that the contact forms in incidence charts meeting the
+  marked sky must be jointly holomorphic in the parameters and chart variables.
 - Theorems 9.10–9.12 and Appendix J track the same choices of data through
   the comparisons. Proposition J.7 explains the antilinear Lorentz comparison
   and its square.
