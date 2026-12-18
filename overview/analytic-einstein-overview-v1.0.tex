@@ -1,0 +1,849 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  english,
+  11pt,
+  reqno]{amsart}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+\ifLuaTeX
+\usepackage[bidi=basic,shorthands=off]{babel}
+\else
+\usepackage[bidi=default,shorthands=off]{babel}
+\fi
+\ifLuaTeX
+  \usepackage{selnolig} % disable illegal ligatures
+\fi
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% Portable additions for the arXiv-oriented profile.
+% Keep packages within the standard TeX Live distribution.
+\usepackage{mathtools}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{booktabs}
+\usepackage{listings}
+\usepackage{microtype}
+\usepackage{centernot}
+\usepackage{newunicodechar}
+
+\ifPDFTeX
+  % unicode-math supplies mathscr on Xe/LuaTeX; pdfTeX needs its own font.
+  \usepackage{mathrsfs}
+  % Explicit, meaning-preserving mappings only. Other unsupported input errors
+  % are fatal; never discard characters or guess a different math expression.
+  \newunicodechar{α}{\ensuremath{\alpha}}
+  \newunicodechar{β}{\ensuremath{\beta}}
+  \newunicodechar{γ}{\ensuremath{\gamma}}
+  \newunicodechar{δ}{\ensuremath{\delta}}
+  \newunicodechar{ε}{\ensuremath{\varepsilon}}
+  \newunicodechar{θ}{\ensuremath{\theta}}
+  \newunicodechar{λ}{\ensuremath{\lambda}}
+  \newunicodechar{μ}{\ensuremath{\mu}}
+  \newunicodechar{π}{\ensuremath{\pi}}
+  \newunicodechar{σ}{\ensuremath{\sigma}}
+  \newunicodechar{ω}{\ensuremath{\omega}}
+  \newunicodechar{ℂ}{\ensuremath{\mathbb{C}}}
+  \newunicodechar{ℕ}{\ensuremath{\mathbb{N}}}
+  \newunicodechar{ℚ}{\ensuremath{\mathbb{Q}}}
+  \newunicodechar{ℝ}{\ensuremath{\mathbb{R}}}
+  \newunicodechar{ℤ}{\ensuremath{\mathbb{Z}}}
+  \newunicodechar{∞}{\ensuremath{\infty}}
+  \newunicodechar{∈}{\ensuremath{\in}}
+  \newunicodechar{∅}{\ensuremath{\emptyset}}
+  \newunicodechar{⊂}{\ensuremath{\subset}}
+  \newunicodechar{⊆}{\ensuremath{\subseteq}}
+  \newunicodechar{∩}{\ensuremath{\cap}}
+  \newunicodechar{∪}{\ensuremath{\cup}}
+  \newunicodechar{≤}{\ensuremath{\leq}}
+  \newunicodechar{≥}{\ensuremath{\geq}}
+  \newunicodechar{≠}{\ensuremath{\neq}}
+  \newunicodechar{→}{\ensuremath{\rightarrow}}
+  \newunicodechar{↦}{\ensuremath{\mapsto}}
+  \newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+  \newunicodechar{⇔}{\ensuremath{\Leftrightarrow}}
+  \newunicodechar{−}{\ensuremath{-}}
+\fi
+\newunicodechar{□}{\ensuremath{\square}}
+
+% Portable negated hooked arrow used by several manuscripts.
+\providecommand{\nhookrightarrow}{\centernot\hookrightarrow}
+
+% U+220E END OF PROOF: render a small hollow square at the right margin.
+\newcommand{\rightqedsquare}{%
+  \ifhmode
+    \unskip\nobreak\hfill\ensuremath{\square}%
+  \else
+    \noindent\hfill\ensuremath{\square}%
+  \fi
+}
+\newunicodechar{∎}{\rightqedsquare}
+
+% Reduce avoidable overfull lines without changing the source manuscript.
+\setlength{\emergencystretch}{2em}
+% Use natural vertical spacing on AMS pages and place surplus depth at the foot.
+\raggedbottom
+\makeatletter
+% Retain the native section command (including its labels, TOC and numbering).
+% Change only the afterskip of the next run-in heading.
+\newcommand{\paperdisplaynext}{%
+  \let\paper@savedstartsection\@startsection
+  \def\@startsection##1##2##3##4##5##6{%
+    \let\@startsection\paper@savedstartsection
+    \@tempskipa ##5\relax
+    \ifdim\@tempskipa<\z@
+      \def\paper@afterskip{.35\baselineskip}%
+    \else
+      \def\paper@afterskip{##5}%
+    \fi
+    \@startsection{##1}{##2}{##3}{##4}{\paper@afterskip}{##6}}}
+\newcommand{\paperdisplaysection}{\paperdisplaynext\subsection}
+\newcommand{\paperleadspace}{%
+  \par\if@nobreak\else
+    \addpenalty{\@secpenalty}\addvspace{.5\baselineskip}%
+  \fi}
+\newcommand{\paperleadin}[1]{%
+  \ifvmode\paperleadspace\fi
+  \textbf{#1}}
+\newcommand{\pandocstatementheading}[1]{%
+  \par\if@nobreak\else
+    \addpenalty{\@beginparpenalty}%
+    \addvspace{.5\baselineskip plus .2\baselineskip minus .2\baselineskip}%
+  \fi
+  {\normalfont\bfseries #1\par}%
+  \nobreak\@afterindenttrue\@afterheading
+}
+\makeatother
+% House style: centered bold upright Abstract heading at abstract-body size.
+% The native abstract box, margins and body font remain owned by amsart.
+\usepackage{etoolbox}
+\newcommand{\pandocabstractheading}{%
+  \par\begingroup
+    % Change only the heading style; keep the contents/bookmark title plain.
+    \let\scshape\bfseries
+    \section*{\abstractname}%
+  \endgroup
+  \nobreak\noindent\ignorespaces
+}
+\makeatletter
+\patchcmd{\abstract}
+  {\item[\hskip\labelsep\scshape\abstractname.]}
+  {\item[]\pandocabstractheading}
+  {}%
+  {\PackageError{paper-ams-abstract}
+     {Unsupported amsart abstract definition}
+     {Check the installed class before updating the abstract-heading patch.}}
+\makeatother
+% Common LaTeX macros for CCG papers
+% Keep this minimal and portable across engines.
+
+% Math shortcuts
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\eps}{\varepsilon}
+
+% Theorem-like environments (lightweight)
+% If you need full theoremstyles, consider amsthm or thmtools here.
+% \usepackage{amsthm}   % already available via TeX Live if needed
+% \newtheorem{theorem}{Theorem}
+% \newtheorem{lemma}{Lemma}
+
+% Code listings default (avoid minted to keep shell-escape off)
+\lstset{basicstyle=\ttfamily\small,breaklines=true,columns=fullflexible}
+
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={From two twistor classes to analytic Einstein germs},
+  pdfauthor={Lior Isthmus},
+  pdflang={en},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\ifXeTeX
+\special{pdf:trailerid [ <249d8db19284921072f1f61395c03acb> <249d8db19284921072f1f61395c03acb> ]}
+\fi
+\ifPDFTeX
+\pdftrailerid{}
+\pdftrailer{/ID [ <249d8db19284921072f1f61395c03acb> <249d8db19284921072f1f61395c03acb> ]}
+\fi
+\ifLuaTeX
+\pdfvariable trailerid {[ <249d8db19284921072f1f61395c03acb> <249d8db19284921072f1f61395c03acb> ]}
+\fi
+
+\title{From two twistor classes to analytic Einstein germs}
+\author{Lior Isthmus\textsuperscript{1}}
+\date{18 December 2026 (Overview v1.0)}
+
+\begin{document}
+\maketitle
+
+\markboth{\MakeUppercase{Lior Isthmus}}{\MakeUppercase{From two twistor classes to analytic Einstein germs}}
+
+\protect\phantomsection\label{sec:overview-title}
+
+Theorem and section numbers refer to
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.pdf}{\emph{A
+projective twistor correspondence for local analytic Einstein germs}},
+version 1.2.
+
+\footnotetext[1]{Email: \href{mailto:lioristhmus@proton.me}{\nolinkurl{lioristhmus@proton.me}}}
+\setcounter{footnote}{1}
+
+% Do not store temporary source paths in imported figure dictionaries.
+\ifdefined\pdfsuppressptexinfo
+\pdfsuppressptexinfo=2\relax
+\fi
+
+\tableofcontents
+
+\protect\phantomsection\label{sec:googly}
+
+\section{1. The gravitational googly
+problem}\label{the-gravitational-googly-problem}
+
+Penrose's nonlinear graviton describes half-flat geometry
+(\citeproc{ref-Penrose1976}{Penrose 1976}). Can the two Weyl chiralities
+interact within the same twistor conventions? This is the gravitational
+googly problem (\citeproc{ref-Penrose2015}{Penrose 2015}).
+
+The local analytic formulation in this paper has three requirements. Two
+independent classes of weights \(2\) and \(-6\) on one marked twistor
+germ must generate the coupled geometry. The prescribed gluing maps and
+their inverses must converge. Every marked analytic Einstein germ must
+arise and yield both complete curvature records.
+
+Fix a point, a full spin frame and \(\Lambda\) in
+\(\operatorname{Ric}(g)=\Lambda g\). No independently constructed
+Einstein metric is supplied as input. The two classes generate the
+contact geometry, optical bundle and Einstein scale. At each order we
+correct the gluing so that the scale extends across all null directions.
+Theorem~2.4 covers all Weyl types in complex dimension four for every
+\(\Lambda\), including zero. Theorems~9.10--9.12 give the operator
+realization. Coupled reality selects the Lorentzian germs.
+
+\newpage
+
+\protect\phantomsection\label{sec:classes}
+
+\section{2. Two classes on one twistor
+germ}\label{two-classes-on-one-twistor-germ}
+
+Fix a point \(o\) and a full spin frame. Write \(S,S'\) for the two
+symplectic spin spaces, each of complex dimension two. The input space
+\(T_0\) is the germ of
+\(\operatorname{Tot}(\mathcal O(1)\oplus\mathcal O(1))\) along the
+entire zero line over \(\mathbb P(S')\). At fixed
+\(\Lambda\in\mathbb C\) the free data are \[
+\mathcal A_\Lambda=\mathscr H_2(T_0)\oplus\mathscr H_{-6}(T_0),
+\] where \(\mathscr H_m\) denotes analytic Čech cohomology in degree one
+and weight \(m\) on the two standard charts. Why these two weights?
+
+Write \(w=(w^0,w^1)\) for the fiber coordinates and \(\zeta\) for the
+north coordinate on the line. At fiber degree \(n\) a north-chart
+coboundary removes all powers \(\zeta^h\) with \(h\geq0\). The
+south-chart change contributes the factor \(\zeta^{m-n}\) and removes
+all powers with \(h\leq m-n\). The surviving powers satisfy \[
+m-n+1\leq h\leq-1.
+\] For \(m=2\) the first surviving term has degree four in \(w\) and a
+single Laurent power \(\zeta^{-1}\). For \(m=-6\) it has degree zero and
+five powers, \(\zeta^{-1}\) through \(\zeta^{-5}\). These are the five
+components of a Weyl spinor in each chirality, encoded in different
+variables.
+
+More generally, at degrees \(r+4\) and \(r\) respectively, the
+normalized coefficients give \[
+\begin{aligned}
+U_r^+&\in\operatorname{Sym}^{r+4}S^*\otimes\operatorname{Sym}^{r}(S')^*,\\
+U_r^-&\in\operatorname{Sym}^{r}S^*\otimes\operatorname{Sym}^{r+4}(S')^*.
+\end{aligned}
+\] In the resulting metric these are the \(r\)th covariant derivatives
+of the two Weyl spinors at \(o\), symmetrized separately in all primed
+and unprimed indices. They are the free curvature data of the null-data
+description (\citeproc{ref-Penrose1980}{Penrose 1980, secs. 2--3}).
+Theorem 3.1 identifies the analytic classes with precisely the two
+sequences satisfying \(\|U_r^\pm\|_{\mathrm{ev}}\leq Cr!R_0^{-r}\) for
+some \(C,R_0>0\). The norm is the supremum over the unit spinor balls.
+The inverse series converge after shrinking the fiber neighborhood.
+
+How do the two classes act together? Start in a contact chart of
+\(\mathbb P(T^*T_0)\) with form \(dw^0+\varrho\,dw^1+s\,d\zeta\). The
+negative record determines a dual representative \(G(e,s,\varrho)\),
+where \(e=-w^0-\varrho w^1-\zeta s\). The two first-order contact
+Hamiltonians are \[
+h_+=\partial_{w^1}F_2-\varrho\,\partial_{w^0}F_2,\qquad
+h_-=-\partial_sG+\zeta\,\partial_eG.
+\] Here \(F_2\) represents the positive class. Differentiate \(G\)
+before substituting for \(e\). For instance, \(F_{-6}=24/\zeta\) gives
+\(G=e^4/\varrho\). Take \(F_2=(w^0)^4/\zeta\). The operator
+\((\partial_{w^1}-\varrho\partial_{w^0})\partial_s\) kills every sum of
+the two kinds of lifts but acts nontrivially on their mixed contact
+bracket (Proposition~9.1). On either pure axis the contact space is the
+projectivized cotangent germ of the classical twistor threefold
+(Theorem~8.2).
+
+\newpage
+
+\protect\phantomsection\label{sec:sky}
+
+\section{3. Contact geometry and the Einstein
+scale}\label{contact-geometry-and-the-einstein-scale}
+
+The contact fivefold \(Z\) parametrizes short complex null rays
+\(\gamma\). Those through \(x\) form its \emph{sky}, a compact
+Legendrian quadric \(Q_x\). The pairs \((x,\gamma)\) with \(x\in\gamma\)
+form the incidence space \(F\)
+(\hyperref[overview:physical-sky-top]{Figure 1}).
+
+\protect\phantomsection\label{overview:physical-sky-top}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.91\linewidth,height=\textheight,keepaspectratio,alt={The physical sky and the Einstein scale. The projections forget the ray or the point. Solid and dashed lines on Q\_x\textbackslash simeq\textbackslash mathbb P\^{}1\textbackslash times\textbackslash mathbb P\^{}1 show its two rulings. A holomorphic optical section s gives the same density \textbackslash sigma(x) along every ray through x (Propositions~5.3--5.4).}]{figures/physical-sky.pdf}
+\caption{The physical sky and the Einstein scale. The projections forget
+the ray or the point. Solid and dashed lines on
+\(Q_x\simeq\mathbb P^1\times\mathbb P^1\) show its two rulings. A
+holomorphic optical section \(s\) gives the same density \(\sigma(x)\)
+along every ray through \(x\)
+(Propositions~5.3--5.4).}\label{fig:physical-sky}
+\end{figure}
+
+In \(T_xM\simeq H^0(Q_x,\mathcal O(1,1))\), products of linear forms
+from the two rulings give the ray directions. Their Segre quadric fixes
+the conformal class (\citeproc{ref-LeBrun1983}{LeBrun 1983, secs.
+III.1--III.3}).
+
+How does one select an Einstein metric? As \(x\) moves along \(\gamma\),
+the planes \(T_\gamma Q_x\) move inside the contact plane at \(\gamma\).
+They determine a ray equation. In an affine parameter for an auxiliary
+metric \(g_{\mathrm{aux}}\) it reads \[
+y''+P(k,k)y=0,
+\] where \(k\) is the ray tangent and \(P\) is the Schouten tensor of
+\(g_{\mathrm{aux}}\). The two-dimensional solution spaces form the
+optical bundle \(\mathcal E_J\) over \(Z\), independent of the auxiliary
+metric.
+
+A holomorphic section near a whole sky evaluates on each nearby \(Q_x\)
+in the fixed density line \(\mathcal E[1]_x\). Since \(Q_x\) is compact
+and connected, this value \(\sigma(x)\) is constant on \(Q_x\). Thus
+\(\sigma\) solves the equation in every null direction. A quadratic form
+vanishing on the null cone is pure trace, so \[
+(\nabla^2\sigma+P\sigma)_0=0,\qquad
+g_{\mathrm E}=\sigma^{-2}g_{\mathrm{aux}}.
+\] The subscript denotes the trace-free part. If \(\sigma(o)\ne0\), then
+\(g_{\mathrm E}\) is Einstein near \(o\)
+(\citeproc{ref-LeBrun1985}{LeBrun 1985}). The challenge is to extend the
+selected section as the contact gluing changes.
+
+\newpage
+
+\protect\phantomsection\label{sec:coupling}
+
+\section{4. How the two chiralities
+interact}\label{how-the-two-chiralities-interact}
+
+Consider the two waves in Proposition 9.2, in complex coordinates with
+independent amplitudes \(t,s\). Each wave by itself is an exact vacuum
+solution. Their curvature forms have opposite chiralities. With
+\(\eta=2\,du\,dv-2\,dx\,dy\), the joint trial gives \[
+\begin{aligned}
+g&=\eta+t f(u)\,dx^2+s q(x)\,dv^2,\\
+\operatorname{Ric}(g)&=\tfrac12tsq(x)f''(u)\,dx^2.
+\end{aligned}
+\] The trial metric is nondegenerate. Its conformal geometry gives
+contact gluing and compact skies. Can we extend the scale chosen on each
+axis? Set \(f=u^3\), \(q=x^2\) and work modulo \(t^2\) and \(s^2\). The
+coefficient of \(ts\) in the trace-free Schouten tensor is
+\(\tfrac32ux^2\,dx^2\). To extend the unit scale, write
+\(\sigma=1-ts\phi\). The optical equation would make this coefficient
+the flat trace-free Hessian of \(\phi\). Since the flat metric has
+\(\eta_{xx}=\eta_{ux}=0\), this requires \[
+\phi_{xx}=\tfrac32ux^2,\qquad \phi_{ux}=0.
+\] Differentiating the first equation in \(u\) and the second in \(x\)
+gives incompatible values for \(\phi_{uxx}\). The obstruction is already
+present at mixed order. Changing the metric by \(ts(3u^2vx^2/2)\,dx^2\)
+cancels the mixed Ricci tensor in this quotient. The correction can
+itself carry free curvature. Subtracting its flat vacuum lift at order
+\(ts\) removes that contribution without changing the Ricci tensor at
+this order.
+
+Theorem~5.5 separates these two tasks at every order. First lift the
+lower stage and repair the contact cocycle (Lemma~5.1). At optical
+weight \(m\), the obstruction \(a_m\) is the residual trace-free
+Schouten term of degree \(m-2\) modulo trace-free Hessians. The two
+waves give a nonzero class at \(m=5\). Let \(Z_{m-2}\) be the prescribed
+free record minus the current one. The correction to the contact class
+is \[
+\Delta c_{m+1}=-L_ma_m+\iota_{m+1}Z_{m-2}.
+\] A closed contact correction \(c\) changes the obstruction by \(o_mc\)
+and the free record by \(\Pi_{m+1}c\). The contracted Bianchi identity
+gives \(d_ma_m=0\), where \(d_m\) takes the exterior derivative of the
+divergence. On this kernel \(L_m\) inverts \(o_m\) with zero free
+record. The vacuum inclusion \(\iota_{m+1}\) has zero obstruction and
+projects to the identity on free records. Thus \[
+o_m\Delta c_{m+1}=-a_m,\qquad
+\Pi_{m+1}\Delta c_{m+1}=Z_{m-2}.
+\] Apply the fixed cochain representative and recompute incidence and
+optical matrices. After the scalar correction the remaining freedom is
+\(a+b\cdot x+\gamma\eta(x,x)\) in flat coordinates. The marked value and
+gradient fix five parameters. The shift \(12\gamma\) in the Einstein
+coefficient allows any \(\Lambda\), including zero.
+
+\newpage
+
+\protect\phantomsection\label{sec:convergence}
+
+\section{5. Why the construction
+converges}\label{why-the-construction-converges}
+
+Scale both records and \(\Lambda\) by \(\varepsilon\), starting flat at
+\(\varepsilon=0\). Fix the charts, slices and frames \(P\) of §6.2. At
+order \(N\) each finite transverse jet uses finitely many input
+coefficients (Proposition~5.9). Why do the maps converge at
+\(\varepsilon=1\) near the \emph{whole} sky?
+
+\protect\phantomsection\label{overview:coefficient-comparison-top}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.94\linewidth,height=\textheight,keepaspectratio,alt={The coefficient comparison behind convergence. Solid arrows follow two constructions from the same records. Both use the prescribed normalization \textbackslash mathcal N\_P. The dashed arrow compares their outputs by Taylor restriction (Theorem 6.3). The finite construction uses only the left branch.}]{figures/coefficient-comparison.pdf}
+\caption{The coefficient comparison behind convergence. Solid arrows
+follow two constructions from the same records. Both use the prescribed
+normalization \(\mathcal N_P\). The dashed arrow compares their outputs
+by Taylor restriction (Theorem 6.3). The finite construction uses only
+the left branch.}\label{fig:coefficient-comparison}
+\end{figure}
+
+The right branch of
+\hyperref[overview:coefficient-comparison-top]{Figure 2} uses the
+factorial bounds of Theorem~3.1. After factorial normalization,
+Theorem~B.4 bounds each ordered coefficient of the original nonlinear
+transport operator by \(a b^{d-2}r\), with \(a,b\) independent of
+derivative order \(r\) and polynomial degree \(d\ge2\). A scalar
+majorant then gives convergence for short changes of point and spin
+frame (Theorem~3.3). The Cartan equations yield a bounded realization on
+common spatial domains for \(|\varepsilon|\le T_b\), with \(T_b>1\).
+
+Modulo \(\varepsilon^{N+1}\) both constructions have the same free
+records and Einstein coefficient. These fix the ordered curvature jets,
+hence the metric germ in marked normal coordinates by spatial
+analyticity. The radial spin frame, contact charts and four sky
+evaluations fix the remaining choices. The recomputed optical and affine
+maps and their inverses agree.
+
+Let \(X_N=\mathcal N_P(\mathcal C_N)\) be the normalized output of the
+corrected stage \(\mathcal C_N\). Suppose the normalized Cartan tuple
+satisfies \(\|Y_C\|\le M_C\) on \(|\varepsilon|=T_c\). For
+\(1<T_*<T_c<T_b\), Theorem~6.3 gives \[
+X_N=j_\varepsilon^N Y_C(\varepsilon),\qquad
+\|Y_C(1)-X_N(1)\|\leq
+\frac{M_CT_*^{-N-1}}{1-T_*^{-1}}.
+\] Each finite coefficient germ thus has a representative on the common
+domain of \(Y_C\). Cauchy's estimate there gives the tail bound, with
+\(X_N(1)\) evaluated as a polynomial. The cocycle and inverse identities
+hold at every order and pass to the sum. The common restriction applies
+to bounded holomorphic families and fixed finite diagrams with the
+margins of Definition~2.1.
+
+\newpage
+
+\protect\phantomsection\label{sec:inverses}
+
+\section{6. Recovering the original
+data}\label{recovering-the-original-data}
+
+Start with a marked analytic Einstein metric and take the symmetrized
+curvature derivatives at the mark. Analyticity gives the factorial
+bounds needed to encode them as two classes. Applying the generator
+returns a metric with those same records. The Einstein and Bianchi
+identities and commutation of covariant derivatives recover the
+remaining curvature jets. In normal coordinates the Jacobi equation then
+determines the metric germ (Appendix A).
+
+What if the data come as rays? An object of \(\mathfrak S_\Lambda\)
+carries complete skies and an affine line in a rank-six quadratic
+bundle. Definition~2.2 tests the reconstructed soldering form and
+curvature. An equivalent description uses a calibrated affine-line
+torsor \(A\) over the ray space. Its lifted sky must have trivial normal
+bundle. On each ray the map from projective evaluation to affine
+position must extend to a projective isomorphism \[
+\overline J:\mathbb P(\mathcal E_J^*)\longrightarrow\overline A.
+\] Write \(\tau\) for this position in a ray frame. In an affine
+parameter \(u\) for \(g_{\mathrm{aux}}\) the Schwarzian derivative
+satisfies \(\{\tau,u\}=2P(k,k)\). Hence
+\(\sigma=(\partial_u\tau)^{-1/2}\) with the marked sign solves the
+optical equation. Conversely, a unit optical section \(s\) gives the
+affine slice \[
+A_s=\{\lambda\in\mathcal E_J^*:\lambda(s)=1\}.
+\] The resulting Einstein coefficient must equal \(\Lambda\)
+(Definition~5.6, Proposition~5.7 and Appendix D.8).
+
+For generation \(\mathcal G\) and extraction \(\mathcal E\), Theorem~2.4
+gives \[
+\mathcal E\mathcal G=1_{\mathcal A_\Lambda},\qquad
+\mathcal G\mathcal E\simeq1_{\mathfrak S_\Lambda}.
+\] The first recovers the two original Čech classes. The second compares
+the regenerated and supplied ray objects on a common restriction, with
+the markings retained.
+
+There is also a threefold presentation. The data \((U^+,0;\Lambda)\)
+give a half-flat background with twistor space \(Z_+\). Its calibrated
+Einstein-bundle form fixes the scale. With the calibrated root
+\(L^{-4}\simeq K_{Z_+}\), an unrestricted class
+\(\beta\in H^1(Z_+,L^{-6})\) gives a linear massless field. Its
+symmetrized derivatives supply \(U^-\). Constructing the joint metric is
+still nonlinear. Theorem~7.4 recovers the supplied form, calibrated root
+and class on every object of Definition~2.3.
+
+Moving the mark can change both the background and \(\beta\).
+Theorem~8.3 identifies the source arrows with isometries carrying a
+specified full spin lift, including its sign. For real \(\Lambda\),
+conjugate the records and exchange the spin factors and chiralities. The
+fixed data give exactly the real analytic Lorentzian germs
+(Proposition~8.4).
+
+\newpage
+
+\protect\phantomsection\label{sec:operators}
+
+\section{7. The operator realization}\label{the-operator-realization}
+
+Why use operators? Penrose (\citeproc{ref-Penrose2015}{2015, secs.
+5--6}) proposed adjoining twistor derivatives so that the opposite
+chirality could change the gluing. With momenta acting by
+differentiation, both classes act on the same half-densities by analytic
+microdifferential operators. Mixed gluing in charts of
+\(\mathbb P(T^*T_0)\) need not preserve the projection to \(T_0\).
+
+The positive representative \(F_2\) acts by \[
+(\partial_{w^1}F_2)\partial_{w^0}-
+(\partial_{w^0}F_2)\partial_{w^1}.
+\] For \(F_{-6}=24/\zeta\) from \hyperref[sec:classes]{Section 2}, let
+\((p_0,p_1,p_2)\) be dual to \((w^0,w^1,\zeta)\) and set
+\(K=w^0p_0+w^1p_1+\zeta p_2\). Appendix F.1 gives the principal symbol
+\[
+H_-=-\frac{4\zeta K^3}{p_0p_1}\qquad(p_0p_1\ne0).
+\] Here \(1/p_i\) denotes an inverse derivative. For
+\(\varrho=p_1/p_0\), \(s=p_2/p_0\) the symbols are \(p_0h_\pm\). The
+skew lifts have order at most one. Gluing uses the full commutator,
+including lower orders. No independent dual class enters.
+
+The graded symbols of an operator object \(O\) recover the contact space
+(\citeproc{ref-Kashiwara1996}{Kashiwara 1996}). A marked simple module
+(Definition~H.1) singles out a point. Its compact Legendrian
+characteristic \(Q\simeq\mathbb P^1\times\mathbb P^1\) has contact line
+\(\mathcal L|_Q\simeq\mathcal O(1,1)\). Proposition~H.3 derives the
+four-dimensional family of nearby supports from \(Q\). Admission
+requires the calibrated torsor, projective extension and module framing,
+with distinct optical and half-canonical roots.
+
+Theorem~H.4 compares \(O\) with a quantization of its own classical
+data. On decoding and regeneration, the lifted comparison preserves
+module actions and associators on triple overlaps. For the constructor
+and decoder of Theorem~9.10 on the independent domain
+\(\mathfrak O_\Lambda\), Theorem~9.11 gives \[
+\mathcal D_{\mathrm{op}}\mathcal S_{\mathrm{op}}=1_{\mathcal A_\Lambda},
+\qquad
+\mathcal S_{\mathrm{op}}\mathcal D_{\mathrm{op}}\simeq1_{\mathfrak O_\Lambda}.
+\] Why do the points agree? Along a ray \(\gamma\) the position tractor
+\(X\) in the rank-six bundle with form \(H\) and normal connection \(D\)
+satisfies \[
+D_k^2X=-P(k,k)X,\qquad V_\gamma=\operatorname{span}(X,D_kX).
+\] A parallel covector on \(V_\gamma\) evaluated at \(X\) gives an
+optical solution. The scale prolongs to a parallel \(I\) with
+\(H(I,X)=\sigma\), so \(A_s\) is the slice \(H(I,v)=1\) in \(V_\gamma\),
+with position \(X/\sigma\). On each ray of \(Q_x\), evaluation selects a
+two-plane in the rank-four local twistor bundle (Proposition~J.4). The
+vector \(I\) yields an alternating infinity form and its volume dual
+even at \(\Lambda=0\) (Theorem~J.2).
+
+Proposition~H.5 recovers \(o_m\) and \(L_m\) of Theorem~5.5.
+Theorem~9.12 realizes Penrose's active patching in this projective
+Heisenberg model. One natural family of comparisons preserves the source
+operations, infinity forms, optical evaluation, Wronskian and point
+modules. Both constructions read curvature at the same mark.
+Identification with every unreduced Palatial presentation remains a
+separate question.
+
+\newpage
+
+\protect\phantomsection\label{sec:claims}
+
+\section{8. Where to check the claims}\label{where-to-check-the-claims}
+
+The table links to the proofs in the
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md}{main
+paper, version 1.2}.
+
+\begingroup
+\renewcommand{\arraystretch}{1.25}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Claim
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Main proof locations
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Classes and curvature records &
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L278-L351}{Theorem
+3.1} and Appendix A. \\
+Mixed bracket and two waves &
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L1743-L1851}{Propositions
+9.1--9.2}. \\
+Skies and the optical scale &
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L615-L654}{Proposition~4.3},
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L794-L862}{Proposition~5.2}
+and
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L866-L1012}{Propositions
+5.3--5.4}. \\
+Preserving the free records &
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L1014-L1100}{Theorem
+5.5},
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L1107-L1189}{Propositions~5.7
+and~5.9} and Appendices C--D. \\
+Common convergence &
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L397-L469}{Theorem~3.3},
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L2703-L2744}{Theorem~B.4}
+and
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L1293-L1323}{Theorem~6.3}. \\
+Geometric and ordinary inverses &
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L229-L254}{Theorem
+2.4},
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L1492-L1514}{Theorem
+7.4}, §8.5 and Appendix E. \\
+Chiral limits, spin and reality &
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L1610-L1716}{Theorems~8.2--8.3,
+Prop.~8.4}. \\
+Operators and point modules &
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L1988-L2039}{Theorems
+9.10--9.11} and Appendices F--I. \\
+Source, infinity and points &
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L5204-L5246}{Theorem~J.2},
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L5275-L5337}{Proposition~J.4},
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L2043-L2057}{Theorem
+9.12},
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L5380-L5425}{Theorem
+J.6} and Proposition J.7. \\
+Schwarzschild horizon &
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L2062-L2252}{Section~10},
+especially
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/manuscript.md?plain=1\#L2221-L2252}{Prop.~10.5},
+and Appendix K. \\
+\end{longtable}
+}
+
+\endgroup
+
+\paperleadin{{\textbf{Scope.}}} Sharma (\citeproc{ref-Sharma2021}{2021})
+gives a twistor action for Euclidean gravity at \(\Lambda=0\). Adamo et
+al. (\citeproc{ref-AdamoEtAl2026}{2026}) construct a Kähler metric
+conformal to Schwarzschild. Here each marked analytic Einstein germ
+determines the two classes that generate it.
+\href{https://github.com/lioristhmus/global-twistor-sources/blob/v1.0.1/paper/manuscript.pdf}{Paper~2}
+globalizes the analytic correspondence. For smooth Lorentzian Ricci-flat
+metrics (\(\Lambda=0\)),
+\href{https://github.com/lioristhmus/smooth-twistor-germs/blob/v1.1/paper/smooth-twistor-germs-en-v1.1.pdf}{Paper~3}
+treats germs and
+\href{https://github.com/lioristhmus/smooth-global-twistor-sources/blob/v1.1/paper/smooth-global-twistor-sources-en-v1.1.pdf}{Paper~4}
+treats globally hyperbolic spacetimes.
+
+\paperleadin{{\textbf{Formalization.}}} In the specified projective
+operator model of Paper~1, the Lean~4 package
+(\citeproc{ref-Isthmus2026Lean}{Isthmus 2026}) formalizes geometric
+generation and recovery (Theorem~2.4), coefficient comparison and
+convergence (Theorem~6.3), and the operator correspondence and
+compatibility laws (Theorems~9.10--9.12). The code and
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/lean/blueprint/manuscript.md}{theorem
+index} follow manuscript v1.1. This overview follows v1.2. See the
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/paper-v1.2/release/paper-v1.2/lean/BLUEPRINT-9.12.md}{proof
+blueprint} and
+\href{https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/blob/8d92c8a38f2db5cd6141265752e864a0c3c93051/CORRESPONDENCE.md\#scope-of-the-hypotheses}{scope
+of the hypotheses}.
+
+\paperleadin{{\textbf{Application.}}} Section~10 and Appendix~K lie
+outside the formalization. For fixed positive mass, Proposition~10.5
+bounds the optical error on the specified compact family of nonradial
+horizon crossings. The finite local readouts use exact benchmark cuts,
+initialized coordinate comparisons and prescribed Sachs frames.
+
+\newpage
+
+\protect\phantomsection\label{sec:disclosure}
+
+\section{AI and tool use disclosure}\label{ai-and-tool-use-disclosure}
+
+The main paper describes the use of AI in the research and
+formalization. Under the author's direction, OpenAI Codex drafted this
+overview, drew the two TikZ diagrams and checked the exposition against
+the cited manuscript. Pandoc and pdfLaTeX produced the typeset document.
+
+% Keep identifiers intact. Preserve the full targets from citeproc.
+\AddToHook{env/CSLReferences/begin}{\raggedright}
+\let\OverviewURL\url
+\ExplSyntaxOn
+\RenewDocumentCommand{\url}{m}{
+  \str_if_in:nnTF {#1}{https://doi.org/}
+    {\href{#1}{\mbox{DOI\,\str_range:nnn{#1}{17}{-1}}}}
+    {\str_if_in:nnTF {#1}{https://arxiv.org/abs/}
+       {\href{#1}{\mbox{arXiv:\str_range:nnn{#1}{23}{-1}}}}
+       {\href{#1}{\mbox{GitHub~source~(\str_range:nnn{#1}{-40}{-29})}}}}
+}
+\ExplSyntaxOff
+
+\protect\phantomsection\label{sec:references}
+
+\section{References}\label{references}
+
+\protect\phantomsection\label{refs}
+\begin{CSLReferences}{1}{1}
+\sloppy
+\bibitem[\citeproctext]{ref-AdamoEtAl2026}
+Adamo, Tim, Bernardo Araneda, Sean Seet, and Atul Sharma. 2026.
+\emph{{Schwarzschild} Black Holes from Twistor Space}.
+\url{https://arxiv.org/abs/2607.06236v1}.
+
+\bibitem[\citeproctext]{ref-Isthmus2026Lean}
+Isthmus, Lior. 2026. \emph{{Einstein} Germs and the Local Analytic
+Gravitational Googly Problem}. {Lean} 4 formalization through Theorem
+9.12, based on manuscript v1.1. Release paper-v1.1-lean-9.12-v6. The
+suffix v6 identifies the revision of the Lean statement of Theorem 9.12.
+\url{https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/tree/8d92c8a38f2db5cd6141265752e864a0c3c93051}.
+
+\bibitem[\citeproctext]{ref-Kashiwara1996}
+Kashiwara, Masaki. 1996. {``Quantization of Contact Manifolds.''}
+\emph{Publications of the Research Institute for Mathematical Sciences}
+32 (1): 1--7. \url{https://doi.org/10.2977/PRIMS/1195163179}.
+
+\bibitem[\citeproctext]{ref-LeBrun1983}
+LeBrun, Claude. 1983. {``Spaces of Complex Null Geodesics in
+Complex-{Riemannian} Geometry.''} \emph{Transactions of the American
+Mathematical Society} 278 (1): 209--31.
+\url{https://doi.org/10.1090/S0002-9947-1983-0697071-9}.
+
+\bibitem[\citeproctext]{ref-LeBrun1985}
+LeBrun, Claude. 1985. {``Ambi-Twistors and {Einstein}'s Equations.''}
+\emph{Classical and Quantum Gravity} 2 (4): 555--63.
+\url{https://doi.org/10.1088/0264-9381/2/4/020}.
+
+\bibitem[\citeproctext]{ref-Penrose1976}
+Penrose, Roger. 1976. {``Nonlinear Gravitons and Curved Twistor
+Theory.''} \emph{General Relativity and Gravitation} 7 (1): 31--52.
+\url{https://doi.org/10.1007/BF00762011}.
+
+\bibitem[\citeproctext]{ref-Penrose1980}
+Penrose, Roger. 1980. {``Golden Oldie: Null Hypersurface Initial Data
+for Classical Fields of Arbitrary Spin and for General Relativity.''}
+\emph{General Relativity and Gravitation} 12 (3): 225--64.
+\url{https://doi.org/10.1007/BF00756234}.
+
+\bibitem[\citeproctext]{ref-Penrose2015}
+Penrose, Roger. 2015. {``Palatial Twistor Theory and the Twistor Googly
+Problem.''} \emph{Philosophical Transactions of the Royal Society A} 373
+(2047): 20140237. \url{https://doi.org/10.1098/rsta.2014.0237}.
+
+\bibitem[\citeproctext]{ref-Sharma2021}
+Sharma, Atul. 2021. \emph{Twistor Action for General Relativity}.
+\url{https://arxiv.org/abs/2104.07031v2}.
+
+\end{CSLReferences}
+
+\end{document}

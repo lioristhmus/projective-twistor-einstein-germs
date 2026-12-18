@@ -1,0 +1,23 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{lmodern,amsmath,amssymb}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+% Prop. 5.9 and Secs. 6.1--6.3. Only the bottom dashed line compares
+% the two outputs. Neither normalizer uses the result of the other.
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,font=\small,
+    construction/.style={->,semithick},
+    stage/.style={align=center,inner sep=0pt},
+    result/.style={fill=black!7,minimum height=6.5mm,minimum width=24mm}]
+  \node at (0,0) {$(\varepsilon U^+,\varepsilon U^-;\,\varepsilon\Lambda)$};
+  \draw[construction] (-13.5,0) -| (-31,-6);
+  \draw[construction] (13.5,0) -| (31,-6);
+  \node[stage] at (-31,-11.5) {Contact and optical correction\\modulo $\varepsilon^{N+1}$};
+  \node[stage] at (31,-11.5) {Bounded Cartan realization\\on $|\varepsilon|\leq T_b$, \ $T_b>1$};
+  \draw[construction] (-31,-17)--node[right] {$\mathcal N_P$} (-31,-26);
+  \draw[construction] (31,-17)--node[right] {$\mathcal N_P$} (31,-26);
+  \node[result] at (-31,-30) {$X_N$};
+  \node[result] at (31,-30) {$Y_C(\varepsilon)$};
+  \draw[->,dashed,semithick] (18,-30)--node[above] {$j_\varepsilon^N$}
+    node[below] {Taylor restriction} (-18,-30);
+\end{tikzpicture}
+\end{document}

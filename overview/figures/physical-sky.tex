@@ -1,0 +1,53 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{lmodern,amsmath,amssymb,mathrsfs}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+% Incidence and optical evaluation, Props. 5.2--5.4.
+% Only local patches are drawn. The two line families at right are rulings.
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,font=\small,
+    ray/.style={line width=1.0pt},
+    ruling/.style={line width=.55pt},
+    spot/.style={circle,draw=white,fill=black,line width=.45pt,
+                 inner sep=0pt,minimum size=1.8mm}]
+  \node at (0,19) {Points $M$};
+  \node at (42,19) {Incidence $F$};
+  \node at (84,19) {Rays $Z$};
+  \draw[->,semithick] (29,19)--node[above] {$p$} (10,19);
+  \draw[->,semithick] (55,19)--node[above] {$q$} (75,19);
+  % A family of short rays through a single point.
+  \fill[black!5] (-16,-10)--(10,-10)--(16,10)--(-10,10)--cycle;
+  \draw[black!58] (-14,-8)..controls(-7,-6) and (7,6)..(14,8);
+  \draw[black!58] (-9,-10)..controls(-3,-5) and (3,5)..(9,10);
+  \draw[black!58] (-8,10)..controls(-4,7) and (4,-7)..(8,-10);
+  \draw[ray] (-14,5)..controls(-7,4) and (7,-4)..(14,-5);
+  \node[spot] at (0,0) {}; \node at (0,3.6) {$x$};
+  \node at (10,-0.7) {$\gamma$};
+  \node at (0,-15) {Rays through $x$};
+  % The incidence point is on both distinguished fibers.
+  \begin{scope}[shift={(42,0)}]
+    \draw[fill=black!9,semithick,rotate=-17] (0,0) ellipse (4.2 and 11);
+    \draw[ray] (-15,3)..controls(-6,4) and (6,-4)..(15,-3);
+    \node[spot] at (0,0) {};
+    \node[anchor=east] at (-3,8.2) {$p^{-1}(x)$};
+    \node[anchor=west] at (4.5,-7.6) {$q^{-1}(\gamma)$};
+    \node at (0,-15) {$(x,\gamma)$};
+  \end{scope}
+  % A ruled patch of the quadric in an affine chart.
+  \begin{scope}[shift={(84,0)}]
+    \fill[black!6] (-16,2)--(0,-11)--(16,2)--(0,7)--cycle;
+    \foreach \t in {-1,-.75,...,1}{
+      \draw[ruling] ({8*(\t-1)},{2.5*\t+4.5})
+               --({8*(\t+1)},{6.5*\t-4.5});
+      \draw[ruling,densely dashed] ({8*(\t-1)},{-6.5*\t-4.5})
+               --({8*(\t+1)},{-2.5*\t+4.5});
+    }
+    \node[spot] at (0,0) {};
+    \draw (0,0)--(7,9) node[right] {$\gamma$};
+    \node at (0,-15) {Sky $Q_x$};
+  \end{scope}
+  \draw[black!38] (-16,-20)--(100,-20);
+  \node at (42,-26.5) {$\mathcal E_{J,\gamma}
+     \xrightarrow{\ \operatorname{ev}_{x,\gamma}\ }\mathcal E[1]_x
+     \qquad s(\gamma)\longmapsto\sigma(x)$};
+\end{tikzpicture}
+\end{document}

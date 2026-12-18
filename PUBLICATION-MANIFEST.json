@@ -50,8 +50,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4313,
-      "sha256": "23511435faa0d337d6ab91eb2495e5a04ca99b33e88ce96c773060f462d30291"
+      "bytes": 4707,
+      "sha256": "eccf567f0ab7b88f7d22ba72dbd8b08e7806c98edb993592bb16a2973fb89e66"
     },
     {
       "path": "common/styles/ams-abstract-heading.tex",
@@ -537,6 +537,61 @@
       "path": "computations/results/schwarzschild/result.json",
       "bytes": 2856,
       "sha256": "14352433fe50707f9611ee7331e5d37e00815f4868cdfcded61b236e31946025"
+    },
+    {
+      "path": "overview/README.md",
+      "bytes": 3648,
+      "sha256": "5a8797d8e0aff62de07e7af9017cb629144794a78a004590704b3068c10ae9ab"
+    },
+    {
+      "path": "overview/analytic-einstein-overview-v1.0.md",
+      "bytes": 24589,
+      "sha256": "008290b3f7218f6945c71f501d4aea260269d3d696eae2433579e97b60fe3c00"
+    },
+    {
+      "path": "overview/analytic-einstein-overview-v1.0.pdf",
+      "bytes": 325947,
+      "sha256": "f491b0f7692fa73ec9e9c8b19c847b132fcce94484e3f5fc799409fafae06d6e"
+    },
+    {
+      "path": "overview/analytic-einstein-overview-v1.0.tex",
+      "bytes": 38832,
+      "sha256": "53de6aa2a9587ef9ebc187e777d729c02c8d6f9e535e9bb2467d72c7f72e3f9d"
+    },
+    {
+      "path": "overview/figures/coefficient-comparison.pdf",
+      "bytes": 62495,
+      "sha256": "c7fee4f858e3e1a25ee2bf2b24c2536a8930f988d7cc68ff6815c68596b81594"
+    },
+    {
+      "path": "overview/figures/coefficient-comparison.png",
+      "bytes": 51746,
+      "sha256": "af9f97fa8f58f6ecf2fc4131bc944388b74d4fc59183e47bbb334499dfb039e5"
+    },
+    {
+      "path": "overview/figures/coefficient-comparison.tex",
+      "bytes": 1219,
+      "sha256": "9a57f28a48879148dfec42baf4d68cfb394e20c4f628d2685cffa6dff82380a4"
+    },
+    {
+      "path": "overview/figures/physical-sky.pdf",
+      "bytes": 68363,
+      "sha256": "a1e6d9455b0af57e7eabe9c023eea13ef1f89754b7d293b9c81d11e59dfb982f"
+    },
+    {
+      "path": "overview/figures/physical-sky.png",
+      "bytes": 111319,
+      "sha256": "859087242cd1bff847b0c04a3ead952941478ddcb52f7c1b6f074d4fcacd86f4"
+    },
+    {
+      "path": "overview/figures/physical-sky.tex",
+      "bytes": 2356,
+      "sha256": "17e058f06677b70eb7154fa7d9ad99453711878c36cb66406db0fc8bdb2efbec"
+    },
+    {
+      "path": "overview/references.bib",
+      "bytes": 3159,
+      "sha256": "03372862ca2419c64f295a58aec3af2f620b95f430127dc6d498553b01be7ff3"
     },
     {
       "path": "release/paper-v1.0/BASELINE.json",

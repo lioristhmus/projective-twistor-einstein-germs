@@ -2,6 +2,8 @@
 
 **Lior Isthmus** · [ORCID](https://orcid.org/0009-0004-7908-9876) · Paper v1.2 · 16 December 2026
 
+**[Start with the illustrated overview · 9 pages](overview/analytic-einstein-overview-v1.0.pdf)** · [Overview sources](overview/)
+
 **[Read the paper (PDF)](release/paper-v1.2/manuscript.pdf)** · **[Lean 4 formalization](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean)** · **[Proof blueprint](release/paper-v1.2/lean/BLUEPRINT-9.12.md)** · [Theorem index](release/paper-v1.2/lean/blueprint/manuscript.md)
 
 [Zenodo DOI 10.5281/zenodo.25309051](https://doi.org/10.5281/zenodo.25309051) · [Hexagon 2611.00123v3](https://hexagonmath.org/2611.00123v3)
@@ -12,6 +14,10 @@ encode the two chiral curvature records. A convergent projective twistor
 correspondence recovers every marked four-dimensional local analytic Einstein
 germ for each prescribed numerical cosmological constant, including zero, and
 every algebraic Weyl type.
+
+<img src="overview/figures/physical-sky.png" alt="Incidence relates a point to the null rays in its sky." width="590">
+
+*The sky of a point.* A holomorphic optical section near the whole sky gives the same density at the point along every null ray through it.
 
 ## Paper and formal proofs
 
